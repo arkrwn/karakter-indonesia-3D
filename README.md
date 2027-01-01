@@ -2,11 +2,11 @@
 
 **Pustaka karakter 3D Indonesia yang modular untuk animator, kreator konten, developer game, dan pengembang web.** Buat karakter bergaya chibi, pilih pakaian adat atau modern, ganti aksesori lintas daerah, ekspresikan wajah, dan animasikan dengan satu rig yang kompatibel.
 
-[![Studio](https://img.shields.io/badge/Studio-Coba%20langsung-196a54)](https://indochar-studio.vastbeaver32.chatgpt.site)
+[![Studio](https://img.shields.io/badge/Studio-Coba%20langsung-196a54)](https://3dstudio.projects.rie.my.id)
 [![Release](https://img.shields.io/github/v/release/arkrwn/karakter-indonesia-3D?include_prereleases&label=Release)](https://github.com/arkrwn/karakter-indonesia-3D/releases)
 [![License](https://img.shields.io/badge/License-Custom%20Asset%20License-informational)](LICENSE)
 
-**[Buka Studio interaktif](https://indochar-studio.vastbeaver32.chatgpt.site)** · **[Unduh release](https://github.com/arkrwn/karakter-indonesia-3D/releases)** · **[Pemetaan referensi](docs/SOURCE_MAP.md)** · **[English below](#english)**
+**[Buka Studio interaktif](https://3dstudio.projects.rie.my.id)** · **[Panduan dalam Studio](https://3dstudio.projects.rie.my.id/guide.html)** · **[Unduh release](https://github.com/arkrwn/karakter-indonesia-3D/releases)** · **[Pemetaan referensi](docs/SOURCE_MAP.md)** · **[English below](#english)**
 
 > Status: development preview. Seluruh model berbagi rig deform yang telah divalidasi secara teknis. Bentuk, motif, fitting, simulasi kain, dan ketepatan budaya masih dalam pengembangan. Lisensi asset gratis untuk penggunaan yang dijelaskan di [LICENSE](LICENSE); ini adalah proyek **source-available**, bukan lisensi open-source yang disetujui OSI.
 
@@ -72,7 +72,7 @@ Semua contoh di atas diambil dari render aktual, bukan mockup grafis.
 
 ### Cara mencoba Studio
 
-1. Buka [studio](https://indochar-studio.vastbeaver32.chatgpt.site) pada browser yang mendukung WebGL.
+1. Buka [studio](https://3dstudio.projects.rie.my.id) pada browser yang mendukung WebGL.
 2. Pilih tab **Preset lengkap**, pilih daerah dan presentasi, kemudian klik **Pakai preset**. Mengganti pilihan dropdown saja tidak mereset karakter.
 3. Pindah ke tab **Mix & match**. Gunakan pencarian komponen, misalnya ketik `NTT`, lalu pilih alas kaki NTT. Pakaian Lampung yang sedang dipakai tetap terpasang.
 4. Pilih outfit dasar atau override atasan, bawahan dan jubah. Pakaian lainnya tidak diubah. Rambut dan aksesori dipilih per kategori.
@@ -166,7 +166,7 @@ blender -b --python tools/assemble_blender.py -- \
   --glb /tmp/karakter.glb --fbx /tmp/karakter.fbx
 ```
 
-Helper memindahkan mesh ke armature bersama dan menyembunyikan bagian badan yang tertutup pakaian pada salinan terakit. Sumber base tidak ditimpa. Rig native memakai 22 tulang dan clip tersimpan sebagai Blender Action. Jika mengubah rest pose atau nama tulang, regenerasi bind matrix dan weight modul terkait; jangan menggabungkan skeleton yang tidak kompatibel.
+Helper memindahkan mesh ke armature bersama dan melakukan fitting kulit kontinu di bawah pakaian pada salinan terakit tanpa menghapus face tubuh. Sumber base tidak ditimpa. Rig native memakai 22 tulang dan clip tersimpan sebagai Blender Action. Jika mengubah rest pose atau nama tulang, regenerasi bind matrix dan weight modul terkait; jangan menggabungkan skeleton yang tidak kompatibel.
 
 #### Three.js
 
@@ -237,13 +237,14 @@ Impor FBX gabungan sebagai **Skeletal Mesh**; aktifkan import animation/morph ta
 |---|---|
 | GLB | 332 file: geometry finite, skin weight normal, inverse bind sesuai skeleton kanonik |
 | Browser | 29 preset, tampilan desktop dan mobile |
+| Audit pasangan | 47.286 pasangan slot kompatibel diperiksa secara geometris pada rest pose; 14.440 pasangan memiliki kontak permukaan yang mungkin disengaja; cek visual tetap diperlukan. |
 | Regresi UX | 63 pemeriksaan, termasuk 33 alas kaki lintas set, 16 ekspresi, 9 viseme, pilihan cepat dan waktu motion tetap |
 | Blender | Assembly nyata dan roundtrip FBX representatif |
 | Remotion | 5 frame render sample |
 | HyperFrames | Check + 5 snapshot sample, tanpa audio |
 | Unity/Unreal | Belum dijalankan di editor |
 
-Hasil teknis: [geometry](tests/results/catalog-geometry.json), [browser](tests/results/browser.json), [regression](tests/results/release-regression.json), [FBX](tests/results/fbx-roundtrip.json).
+Hasil teknis: [audit pasangan](tests/results/pairwise-fit.json), [perbaikan skin mask](tests/results/skin-fit.json), [geometry](tests/results/catalog-geometry.json), [browser](tests/results/browser.json), [regression](tests/results/release-regression.json), [FBX](tests/results/fbx-roundtrip.json).
 
 **Batasan saat ini:** pakaian dan motif masih interpretasi prosedural; kompatibilitas jenis slot bukan jaminan bebas interseksi pada semua pose. Rambut besar dan mahkota tertentu, jubah dengan tas, serta variasi kain dapat saling bersinggungan. Tidak ada simulasi kain penuh lintas-engine. Project memakai satu base chibi dan presentasi pakaian pria/wanita. Siger pilot mempunyai gelang belakang tertutup; sanggul rendah memberi ruang pada ring. Base-fit 92,59% IoU multi-view pada benchmark awal hanya mengukur siluet, bukan presisi semua pakaian.
 
@@ -272,7 +273,7 @@ Versioning menggunakan tag dan [GitHub Releases](https://github.com/arkrwn/karak
 
 **Karakter Indonesia 3D** is a modular, source-available Indonesian stylized character asset library. Create a chibi character, choose traditional or contemporary clothing, combine regional accessories and independent clothing layers, select expressions, and animate using a common rig.
 
-- [Live Studio](https://indochar-studio.vastbeaver32.chatgpt.site)
+- [Live Studio](https://3dstudio.projects.rie.my.id)
 - [Download releases](https://github.com/arkrwn/karakter-indonesia-3D/releases)
 - [Reference sheet map](docs/SOURCE_MAP.md)
 - [Asset license](LICENSE)
@@ -312,7 +313,7 @@ blender -b --python tools/assemble_blender.py -- \
   --glb /tmp/character.glb --fbx /tmp/character.fbx
 ```
 
-The assembler retains the canonical skeleton and covers the body regions hidden by clothing on the assembled copy. For Three.js, import the base and selected modules with GLTFLoader and use `runtime/threejs/character.mjs` for shared-skeleton attachment, named expression/viseme weights and the optional secondary motion solver. See the JavaScript example above and the active Studio application for swapping modules at rest while preserving animation time.
+The assembler retains the canonical skeleton and smoothly fits the intact skin underneath covered clothing on the assembled copy, without deleting body faces. For Three.js, import the base and selected modules with GLTFLoader and use `runtime/threejs/character.mjs` for shared-skeleton attachment, named expression/viseme weights and the optional secondary motion solver. See the JavaScript example above and the active Studio application for swapping modules at rest while preserving animation time.
 
 For Remotion and HyperFrames, run `node examples/prepare.mjs examples/sample/lampung-wanita.glb` after installing the root and HyperFrames dependencies. Remotion samples the animation at deterministic frame time; HyperFrames has a GSAP timeline sample. Replace the sample GLB with your assembled character.
 

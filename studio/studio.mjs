@@ -1,3 +1,4 @@
+import {fitSkinMeshes} from './skin-fit.mjs';
 import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -8,6 +9,7 @@ const title=s=>s.replace(/^\d+-/,'').replace(/-/g,' ').replace(/\b\w/g,x=>x.toUp
 const palettes=[['Pucat','#e2b99c'],['Kuning langsat','#cda17b'],['Sawo matang','#ae6a47'],['Cokelat gelap','#835136'],['Sangat gelap','#503329']];
 const loader=new GLTFLoader(), catalog=await fetch('./catalog.json').then(r=>{if(!r.ok)throw Error('catalog.json');return r.json()});
 const ids=new Map(catalog.modules.map(m=>[m.category+'/'+m.id,m])), pick=(slot,id)=>ids.get(slot+'/'+id);
+const fitWarnings=await fetch('./fit-warnings.json').then(r=>r.ok?r.json():{possible_intersections:[]}).catch(()=>({possible_intersections:[]}));
 const moduleLabel=m=>m.region?regionLabels[m.region]+(m.id.includes('pilot')?' · Pilot':m.role?' · '+title(m.role):'')+(m.style&&['headwear','footwear'].includes(m.category)?' · '+title(m.style):''):title(m.id);
 function option(select,value,label){select.append(new Option(label,value))}
 function choices(sel,items,none=true){let prev=sel.value;sel.replaceChildren();if(none)option(sel,'',['upper','lower','cape'].includes(sel.id)?'Ikuti outfit dasar':'Tidak dipakai');const groups=new Map();for(const m of items){const label=m.region?(regionLabels[m.region]||m.region):'Modern / umum';if(!groups.has(label)){const g=document.createElement('optgroup');g.label=label;groups.set(label,g);sel.append(g)}option(groups.get(label),m.id,moduleLabel(m))}if([...sel.options].some(o=>o.value===prev))sel.value=prev}
@@ -36,11 +38,11 @@ let model,mixer,clips=[],activeAction=null,playing=true,seekTime=0,parts=[],hair
 const base=await loader.loadAsync('./models/base.glb');model=base.scene;scene.add(model);clips=base.animations;mixer=new THREE.AnimationMixer(model);
 for(const c of clips)option($('motion'),c.name,title(c.name.replaceAll('_','-')));
 $('motion').value='Idle';
-const skinMeshes=[];model.traverse(o=>{if(o.isMesh&&o.material?.name?.startsWith('skin_region_')){const col=o.geometry.attributes.color;if(col){o.geometry=o.geometry.clone();skinMeshes.push({o,colors:Float32Array.from(col.array),stride:col.itemSize})}}});
+const skinMeshes=[];model.traverse(o=>{if(o.isMesh&&o.material?.name?.startsWith('skin_region_')){const col=o.geometry.attributes.color;if(col){o.geometry=o.geometry.clone();skinMeshes.push({o,colors:Float32Array.from(col.array),stride:col.itemSize,positions:Float32Array.from(o.geometry.attributes.position.array)})}}});
 function setSkin(i){skinIndex=i;$('skinName').textContent=palettes[i][0];[...$('skins').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));const c=new THREE.Color(palettes[i][1]);const original=new THREE.Color(palettes[2][1]);
  for(const {o,colors,stride} of skinMeshes){const a=o.geometry.attributes.color;for(let k=0;k<a.count;k++){const j=k*stride,r=colors[j],g=colors[j+1],b=colors[j+2];const isSkin=r>g*1.5&&g>b*1.4; if(isSkin){a.setXYZ(k,r*c.r/original.r,g*c.g/original.g,b*c.b/original.b)}else a.setXYZ(k,r,g,b)}a.needsUpdate=true;}if($('activeSubtitle')&&window.lastBuild)$('activeSubtitle').textContent=palettes[i][0]+' · '+window.lastBuild.modules+' modul terpasang';}
 function applyHairColor(){let c=new THREE.Color($('hairColor').value);for(const o of hairParts){if(o.material){o.material.color.copy(c);o.material.needsUpdate=true}}}
-function disposeMeshes(meshes){for(const o of meshes){o.removeFromParent();o.geometry?.dispose();for(const m of Array.isArray(o.material)?o.material:[o.material])if(m){m.dispose()}}}
+function disposeMeshes(meshes){const textures=new Set();for(const o of meshes){o.removeFromParent();o.geometry?.dispose();for(const m of Array.isArray(o.material)?o.material:[o.material])if(m){for(const k of Object.keys(m))if(m[k]?.isTexture)textures.add(m[k]);m.dispose()}}for(const t of textures)t.dispose()}
 function clearHairBones(){const dead=[];model.traverse(o=>{if(o.isBone&&o.name.startsWith('hair'))dead.push(o)});for(const b of dead)b.removeFromParent();chain=null;hairParts=[];}
 const canonicalRest=[];model.traverse(o=>{if(o.isBone)canonicalRest.push({o,p:o.position.clone(),q:o.quaternion.clone(),s:o.scale.clone()})});
 function restoreRest(){for(const {o,p,q,s} of canonicalRest){o.position.copy(p);o.quaternion.copy(q);o.scale.copy(s)}model.updateMatrixWorld(true);}
@@ -60,13 +62,15 @@ async function refresh(){const ticket=++serial,mods=selectedModules(),key=m=>m.c
   if(hairChanged)clearHairBones();
   for(let i=0;i<missing.length;i++){const m=missing[i],meshes=attachModule(model,gltfs[i].scene);for(const o of meshes){if(Array.isArray(o.material))o.material=o.material.map(v=>v.clone());else if(o.material)o.material=o.material.clone();o.frustumCulled=false;}installed.set(key(m),{m,meshes});if(m.category==='hair'){hairParts=meshes;chain=new SpringChains(model,m)}}
   parts=[...installed.values()].flatMap(e=>e.meshes);
-  const hide=new Set(mods.flatMap(m=>m.coverage||[]));for(const {o} of skinMeshes)o.visible=!hide.has(o.material.name.slice('skin_region_'.length));setSkin(skinIndex);applyHairColor();setMotion(desired.motion,resume);applyFace();
+  const hide=new Set(mods.flatMap(m=>m.coverage||[]));fitSkinMeshes(skinMeshes,hide);setSkin(skinIndex);applyHairColor();setMotion(desired.motion,resume);applyFace();
   $('activeName').textContent=(desired.slots.outfits?moduleLabel(pick('outfits',desired.slots.outfits)):'Base V2')+(desired.slots.outfits&&pick('outfits',desired.slots.outfits)?.role===desired.role?'':' · '+title(desired.role));
   $('activeSubtitle').textContent=palettes[skinIndex][0]+' · '+mods.length+' modul terpasang';
-  $('fitWarning').textContent=desired.slots.hair&&desired.slots.headwear?'Rambut + penutup kepala: cek dari belakang dan samping.':'';
+  const chosenKeys=new Set(mods.map(key));const activeWarnings=fitWarnings.possible_intersections.filter(([a,b,n])=>chosenKeys.has(a)&&chosenKeys.has(b)&&n>=100);
+  const priority=activeWarnings.filter(([a,b])=>[a,b].some(x=>x.startsWith('headwear/')||x.startsWith('hair/')||x.startsWith('footwear/')));
+  $('fitWarning').textContent=priority.length?'Cek fit: '+priority.slice(0,3).map(([a,b])=>moduleLabel(ids.get(a))+' + '+moduleLabel(ids.get(b))).join('; ')+'. Kontak mesh yang terdeteksi di rest pose dapat berupa lapisan normal, cek samping/belakang.':desired.slots.hair&&desired.slots.headwear?'Rambut + penutup kepala: cek dari belakang dan samping.':'';
   $('details').replaceChildren();for(const m of mods){const div=document.createElement('div');div.style.marginBottom='7px';div.textContent=title(m.category)+': '+moduleLabel(m)+' · Sheet '+(m.references||[]).join(', ');$('details').append(div)}
   loading=false;setStatus('Karakter siap · '+parts.length+' mesh modul');
-  window.lastBuild={state:desired,meshes:parts.length,modules:mods.length,installed:[...installed.keys()],hidden:[...hide],clips:clips.map(c=>c.name),baseRegions:skinMeshes.length,faceMorphs:[]};model.traverse(o=>{if(o.morphTargetDictionary)window.lastBuild.faceMorphs.push(Object.keys(o.morphTargetDictionary))});return true;
+  window.lastBuild={state:desired,meshes:parts.length,modules:mods.length,installed:[...installed.keys()],covered:[...hide],hidden:[],skinVisible:skinMeshes.every(({o})=>o.visible),clips:clips.map(c=>c.name),baseRegions:skinMeshes.length,faceMorphs:[]};model.traverse(o=>{if(o.morphTargetDictionary)window.lastBuild.faceMorphs.push(Object.keys(o.morphTargetDictionary))});return true;
  }catch(e){if(ticket===serial){loading=false;setStatus('Gagal memuat: '+e.message,true)}console.error(e);return false}}
 function assign(slot,id){const sel=$(slot),m=pick(slot,id);if(m&&![...sel.options].some(o=>o.value===id))option(sel,id,moduleLabel(m));sel.value=m?id:''}
 function preset(region=$('region').value,role=$('role').value){appliedRegion=region;appliedRole=role;$('moduleFilter').value='';filterModules();for(const s of slots)assign(s,'');for(const x of $('extras').querySelectorAll('input'))x.checked=false;

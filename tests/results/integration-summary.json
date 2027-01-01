@@ -1,7 +1,7 @@
 {
   "project": "Karakter Indonesia 3D",
   "release": "0.2.1-preview",
-  "public_demo": "https://indochar-studio.vastbeaver32.chatgpt.site",
+  "public_demo": "https://3dstudio.projects.rie.my.id",
   "models": 332,
   "modules": 331,
   "all_glb_geometry_pass": true,

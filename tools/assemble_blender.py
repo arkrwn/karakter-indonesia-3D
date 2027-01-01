@@ -57,10 +57,13 @@ for m in mods:
    if md.type=='ARMATURE':md.object=rig
   o.name=m['category']+'_'+o.name
  hidden.update(m.get('coverage',[]))
-# Use the same material-region coverage as browser; keep editable original base in source library.
-bm=bmesh.new();bm.from_mesh(body.data)
-delete=[f for f in bm.faces if body.data.materials[f.material_index].name.removeprefix('skin_region_') in hidden]
-bmesh.ops.delete(bm,geom=delete,context='FACES');bm.to_mesh(body.data);bm.free()
+# Keep the connected skin shell. Apply the same smooth bind-space fitting as Studio.
+import importlib.util
+spec=importlib.util.spec_from_file_location('skin_fit', pathlib.Path(__file__).with_name('skin_fit.py'))
+fit=importlib.util.module_from_spec(spec);spec.loader.exec_module(fit)
+for v in body.data.vertices:
+ x,y,z=v.co; xx,zz,ny=fit.fit_skin_point(x,z,-y,hidden);v.co=(xx,-ny,zz)
+body.data.update()
 # Recolor skin vertex colors while retaining underwear color.
 palette=['e2b99c','cda17b','ae6a47','835136','503329']
 def lin(v):v/=255;return v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4

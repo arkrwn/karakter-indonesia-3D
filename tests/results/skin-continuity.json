@@ -1,0 +1,9 @@
+{
+  "module_count": 331,
+  "valid_coverage_unions": 18,
+  "vertex_samples": 768546,
+  "matched_region_border_vertices": 2733,
+  "maximum_seam_distance": 0,
+  "all_body_faces_retained": true,
+  "pass": true
+}

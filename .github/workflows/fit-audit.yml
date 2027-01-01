@@ -1,0 +1,44 @@
+name: Fitting and Studio QA
+on:
+  push:
+    branches: [fit-audit]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Geometry validation
+        run: |
+          pip install numpy
+          python tests/validate_catalog.py
+          node tests/test_skin_fit.mjs
+      - name: All outfits, motions, and all 331 module mounts
+        env:
+          CHROME_NO_SANDBOX: '1'
+        run: |
+          export CHROME_BIN="$(command -v google-chrome || command -v chromium)"
+          test -x "$CHROME_BIN"
+          node tests/test_fitting.mjs
+          node tests/test_release.mjs
+          node tests/test_studio.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: studio-fitting-qa
+          path: |
+            tests/results/*.png
+            tests/results/fitting-browser.json
+            tests/results/browser.json
+            tests/results/release-regression.json
+            tests/results/skin-continuity.json
+          retention-days: 3
