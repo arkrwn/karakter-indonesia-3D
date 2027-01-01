@@ -19,8 +19,21 @@ window.qa=(async()=>{
  const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(720,720);r.setPixelRatio(1);r.outputColorSpace=THREE.SRGBColorSpace;r.toneMapping=THREE.ACESFilmicToneMapping;document.body.appendChild(r.domElement);
  setExpression(baseRoot,'laugh');const mixer=new THREE.AnimationMixer(baseRoot);const clip=base.animations.find(a=>a.name==='Wave_Right');if(!clip)throw Error('No wave clip');
  const action=mixer.clipAction(clip);action.play();mixer.setTime(.45);
+ // Ensure movement poses do not drive mouth morphs: explicitly neutral → A → O → neutral, including an out-of-order seek.
+ const lipSync=[];
+ for(const [t,code] of [[0,null],[.35,'A'],[.7,'O'],[1.2,null],[.35,'A'],[0,null]]){
+  mixer.setTime(t);setExpression(baseRoot,'neutral');if(code)setViseme(baseRoot,code);
+  let mouthMeshes=0,active=0,bad=0;
+  baseRoot.traverse(o=>{if(!o.name.startsWith('Mouth')||!o.morphTargetDictionary)return;mouthMeshes++;
+   for(const [name,i] of Object.entries(o.morphTargetDictionary)){const expected=code&&name==='viseme_'+code?1:0;const v=o.morphTargetInfluences[i];if(v>0.001)active++;if(Math.abs(v-expected)>.001)bad++;}
+  });
+  const sample={time:t,viseme:code||'neutral',mouthMeshes,activeMorphs:active,unexpectedMorphs:bad,pass:mouthMeshes>0&&bad===0&&(!code||active>0)};
+  lipSync.push(sample);if(!sample.pass)throw Error('Mouth isolation failed '+JSON.stringify(sample));
+  r.render(scene,camera);
+ }
+ mixer.setTime(.45);setExpression(baseRoot,'laugh');
  const meta=await fetch('/assets/hair/53-kepang-dua.json').then(x=>x.json());const spring=new SpringChains(baseRoot,meta);for(let i=0;i<30;i++)spring.step();
  r.render(scene,camera);const gl=r.getContext();const info={renderer:gl.getParameter(gl.RENDERER),drawCalls:r.info.render.calls,triangles:r.info.render.triangles,springChains:spring.chains.length,springBones:spring.chains.reduce((a,b)=>a+b.items.length,0),expression:'laugh',animation:'Wave_Right'};
- return {files:out.length,passed:out.filter(x=>x.pass).length,results:out,assembly:info};
+ return {files:out.length,passed:out.filter(x=>x.pass).length,results:out,assembly:info,lipSync};
 })().catch(e=>({error:String(e),stack:e.stack}));
 </script>

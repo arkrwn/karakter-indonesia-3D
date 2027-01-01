@@ -62,3 +62,21 @@ export class SpringChains{
  }
 }
 
+
+/** Deterministic mouth-isolation demo, not audio-derived lip sync. */
+export function applyMouthCue(root,time){
+ const code=time<.25?null:time<.6?'A':time<1?'O':null;
+ setExpression(root,'neutral');
+ if(code)setViseme(root,code);
+ let count=0,active=0;
+ root.traverse(o=>{if(!o.name.startsWith('Mouth')||!o.morphTargetDictionary)return;
+  for(const [name,i] of Object.entries(o.morphTargetDictionary)){
+   count++;const expected=code&&name==='viseme_'+code?1:0;
+   const val=o.morphTargetInfluences[i];
+   if(Math.abs(val-expected)>.001)throw Error('Unexpected mouth morph '+name+' at '+time);
+   if(val>.001)active++;
+  }
+ });
+ if(!count||(code&&!active))throw Error('Mouth cue lacks matching target');
+ return code||'neutral';
+}

@@ -13,6 +13,6 @@ Development snapshot v0.1.0-dev, 2 January 2027 WIB. The source map indexes all 
 | Motion | 10 reference motions plus Idle, exported actions | Continuous contact, hold/landing poses, squash/stretch and shot polish |
 | Rig | 32 Blender bones including tested IK controls; deform skeleton exported | Full FK/IK switching, joint limits, floor contact, all poses and accessory combinations |
 | Physics | Pinned Blender cloth on 13 outfits; Three.js fixed-step hair chain example | Long-duration, full wardrobe collision and parity across engines |
-| Runtime | Three.js import/assembly, Remotion stills, HyperFrames snapshots, FBX roundtrip | Unity Editor avatar/animation/physics verification; broader engine testing |
+| Runtime | Three.js import/assembly, Remotion stills, HyperFrames snapshots, FBX roundtrip | Unity and Unreal Editor skeleton/animation/physics verification; broader engine testing |
 
 No production-complete or public release claim until the remaining gates are closed. See [validation](VALIDATION.md) and [source mapping](SOURCE_MAP.md).

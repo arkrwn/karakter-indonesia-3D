@@ -1,7 +1,7 @@
 import React,{useEffect,useLayoutEffect,useRef,useState} from 'react';
 import {AbsoluteFill,Composition,continueRender,delayRender,registerRoot,staticFile,useCurrentFrame,useVideoConfig} from 'remotion';
 import * as THREE from 'three';
-import {loadGLB,attachModule,setExpression} from '../../runtime/threejs/character.mjs';
+import {loadGLB,attachModule,applyMouthCue} from '../../runtime/threejs/character.mjs';
 export function CharacterShot(){
  const canvas=useRef(null),api=useRef(null);const [ready,setReady]=useState(false);const [handle]=useState(()=>delayRender('Load character GLBs'));const frame=useCurrentFrame();const {fps,width,height}=useVideoConfig();
  useEffect(()=>{let alive=true;(async()=>{
@@ -13,7 +13,7 @@ export function CharacterShot(){
   const mixer=new THREE.AnimationMixer(b.scene);mixer.clipAction(b.animations.find(a=>a.name==='Wave_Right')).play();
   api.current={r,s,cam,mixer,character:b.scene};setReady(true);
  })().catch(e=>{console.error(e);continueRender(handle);throw e});return()=>{alive=false;api.current?.r.dispose()};},[]);
- useLayoutEffect(()=>{if(!ready)return;const a=api.current;a.mixer.setTime(frame/fps);setExpression(a.character,frame>14?'laugh':'smile');a.r.render(a.s,a.cam);continueRender(handle)},[ready,frame,fps]);
+ useLayoutEffect(()=>{if(!ready)return;const a=api.current;a.mixer.setTime(frame/fps);applyMouthCue(a.character,frame/fps);a.r.render(a.s,a.cam);continueRender(handle)},[ready,frame,fps]);
  return <AbsoluteFill style={{background:'#d8d5d0'}}><canvas ref={canvas} style={{width:'100%',height:'100%'}}/></AbsoluteFill>;
 }
 registerRoot(()=> <Composition id="IndoCharDemo" component={CharacterShot} width={540} height={540} fps={30} durationInFrames={60}/>);

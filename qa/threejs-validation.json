@@ -389,5 +389,55 @@
     "springBones": 10,
     "expression": "laugh",
     "animation": "Wave_Right"
-  }
+  },
+  "lipSync": [
+    {
+      "time": 0,
+      "viseme": "neutral",
+      "mouthMeshes": 4,
+      "activeMorphs": 0,
+      "unexpectedMorphs": 0,
+      "pass": true
+    },
+    {
+      "time": 0.35,
+      "viseme": "A",
+      "mouthMeshes": 4,
+      "activeMorphs": 4,
+      "unexpectedMorphs": 0,
+      "pass": true
+    },
+    {
+      "time": 0.7,
+      "viseme": "O",
+      "mouthMeshes": 4,
+      "activeMorphs": 4,
+      "unexpectedMorphs": 0,
+      "pass": true
+    },
+    {
+      "time": 1.2,
+      "viseme": "neutral",
+      "mouthMeshes": 4,
+      "activeMorphs": 0,
+      "unexpectedMorphs": 0,
+      "pass": true
+    },
+    {
+      "time": 0.35,
+      "viseme": "A",
+      "mouthMeshes": 4,
+      "activeMorphs": 4,
+      "unexpectedMorphs": 0,
+      "pass": true
+    },
+    {
+      "time": 0,
+      "viseme": "neutral",
+      "mouthMeshes": 4,
+      "activeMorphs": 0,
+      "unexpectedMorphs": 0,
+      "pass": true
+    }
+  ]
 }

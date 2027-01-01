@@ -32,7 +32,7 @@ bash tools/build_all.sh
 
 ![Outfit catalogue](qa/outfits-contact.jpg)
 
-See the [validation matrix](docs/VALIDATION.md) for importer tests and current limitations. Unity Editor validation is pending; no cross-engine physics parity is claimed.
+See the [validation matrix](docs/VALIDATION.md) for importer tests and current limitations. Unity and Unreal Editor validation is pending; no cross-engine physics parity is claimed.
 
 ## License and credit
 
