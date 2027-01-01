@@ -1,6 +1,6 @@
 {
   "project": "Karakter Indonesia 3D",
-  "release": "0.2.1-preview",
+  "release": "0.2.2-preview",
   "public_demo": "https://3dstudio.projects.rie.my.id",
   "models": 332,
   "modules": 331,
@@ -57,5 +57,12 @@
   },
   "outfit_collision_all_combinations": "not certified",
   "unity_unreal_editor": "not executed",
-  "live_base_sha256": "8674cd6243ee68bc450ea4376eae79f2fc10ccea48570b89788de6e2ecb0cf46"
+  "live_base_sha256": "8674cd6243ee68bc450ea4376eae79f2fc10ccea48570b89788de6e2ecb0cf46",
+  "all_module_browser_mounts": 331,
+  "outfit_motion_audit": 37,
+  "compatible_pairs_checked": 47286,
+  "possible_surface_intersection_pairs": 14440,
+  "skin_continuity_pass": true,
+  "skin_faces_retained": true,
+  "maximum_seam_distance": 0
 }

@@ -1,6 +1,6 @@
 {
   "name": "Karakter Indonesia 3D",
-  "version": "0.2.1-preview",
+  "version": "0.2.2-preview",
   "catalog": "studio/catalog.json",
   "base": {
     "glb": "studio/models/base.glb",

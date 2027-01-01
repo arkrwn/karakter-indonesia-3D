@@ -68,6 +68,12 @@ Daerah: Lampung, Minangkabau, Bali, Jawa, Bugis/Makassar, Dayak, Papua, Maluku, 
 |---|---|
 | ![Atasan formal dengan bawahan adat dan jubah](docs/images/clothing-mix.png) | ![Gelang kepala Siger ditampilkan dari belakang](docs/images/siger-rear.png) |
 
+**Audit fitting lengan dan ketiak (kulit kontinu, tanpa pemotongan face):**
+
+![Fitting lengan Lampung dari sudut bawah, badan dan tangan terhubung](docs/images/fit-underarm.png)
+
+[37 outfit dari sudut bawah / rest pose](docs/images/fitting-rest.jpg) · [37 outfit saat lari, sudut samping](docs/images/fitting-motion.jpg). Keduanya adalah stress test dengan satu set aksesori yang sengaja dipertahankan saat outfit diganti, bukan pakaian adat lengkap per daerah.
+
 Semua contoh di atas diambil dari render aktual, bukan mockup grafis.
 
 ### Cara mencoba Studio
@@ -236,7 +242,7 @@ Impor FBX gabungan sebagai **Skeletal Mesh**; aktifkan import animation/morph ta
 | Pengujian | Status |
 |---|---|
 | GLB | 332 file: geometry finite, skin weight normal, inverse bind sesuai skeleton kanonik |
-| Browser | 29 preset, tampilan desktop dan mobile |
+| Browser | 29 preset desktop/mobile; 37 outfit pada rest/run/jump; seluruh 331 modul berhasil dipasang |
 | Audit pasangan | 47.286 pasangan slot kompatibel diperiksa secara geometris pada rest pose; 14.440 pasangan memiliki kontak permukaan yang mungkin disengaja; cek visual tetap diperlukan. |
 | Regresi UX | 63 pemeriksaan, termasuk 33 alas kaki lintas set, 16 ekspresi, 9 viseme, pilihan cepat dan waktu motion tetap |
 | Blender | Assembly nyata dan roundtrip FBX representatif |
@@ -244,7 +250,7 @@ Impor FBX gabungan sebagai **Skeletal Mesh**; aktifkan import animation/morph ta
 | HyperFrames | Check + 5 snapshot sample, tanpa audio |
 | Unity/Unreal | Belum dijalankan di editor |
 
-Hasil teknis: [audit pasangan](tests/results/pairwise-fit.json), [perbaikan skin mask](tests/results/skin-fit.json), [geometry](tests/results/catalog-geometry.json), [browser](tests/results/browser.json), [regression](tests/results/release-regression.json), [FBX](tests/results/fbx-roundtrip.json).
+Hasil teknis: [audit fitting browser](tests/results/fitting-browser.json), [kontinuitas kulit](tests/results/skin-continuity.json), [audit pasangan](tests/results/pairwise-fit.json), [perbaikan skin mask](tests/results/skin-fit.json), [geometry](tests/results/catalog-geometry.json), [browser](tests/results/browser.json), [regression](tests/results/release-regression.json), [FBX](tests/results/fbx-roundtrip.json).
 
 **Batasan saat ini:** pakaian dan motif masih interpretasi prosedural; kompatibilitas jenis slot bukan jaminan bebas interseksi pada semua pose. Rambut besar dan mahkota tertentu, jubah dengan tas, serta variasi kain dapat saling bersinggungan. Tidak ada simulasi kain penuh lintas-engine. Project memakai satu base chibi dan presentasi pakaian pria/wanita. Siger pilot mempunyai gelang belakang tertutup; sanggul rendah memberi ruang pada ring. Base-fit 92,59% IoU multi-view pada benchmark awal hanya mengukur siluet, bukan presisi semua pakaian.
 
@@ -321,7 +327,7 @@ Unity users can import an assembled FBX with a Generic rig, or use a compatible 
 
 ### Quality, release and contribution
 
-The current preview has verified all 332 GLBs for finite geometry, compatible bind matrices and normalized weights. Browser regression tests cover 29 preset combinations, all 33 footwear choices, all 16 expressions, nine visemes and rapid independently changed selections. Real Blender, Remotion and HyperFrames samples are included. This is a stylized procedural interpretation of reference art, not a culturally exhaustive reconstruction. Some combinations can still clip, and full cross-engine physics simulation is not guaranteed.
+The current preview has verified all 332 GLBs for finite geometry, compatible bind matrices and normalized weights. Browser regression tests cover 29 preset combinations, all 33 footwear choices, all 16 expressions, nine visemes and rapid independently changed selections. Real Blender, Remotion and HyperFrames samples are included. This is a stylized procedural interpretation of reference art, not a culturally exhaustive reconstruction. The cloud browser also mounted all 331 modules and rendered 37 outfits in rest, run and jump views. Rest-pose BVH analysis checked 47,286 compatible slot pairs; intersections may be intentional but should be inspected. The body is kept connected using continuous under-clothing fitting. Some combinations can still clip, and full cross-engine physics simulation is not guaranteed.
 
 Report an issue with the affected module IDs, motion/expression, viewport angle and a screenshot. Use a feature branch, retain canonical rig naming, document reference sheets, add a regression test and submit an actual render preview. Use release tags and attached downloadable packages, not duplicated version directories.
 

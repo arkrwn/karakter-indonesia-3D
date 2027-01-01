@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.2-preview
+
+- Moved Studio to GitHub Pages with custom domain 3dstudio.projects.rie.my.id.
+- Added Studio guide and Fit Check camera; badge is Preview.
+- Repaired 472 misclassified arm faces, authored exact anatomical cuff planes, and retained the continuous body under clothing.
+- Cloud audit: all 331 modules mounted, 37 outfits in rest/run/jump, 47,286 compatible slot pairs checked; fit warnings are potential rest-pose contacts, not collision-free certification.
+- Rebuilt sample asset and generated actual updated README galleries.
+
 ## 0.2.1-preview
 
 - Modernized responsive Studio, Indonesian UI, separate explicit presets and independent mix-and-match browsing.
