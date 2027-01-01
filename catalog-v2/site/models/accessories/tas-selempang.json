@@ -1,0 +1,14 @@
+{
+  "id": "tas-selempang",
+  "category": "accessories",
+  "references": [
+    65
+  ],
+  "url": "models/accessories/tas-selempang.glb",
+  "parts": [
+    "Satchel",
+    "Selendang"
+  ],
+  "socket": "body",
+  "physics": "bound to parent bones; accessories remain separate reusable geometry"
+}

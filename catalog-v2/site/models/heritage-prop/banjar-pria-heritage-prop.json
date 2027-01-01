@@ -1,0 +1,17 @@
+{
+  "id": "banjar-pria-heritage-prop",
+  "category": "heritage-prop",
+  "references": [
+    76
+  ],
+  "url": "models/heritage-prop/banjar-pria-heritage-prop.glb",
+  "parts": [
+    "Ceremonial_Sheathed_Prop",
+    "Ceremonial_Ornament"
+  ],
+  "role": "pria",
+  "region": "banjar",
+  "style": "heritage-prop",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

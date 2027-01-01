@@ -1,0 +1,18 @@
+{
+  "id": "ntt-pria-belt",
+  "category": "belt",
+  "references": [
+    72
+  ],
+  "url": "models/belt/ntt-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "ntt",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

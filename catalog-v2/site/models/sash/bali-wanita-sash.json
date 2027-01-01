@@ -1,0 +1,16 @@
+{
+  "id": "bali-wanita-sash",
+  "category": "sash",
+  "references": [
+    61
+  ],
+  "url": "models/sash/bali-wanita-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "wanita",
+  "region": "bali",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

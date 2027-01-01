@@ -1,0 +1,39 @@
+{
+  "id": "banjar-pria",
+  "category": "outfits",
+  "references": [
+    76
+  ],
+  "url": "models/outfits/banjar-pria.glb",
+  "parts": [
+    "banjar-pria_Torso",
+    "banjar-pria_Shoulder.L",
+    "banjar-pria_Sleeve.L",
+    "banjar-pria_Cuff.L",
+    "banjar-pria_Shoulder.R",
+    "banjar-pria_Sleeve.R",
+    "banjar-pria_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "banjar",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

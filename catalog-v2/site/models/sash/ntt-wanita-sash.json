@@ -1,0 +1,16 @@
+{
+  "id": "ntt-wanita-sash",
+  "category": "sash",
+  "references": [
+    73
+  ],
+  "url": "models/sash/ntt-wanita-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "wanita",
+  "region": "ntt",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

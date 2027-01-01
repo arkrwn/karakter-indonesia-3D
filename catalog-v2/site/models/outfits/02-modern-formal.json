@@ -1,0 +1,36 @@
+{
+  "id": "02-modern-formal",
+  "category": "outfits",
+  "references": [
+    2
+  ],
+  "url": "models/outfits/02-modern-formal.glb",
+  "parts": [
+    "02-modern-formal_Torso",
+    "02-modern-formal_Shoulder.L",
+    "02-modern-formal_Sleeve.L",
+    "02-modern-formal_Cuff.L",
+    "02-modern-formal_Shoulder.R",
+    "02-modern-formal_Sleeve.R",
+    "02-modern-formal_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Jacket_Lapel",
+    "Jacket_Lapel.001",
+    "Tie"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "forearm",
+    "shin"
+  ],
+  "kind": "formal",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

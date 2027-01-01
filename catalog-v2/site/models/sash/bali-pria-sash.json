@@ -1,0 +1,16 @@
+{
+  "id": "bali-pria-sash",
+  "category": "sash",
+  "references": [
+    60
+  ],
+  "url": "models/sash/bali-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "bali",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

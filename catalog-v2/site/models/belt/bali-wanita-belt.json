@@ -1,0 +1,18 @@
+{
+  "id": "bali-wanita-belt",
+  "category": "belt",
+  "references": [
+    61
+  ],
+  "url": "models/belt/bali-wanita-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "wanita",
+  "region": "bali",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

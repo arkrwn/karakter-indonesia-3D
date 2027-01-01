@@ -1,0 +1,18 @@
+{
+  "id": "palembang-wanita-belt",
+  "category": "belt",
+  "references": [
+    79
+  ],
+  "url": "models/belt/palembang-wanita-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "wanita",
+  "region": "palembang",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

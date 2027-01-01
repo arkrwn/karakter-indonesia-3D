@@ -1,0 +1,16 @@
+{
+  "id": "lampung-pria-sash",
+  "category": "sash",
+  "references": [
+    56
+  ],
+  "url": "models/sash/lampung-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "lampung",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

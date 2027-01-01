@@ -1,0 +1,16 @@
+{
+  "id": "minangkabau-pria-sash",
+  "category": "sash",
+  "references": [
+    58
+  ],
+  "url": "models/sash/minangkabau-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "minangkabau",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

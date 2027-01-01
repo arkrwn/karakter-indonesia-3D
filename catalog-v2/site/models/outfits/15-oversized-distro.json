@@ -1,0 +1,31 @@
+{
+  "id": "15-oversized-distro",
+  "category": "outfits",
+  "references": [
+    15
+  ],
+  "url": "models/outfits/15-oversized-distro.glb",
+  "parts": [
+    "15-oversized-distro_Torso",
+    "15-oversized-distro_Shoulder.L",
+    "15-oversized-distro_Sleeve.L",
+    "15-oversized-distro_Cuff.L",
+    "15-oversized-distro_Shoulder.R",
+    "15-oversized-distro_Sleeve.R",
+    "15-oversized-distro_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh"
+  ],
+  "kind": "oversized",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

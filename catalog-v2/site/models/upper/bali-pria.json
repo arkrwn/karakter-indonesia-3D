@@ -1,0 +1,31 @@
+{
+  "id": "bali-pria",
+  "category": "upper",
+  "references": [
+    60
+  ],
+  "url": "models/upper/bali-pria.glb",
+  "parts": [
+    "bali-pria_Torso",
+    "bali-pria_Shoulder.L",
+    "bali-pria_Sleeve.L",
+    "bali-pria_Cuff.L",
+    "bali-pria_Shoulder.R",
+    "bali-pria_Sleeve.R",
+    "bali-pria_Cuff.R",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "bali",
+  "coverage": [
+    "torso",
+    "upperarm"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

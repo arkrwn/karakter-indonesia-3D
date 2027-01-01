@@ -1,0 +1,24 @@
+{
+  "id": "05-nusantara",
+  "category": "lower",
+  "references": [
+    5
+  ],
+  "url": "models/lower/05-nusantara.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

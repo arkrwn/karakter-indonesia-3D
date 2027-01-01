@@ -1,0 +1,31 @@
+{
+  "id": "18-kaos-tato",
+  "category": "outfits",
+  "references": [
+    18
+  ],
+  "url": "models/outfits/18-kaos-tato.glb",
+  "parts": [
+    "18-kaos-tato_Torso",
+    "18-kaos-tato_Shoulder.L",
+    "18-kaos-tato_Sleeve.L",
+    "18-kaos-tato_Cuff.L",
+    "18-kaos-tato_Shoulder.R",
+    "18-kaos-tato_Sleeve.R",
+    "18-kaos-tato_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh"
+  ],
+  "kind": "tattoo",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

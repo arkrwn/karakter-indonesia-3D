@@ -1,0 +1,18 @@
+{
+  "id": "maluku-pria-belt",
+  "category": "belt",
+  "references": [
+    70
+  ],
+  "url": "models/belt/maluku-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "maluku",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "palembang-pria-belt",
+  "category": "belt",
+  "references": [
+    78
+  ],
+  "url": "models/belt/palembang-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "palembang",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "bugis-makassar-pria",
+  "category": "upper",
+  "references": [
+    64
+  ],
+  "url": "models/upper/bugis-makassar-pria.glb",
+  "parts": [
+    "bugis-makassar-pria_Torso",
+    "bugis-makassar-pria_Shoulder.L",
+    "bugis-makassar-pria_Sleeve.L",
+    "bugis-makassar-pria_Cuff.L",
+    "bugis-makassar-pria_Shoulder.R",
+    "bugis-makassar-pria_Sleeve.R",
+    "bugis-makassar-pria_Cuff.R",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "bugis-makassar",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "forearm"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

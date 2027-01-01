@@ -1,0 +1,18 @@
+{
+  "id": "banjar-pria-belt",
+  "category": "belt",
+  "references": [
+    76
+  ],
+  "url": "models/belt/banjar-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "banjar",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

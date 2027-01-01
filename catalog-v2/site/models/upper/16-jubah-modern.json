@@ -1,0 +1,27 @@
+{
+  "id": "16-jubah-modern",
+  "category": "upper",
+  "references": [
+    16
+  ],
+  "url": "models/upper/16-jubah-modern.glb",
+  "parts": [
+    "16-jubah-modern_Torso",
+    "16-jubah-modern_Shoulder.L",
+    "16-jubah-modern_Sleeve.L",
+    "16-jubah-modern_Cuff.L",
+    "16-jubah-modern_Shoulder.R",
+    "16-jubah-modern_Sleeve.R",
+    "16-jubah-modern_Cuff.R",
+    "Chest_Emblem"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "forearm"
+  ],
+  "kind": "cape",
+  "status": "independently selectable garment segment"
+}

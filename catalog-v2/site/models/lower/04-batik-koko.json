@@ -1,0 +1,23 @@
+{
+  "id": "04-batik-koko",
+  "category": "lower",
+  "references": [
+    4
+  ],
+  "url": "models/lower/04-batik-koko.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "batik",
+  "status": "independently selectable garment segment"
+}

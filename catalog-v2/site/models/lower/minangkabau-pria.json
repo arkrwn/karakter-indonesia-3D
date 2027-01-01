@@ -1,0 +1,24 @@
+{
+  "id": "minangkabau-pria",
+  "category": "lower",
+  "references": [
+    58
+  ],
+  "url": "models/lower/minangkabau-pria.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "pria",
+  "region": "minangkabau",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

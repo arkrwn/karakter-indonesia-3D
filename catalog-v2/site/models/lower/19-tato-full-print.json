@@ -1,0 +1,22 @@
+{
+  "id": "19-tato-full-print",
+  "category": "lower",
+  "references": [
+    19
+  ],
+  "url": "models/lower/19-tato-full-print.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "hips",
+    "thigh"
+  ],
+  "kind": "tattoo",
+  "status": "independently selectable garment segment"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "papua-wanita-belt",
+  "category": "belt",
+  "references": [
+    69
+  ],
+  "url": "models/belt/papua-wanita-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "wanita",
+  "region": "papua",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

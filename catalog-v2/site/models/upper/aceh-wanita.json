@@ -1,0 +1,39 @@
+{
+  "id": "aceh-wanita",
+  "category": "upper",
+  "references": [
+    75
+  ],
+  "url": "models/upper/aceh-wanita.glb",
+  "parts": [
+    "aceh-wanita_Torso",
+    "aceh-wanita_Shoulder.L",
+    "aceh-wanita_Sleeve.L",
+    "aceh-wanita_Cuff.L",
+    "aceh-wanita_Shoulder.R",
+    "aceh-wanita_Sleeve.R",
+    "aceh-wanita_Cuff.R",
+    "Woven_Bodice_Edge",
+    "Woven_Bodice_Edge.001",
+    "Woven_Bodice_Edge.002",
+    "Woven_Bodice_Edge.003",
+    "Woven_Bodice_Edge.004",
+    "Shoulder_Embroidery",
+    "Shoulder_Embroidery.001",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "wanita",
+  "region": "aceh",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "forearm"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

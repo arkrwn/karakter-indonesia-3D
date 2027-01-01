@@ -1,0 +1,24 @@
+{
+  "id": "bugis-makassar-pria",
+  "category": "lower",
+  "references": [
+    64
+  ],
+  "url": "models/lower/bugis-makassar-pria.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "pria",
+  "region": "bugis-makassar",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

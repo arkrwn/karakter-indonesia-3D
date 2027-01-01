@@ -1,0 +1,26 @@
+{
+  "id": "05-nusantara",
+  "category": "upper",
+  "references": [
+    5
+  ],
+  "url": "models/upper/05-nusantara.glb",
+  "parts": [
+    "05-nusantara_Torso",
+    "05-nusantara_Shoulder.L",
+    "05-nusantara_Sleeve.L",
+    "05-nusantara_Cuff.L",
+    "05-nusantara_Shoulder.R",
+    "05-nusantara_Sleeve.R",
+    "05-nusantara_Cuff.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "forearm"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

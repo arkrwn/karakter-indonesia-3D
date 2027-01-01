@@ -1,0 +1,22 @@
+{
+  "id": "01-modern-casual",
+  "category": "lower",
+  "references": [
+    1
+  ],
+  "url": "models/lower/01-modern-casual.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "hips",
+    "thigh"
+  ],
+  "kind": "hoodie",
+  "status": "independently selectable garment segment"
+}

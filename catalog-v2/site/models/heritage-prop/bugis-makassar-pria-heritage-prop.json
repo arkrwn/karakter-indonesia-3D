@@ -1,0 +1,17 @@
+{
+  "id": "bugis-makassar-pria-heritage-prop",
+  "category": "heritage-prop",
+  "references": [
+    64
+  ],
+  "url": "models/heritage-prop/bugis-makassar-pria-heritage-prop.glb",
+  "parts": [
+    "Ceremonial_Sheathed_Prop",
+    "Ceremonial_Ornament"
+  ],
+  "role": "pria",
+  "region": "bugis-makassar",
+  "style": "heritage-prop",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

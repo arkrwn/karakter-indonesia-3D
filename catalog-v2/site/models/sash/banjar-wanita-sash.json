@@ -1,0 +1,16 @@
+{
+  "id": "banjar-wanita-sash",
+  "category": "sash",
+  "references": [
+    77
+  ],
+  "url": "models/sash/banjar-wanita-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "wanita",
+  "region": "banjar",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

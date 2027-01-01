@@ -1,0 +1,24 @@
+{
+  "id": "bugis-makassar-wanita",
+  "category": "lower",
+  "references": [
+    65
+  ],
+  "url": "models/lower/bugis-makassar-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "wanita",
+  "region": "bugis-makassar",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

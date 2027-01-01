@@ -1,0 +1,21 @@
+{
+  "id": "bugis-makassar-pria-bracelet",
+  "category": "bracelet",
+  "references": [
+    64
+  ],
+  "url": "models/bracelet/bugis-makassar-pria-bracelet.glb",
+  "parts": [
+    "Wrist_Cuff",
+    "Wrist_Cuff.001",
+    "Upper_Armlet",
+    "Wrist_Cuff.002",
+    "Wrist_Cuff.003",
+    "Upper_Armlet.001"
+  ],
+  "role": "pria",
+  "region": "bugis-makassar",
+  "style": "bracelet",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

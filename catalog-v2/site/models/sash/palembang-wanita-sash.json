@@ -1,0 +1,16 @@
+{
+  "id": "palembang-wanita-sash",
+  "category": "sash",
+  "references": [
+    79
+  ],
+  "url": "models/sash/palembang-wanita-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "wanita",
+  "region": "palembang",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

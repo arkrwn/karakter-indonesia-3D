@@ -1,0 +1,18 @@
+{
+  "id": "dayak-pria-belt",
+  "category": "belt",
+  "references": [
+    66
+  ],
+  "url": "models/belt/dayak-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "dayak",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

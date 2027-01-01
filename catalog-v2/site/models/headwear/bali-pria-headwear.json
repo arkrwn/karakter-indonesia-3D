@@ -1,0 +1,18 @@
+{
+  "id": "bali-pria-headwear",
+  "category": "headwear",
+  "references": [
+    60
+  ],
+  "url": "models/headwear/bali-pria-headwear.glb",
+  "parts": [
+    "udeng_Closed_360",
+    "Woven_Fold",
+    "Diagonal_Crown_Trim"
+  ],
+  "role": "pria",
+  "region": "bali",
+  "style": "udeng",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

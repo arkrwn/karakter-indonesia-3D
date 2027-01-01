@@ -1,0 +1,22 @@
+{
+  "id": "15-oversized-distro",
+  "category": "lower",
+  "references": [
+    15
+  ],
+  "url": "models/lower/15-oversized-distro.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "hips",
+    "thigh"
+  ],
+  "kind": "oversized",
+  "status": "independently selectable garment segment"
+}

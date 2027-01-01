@@ -1,0 +1,23 @@
+{
+  "id": "bali-wanita-earrings",
+  "category": "earrings",
+  "references": [
+    61
+  ],
+  "url": "models/earrings/bali-wanita-earrings.glb",
+  "parts": [
+    "Ear_Ornament",
+    "Ear_Drop",
+    "Ear_Ornament.001",
+    "Ear_Drop.001",
+    "Ear_Ornament.002",
+    "Ear_Drop.002",
+    "Ear_Ornament.003",
+    "Ear_Drop.003"
+  ],
+  "role": "wanita",
+  "region": "bali",
+  "style": "earrings",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

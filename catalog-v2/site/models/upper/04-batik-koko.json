@@ -1,0 +1,26 @@
+{
+  "id": "04-batik-koko",
+  "category": "upper",
+  "references": [
+    4
+  ],
+  "url": "models/upper/04-batik-koko.glb",
+  "parts": [
+    "04-batik-koko_Torso",
+    "04-batik-koko_Shoulder.L",
+    "04-batik-koko_Sleeve.L",
+    "04-batik-koko_Cuff.L",
+    "04-batik-koko_Shoulder.R",
+    "04-batik-koko_Sleeve.R",
+    "04-batik-koko_Cuff.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "forearm"
+  ],
+  "kind": "batik",
+  "status": "independently selectable garment segment"
+}

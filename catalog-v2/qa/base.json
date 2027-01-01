@@ -1,0 +1,72 @@
+{
+  "base": "approved bodyfit V2 decimated dressed LOD",
+  "regions": [
+    "head",
+    "torso",
+    "upperarm",
+    "forearm",
+    "hand",
+    "hips",
+    "thigh",
+    "shin",
+    "foot"
+  ],
+  "actions": [
+    "Dance",
+    "Idle",
+    "Jump_Happy",
+    "Jump_Normal",
+    "Lie_Down",
+    "Run",
+    "Run_In_Place",
+    "Sit",
+    "Sneak",
+    "Walk",
+    "Wave_Right"
+  ],
+  "morphs": {
+    "Brow_L": [
+      "brow_raise",
+      "brow_frown",
+      "brow_sad"
+    ],
+    "Brow_R": [
+      "brow_raise",
+      "brow_frown",
+      "brow_sad"
+    ],
+    "Eye_L": [
+      "blink",
+      "squint",
+      "wide",
+      "angry",
+      "sad",
+      "cry",
+      "wink_L"
+    ],
+    "Eye_R": [
+      "blink",
+      "squint",
+      "wide",
+      "angry",
+      "sad",
+      "cry"
+    ],
+    "Mouth_Neutral": [
+      "smile",
+      "laugh",
+      "sad",
+      "flat",
+      "smirk",
+      "viseme_A",
+      "viseme_I",
+      "viseme_U",
+      "viseme_E",
+      "viseme_O",
+      "viseme_MBP",
+      "viseme_FV",
+      "viseme_LDT",
+      "viseme_SZCH"
+    ]
+  }
+}

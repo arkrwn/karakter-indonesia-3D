@@ -1,0 +1,16 @@
+{
+  "id": "aceh-pria-sash",
+  "category": "sash",
+  "references": [
+    74
+  ],
+  "url": "models/sash/aceh-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "aceh",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

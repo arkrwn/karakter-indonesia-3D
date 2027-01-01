@@ -1,0 +1,10 @@
+{
+  "body_components": 1,
+  "discarded_components": 0,
+  "body_watertight": true,
+  "body_winding_consistent": true,
+  "body_vertices": 107886,
+  "body_triangles": 215768,
+  "facial_parts": 5,
+  "status": "clean reference-fit sculpt candidate; face neutral curves separate; retopology, shape keys and rigging pending"
+}

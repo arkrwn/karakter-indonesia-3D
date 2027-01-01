@@ -1,0 +1,33 @@
+{
+  "id": "ntt-wanita-footwear",
+  "category": "footwear",
+  "references": [
+    73
+  ],
+  "url": "models/footwear/ntt-wanita-footwear.glb",
+  "parts": [
+    "Sole.L",
+    "Toe_Box.L",
+    "SandalStrap.L",
+    "Tread.L0",
+    "Tread.L1",
+    "Tread.L2",
+    "Tread.L3",
+    "Tread.L4",
+    "Sole.R",
+    "Toe_Box.R",
+    "SandalStrap.R",
+    "Tread.R0",
+    "Tread.R1",
+    "Tread.R2",
+    "Tread.R3",
+    "Tread.R4"
+  ],
+  "role": "wanita",
+  "region": "ntt",
+  "style": "selop",
+  "coverage": [
+    "foot"
+  ],
+  "status": "V2 corrected footwear colors"
+}

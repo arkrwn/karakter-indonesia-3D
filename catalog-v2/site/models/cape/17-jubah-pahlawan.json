@@ -1,0 +1,16 @@
+{
+  "id": "17-jubah-pahlawan",
+  "category": "cape",
+  "references": [
+    17
+  ],
+  "url": "models/cape/17-jubah-pahlawan.glb",
+  "parts": [
+    "Cape_Cloth"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [],
+  "kind": "hero",
+  "status": "independently selectable garment segment"
+}

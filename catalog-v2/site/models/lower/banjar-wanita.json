@@ -1,0 +1,24 @@
+{
+  "id": "banjar-wanita",
+  "category": "lower",
+  "references": [
+    77
+  ],
+  "url": "models/lower/banjar-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "wanita",
+  "region": "banjar",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

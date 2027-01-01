@@ -1,0 +1,13 @@
+{
+  "id": "topi",
+  "category": "accessories",
+  "references": [
+    74
+  ],
+  "url": "models/accessories/topi.glb",
+  "parts": [
+    "Hat_Crown",
+    "Hat_Brim"
+  ],
+  "socket": "head"
+}

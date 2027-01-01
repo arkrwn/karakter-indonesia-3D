@@ -1,0 +1,39 @@
+{
+  "id": "dayak-pria",
+  "category": "outfits",
+  "references": [
+    66
+  ],
+  "url": "models/outfits/dayak-pria.glb",
+  "parts": [
+    "dayak-pria_Torso",
+    "dayak-pria_Shoulder.L",
+    "dayak-pria_Sleeve.L",
+    "dayak-pria_Cuff.L",
+    "dayak-pria_Shoulder.R",
+    "dayak-pria_Sleeve.R",
+    "dayak-pria_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "dayak",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

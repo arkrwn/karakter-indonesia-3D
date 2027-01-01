@@ -1,0 +1,23 @@
+{
+  "id": "betawi-pria",
+  "category": "lower",
+  "references": [
+    80
+  ],
+  "url": "models/lower/betawi-pria.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "pria",
+  "region": "betawi",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

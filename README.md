@@ -2,11 +2,14 @@
 
 A free-to-use Indonesian stylized 3D character library, authored from Indonesian character design sheets. Shared Blender sources, reusable rigs, interchangeable outfits, expressions, animations, and game/web-oriented GLB exports.
 
-**Status: v0.1.0-dev / private pre-release.** The included JPG sheets are specifications, not existing 3D models. Assets are reconstructed procedurally in Blender: 54 GLB and 54 corresponding Blender files (5 bases, 14 hair, 19 outfits, 6 footwear and 10 accessory sets), plus 5 base FBX exports. Sixteen expressions, nine visemes, 11 motions and experimental secondary physics are included. Do not interpret the full reference catalogue as already implemented or production-certified. See [coverage](docs/COVERAGE.md) and [validation](docs/VALIDATION.md).
+**V2 interactive development preview:** [Open 3D Indo Char Studio](https://indochar-studio.vastbeaver32.chatgpt.site) (public Cloudflare-hosted demo; this source repository remains private).
+
+Built on the accepted multi-view V2 body-fit, the preview includes 106 design sheets, 13 regional traditions in male/female presentations, 37 full outfit designs, 15 hair designs, 331 interchangeable modules (332 GLBs including the base), 5 skin tones, 16 expressions, 9 visemes and 11 FK animation clips. Tops, bottoms, capes and accessories are individually selectable. [V2 documentation and verified limitations](catalog-v2/README.md). The earlier v0.1.0-dev data remains below for compatibility. The V2 generated meshes are procedural interpretations of the sheets, not photogrammetrically exact reconstructions or production-certified collision-free assets.
 
 ## Directory structure
 
-- `source/sheets/`: original unmodified reference JPGs (80 files, 79 unique by SHA-256).
+- `source/sheets/`: original unmodified reference JPGs (106 files).
+- `catalog-v2/`: accepted V2 rig, modular GLB catalogue, native Blender and FBX assets, interactive HTML studio, examples and QA.
 - `characters/base/`: common character skeleton and five skin-tone variants (.blend and .glb).
 - `assets/`: modular hair, outfits, shoes, accessories and secondary-motion descriptions as developed.
 - `rigs/`: naming, retargeting maps, and authoring controls.

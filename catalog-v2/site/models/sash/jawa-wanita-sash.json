@@ -1,0 +1,16 @@
+{
+  "id": "jawa-wanita-sash",
+  "category": "sash",
+  "references": [
+    63
+  ],
+  "url": "models/sash/jawa-wanita-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "wanita",
+  "region": "jawa",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "52-sanggul-modern",
+  "category": "hair",
+  "references": [
+    52
+  ],
+  "url": "models/hair/52-sanggul-modern.glb",
+  "parts": [
+    "Scalp",
+    "PulledLock_0",
+    "PulledLock_1",
+    "PulledLock_2",
+    "PulledLock_3",
+    "PulledLock_4",
+    "PulledLock_5",
+    "PulledLock_6",
+    "PulledLock_7",
+    "PulledLock_8",
+    "Bun",
+    "BunRidge_0",
+    "BunRidge_1",
+    "BunRidge_2",
+    "BunRidge_3"
+  ],
+  "secondary_chains": [],
+  "status": "V2 rig, runtime spring chains"
+}

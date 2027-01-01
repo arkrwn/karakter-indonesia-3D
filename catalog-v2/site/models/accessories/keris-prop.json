@@ -1,0 +1,14 @@
+{
+  "id": "keris-prop",
+  "category": "accessories",
+  "references": [
+    65
+  ],
+  "url": "models/accessories/keris-prop.glb",
+  "parts": [
+    "Decorative_Sheath",
+    "Decorative_Handle"
+  ],
+  "socket": "body",
+  "physics": "bound to parent bones; accessories remain separate reusable geometry"
+}

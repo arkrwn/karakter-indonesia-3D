@@ -1,0 +1,39 @@
+{
+  "id": "maluku-pria",
+  "category": "outfits",
+  "references": [
+    70
+  ],
+  "url": "models/outfits/maluku-pria.glb",
+  "parts": [
+    "maluku-pria_Torso",
+    "maluku-pria_Shoulder.L",
+    "maluku-pria_Sleeve.L",
+    "maluku-pria_Cuff.L",
+    "maluku-pria_Shoulder.R",
+    "maluku-pria_Sleeve.R",
+    "maluku-pria_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "maluku",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "forearm",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

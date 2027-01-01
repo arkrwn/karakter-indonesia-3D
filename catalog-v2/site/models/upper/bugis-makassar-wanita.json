@@ -1,0 +1,38 @@
+{
+  "id": "bugis-makassar-wanita",
+  "category": "upper",
+  "references": [
+    65
+  ],
+  "url": "models/upper/bugis-makassar-wanita.glb",
+  "parts": [
+    "bugis-makassar-wanita_Torso",
+    "bugis-makassar-wanita_Shoulder.L",
+    "bugis-makassar-wanita_Sleeve.L",
+    "bugis-makassar-wanita_Cuff.L",
+    "bugis-makassar-wanita_Shoulder.R",
+    "bugis-makassar-wanita_Sleeve.R",
+    "bugis-makassar-wanita_Cuff.R",
+    "Woven_Bodice_Edge",
+    "Woven_Bodice_Edge.001",
+    "Woven_Bodice_Edge.002",
+    "Woven_Bodice_Edge.003",
+    "Woven_Bodice_Edge.004",
+    "Shoulder_Embroidery",
+    "Shoulder_Embroidery.001",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "wanita",
+  "region": "bugis-makassar",
+  "coverage": [
+    "torso",
+    "upperarm"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

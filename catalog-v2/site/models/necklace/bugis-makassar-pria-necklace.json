@@ -1,0 +1,35 @@
+{
+  "id": "bugis-makassar-pria-necklace",
+  "category": "necklace",
+  "references": [
+    64
+  ],
+  "url": "models/necklace/bugis-makassar-pria-necklace.glb",
+  "parts": [
+    "Necklace_Chain",
+    "Necklace_Bead",
+    "Necklace_Bead.001",
+    "Necklace_Bead.002",
+    "Necklace_Bead.003",
+    "Necklace_Bead.004",
+    "Necklace_Bead.005",
+    "Necklace_Bead.006",
+    "Necklace_Bead.007",
+    "Pendant",
+    "Necklace_Chain.001",
+    "Necklace_Bead.008",
+    "Necklace_Bead.009",
+    "Necklace_Bead.010",
+    "Necklace_Bead.011",
+    "Necklace_Bead.012",
+    "Necklace_Bead.013",
+    "Necklace_Bead.014",
+    "Necklace_Bead.015",
+    "Pendant.001"
+  ],
+  "role": "pria",
+  "region": "bugis-makassar",
+  "style": "necklace",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

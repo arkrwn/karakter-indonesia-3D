@@ -1,0 +1,38 @@
+{
+  "id": "21-chunky-streetwear",
+  "category": "footwear",
+  "references": [
+    21
+  ],
+  "url": "models/footwear/21-chunky-streetwear.glb",
+  "parts": [
+    "Sole.L",
+    "Toe_Box.L",
+    "Upper.L",
+    "Lace.L0",
+    "Lace.L1",
+    "Lace.L2",
+    "Lace.L3",
+    "Tread.L0",
+    "Tread.L1",
+    "Tread.L2",
+    "Tread.L3",
+    "Tread.L4",
+    "Sole.R",
+    "Toe_Box.R",
+    "Upper.R",
+    "Lace.R0",
+    "Lace.R1",
+    "Lace.R2",
+    "Lace.R3",
+    "Tread.R0",
+    "Tread.R1",
+    "Tread.R2",
+    "Tread.R3",
+    "Tread.R4"
+  ],
+  "coverage": [
+    "foot"
+  ],
+  "role": "unisex"
+}

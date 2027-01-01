@@ -1,0 +1,39 @@
+{
+  "id": "ntt-pria",
+  "category": "outfits",
+  "references": [
+    72
+  ],
+  "url": "models/outfits/ntt-pria.glb",
+  "parts": [
+    "ntt-pria_Torso",
+    "ntt-pria_Shoulder.L",
+    "ntt-pria_Sleeve.L",
+    "ntt-pria_Cuff.L",
+    "ntt-pria_Shoulder.R",
+    "ntt-pria_Sleeve.R",
+    "ntt-pria_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "ntt",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

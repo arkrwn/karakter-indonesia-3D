@@ -1,0 +1,18 @@
+{
+  "id": "bugis-makassar-pria-belt",
+  "category": "belt",
+  "references": [
+    64
+  ],
+  "url": "models/belt/bugis-makassar-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "bugis-makassar",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

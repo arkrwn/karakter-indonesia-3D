@@ -1,0 +1,23 @@
+{
+  "id": "maluku-pria",
+  "category": "lower",
+  "references": [
+    70
+  ],
+  "url": "models/lower/maluku-pria.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "pria",
+  "region": "maluku",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

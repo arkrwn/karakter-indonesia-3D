@@ -1,0 +1,16 @@
+{
+  "id": "ntt-wanita-headwear",
+  "category": "headwear",
+  "references": [
+    73
+  ],
+  "url": "models/headwear/ntt-wanita-headwear.glb",
+  "parts": [
+    "bula-molik_Closed_360"
+  ],
+  "role": "wanita",
+  "region": "ntt",
+  "style": "bula-molik",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

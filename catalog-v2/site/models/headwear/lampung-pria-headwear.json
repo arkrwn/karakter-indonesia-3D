@@ -1,0 +1,16 @@
+{
+  "id": "lampung-pria-headwear",
+  "category": "headwear",
+  "references": [
+    56
+  ],
+  "url": "models/headwear/lampung-pria-headwear.glb",
+  "parts": [
+    "Kopeah_360"
+  ],
+  "role": "pria",
+  "region": "lampung",
+  "style": "kopeah",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

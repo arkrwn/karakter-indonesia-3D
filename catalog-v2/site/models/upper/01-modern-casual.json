@@ -1,0 +1,28 @@
+{
+  "id": "01-modern-casual",
+  "category": "upper",
+  "references": [
+    1
+  ],
+  "url": "models/upper/01-modern-casual.glb",
+  "parts": [
+    "01-modern-casual_Torso",
+    "01-modern-casual_Shoulder.L",
+    "01-modern-casual_Sleeve.L",
+    "01-modern-casual_Cuff.L",
+    "01-modern-casual_Shoulder.R",
+    "01-modern-casual_Sleeve.R",
+    "01-modern-casual_Cuff.R",
+    "Hood_Roll",
+    "Hoodie_Pocket"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "forearm"
+  ],
+  "kind": "hoodie",
+  "status": "independently selectable garment segment"
+}

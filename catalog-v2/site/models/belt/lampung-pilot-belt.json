@@ -1,0 +1,18 @@
+{
+  "id": "lampung-pilot-belt",
+  "category": "belt",
+  "references": [
+    6,
+    56
+  ],
+  "url": "models/belt/lampung-pilot-belt.glb",
+  "region": "lampung",
+  "role": "pria",
+  "style": "pilot-verified",
+  "parts": [
+    "Gold_Belt",
+    "Belt_Emblem"
+  ],
+  "coverage": [],
+  "status": "calibrated pilot pieces; original integrated test separately"
+}

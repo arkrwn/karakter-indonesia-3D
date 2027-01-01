@@ -1,0 +1,16 @@
+{
+  "id": "banjar-pria-sash",
+  "category": "sash",
+  "references": [
+    76
+  ],
+  "url": "models/sash/banjar-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "banjar",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

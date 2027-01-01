@@ -1,0 +1,14 @@
+{
+  "id": "blangkon",
+  "category": "accessories",
+  "references": [
+    74
+  ],
+  "url": "models/accessories/blangkon.glb",
+  "parts": [
+    "blangkon_Band",
+    "blangkon_Wrap",
+    "blangkon_Fold"
+  ],
+  "socket": "head"
+}

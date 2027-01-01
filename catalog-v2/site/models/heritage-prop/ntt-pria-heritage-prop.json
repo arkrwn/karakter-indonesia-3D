@@ -1,0 +1,17 @@
+{
+  "id": "ntt-pria-heritage-prop",
+  "category": "heritage-prop",
+  "references": [
+    72
+  ],
+  "url": "models/heritage-prop/ntt-pria-heritage-prop.glb",
+  "parts": [
+    "Ceremonial_Sheathed_Prop",
+    "Ceremonial_Ornament"
+  ],
+  "role": "pria",
+  "region": "ntt",
+  "style": "heritage-prop",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

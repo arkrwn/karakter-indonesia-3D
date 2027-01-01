@@ -1,0 +1,87 @@
+{
+  "reference": "source/sheets/RUID0f33603944914908a2143f06d0791566.jpg",
+  "metric": "Eight fixed, aligned orthographic views; mean silhouette intersection-over-union, not subjective accuracy",
+  "baseline": 0.830728178274626,
+  "raw_hull": 0.9212674004707362,
+  "triposr": {
+    "tool": "TripoSR",
+    "decision": "REJECTED; no production use. Front was not watertight, both candidates had underarm/face artifacts and poorer all-view silhouette than visual hull.",
+    "front": {
+      "avg_iou": 0.8749931590778174,
+      "triangles": 48668,
+      "watertight": false
+    },
+    "three_quarter": {
+      "avg_iou": 0.7914684888686605,
+      "triangles": 40248,
+      "watertight": true
+    },
+    "peak_gpu_allocated_GiB": 1.89,
+    "inference_seconds": [
+      1.3,
+      1.08
+    ],
+    "visual_hull_iou": 0.9212674004707362
+  },
+  "trellis_refine": {
+    "iou": 0.9046800961158067,
+    "triangles": 1225056,
+    "watertight": false,
+    "seconds": 44.5
+  },
+  "trellis_generate": {
+    "iou": 0.9035223433130503,
+    "triangles": 1689104,
+    "watertight": false,
+    "seconds": 75.9
+  },
+  "clean_bodyfit": {
+    "iou": 0.9259058519422083,
+    "views": [
+      {
+        "name": "front",
+        "iou": 0.9717027474724396
+      },
+      {
+        "name": "right-front",
+        "iou": 0.8836936365983616
+      },
+      {
+        "name": "right",
+        "iou": 0.946712641380574
+      },
+      {
+        "name": "right-back",
+        "iou": 0.904807645542532
+      },
+      {
+        "name": "back",
+        "iou": 0.9698309344299749
+      },
+      {
+        "name": "left-back",
+        "iou": 0.9101334242306194
+      },
+      {
+        "name": "left",
+        "iou": 0.9597565665178646
+      },
+      {
+        "name": "left-front",
+        "iou": 0.8606092193653
+      }
+    ],
+    "topology": {
+      "body_components": 1,
+      "discarded_components": 0,
+      "body_watertight": true,
+      "body_winding_consistent": true,
+      "body_vertices": 107886,
+      "body_triangles": 215768,
+      "facial_parts": 5,
+      "status": "clean reference-fit sculpt candidate; face neutral curves separate; retopology, shape keys and rigging pending"
+    },
+    "blender_import_meshes": 6
+  },
+  "decision": "Retain direct measured body-fit reference, its GLB/preview blend and rebuild scripts. Discard rejected AI model and experimental mesh files; no claim of perfect fidelity, retopology and rigging pending. Original main unchanged."
+}

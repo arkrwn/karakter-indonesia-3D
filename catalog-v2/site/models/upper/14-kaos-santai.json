@@ -1,0 +1,25 @@
+{
+  "id": "14-kaos-santai",
+  "category": "upper",
+  "references": [
+    14
+  ],
+  "url": "models/upper/14-kaos-santai.glb",
+  "parts": [
+    "14-kaos-santai_Torso",
+    "14-kaos-santai_Shoulder.L",
+    "14-kaos-santai_Sleeve.L",
+    "14-kaos-santai_Cuff.L",
+    "14-kaos-santai_Shoulder.R",
+    "14-kaos-santai_Sleeve.R",
+    "14-kaos-santai_Cuff.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm"
+  ],
+  "kind": "casual",
+  "status": "independently selectable garment segment"
+}

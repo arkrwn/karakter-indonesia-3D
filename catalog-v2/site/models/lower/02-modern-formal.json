@@ -1,0 +1,23 @@
+{
+  "id": "02-modern-formal",
+  "category": "lower",
+  "references": [
+    2
+  ],
+  "url": "models/lower/02-modern-formal.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "formal",
+  "status": "independently selectable garment segment"
+}

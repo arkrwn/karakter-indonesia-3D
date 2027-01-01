@@ -1,0 +1,18 @@
+{
+  "id": "maluku-pria-headwear",
+  "category": "headwear",
+  "references": [
+    70
+  ],
+  "url": "models/headwear/maluku-pria-headwear.glb",
+  "parts": [
+    "berang_Closed_360",
+    "Woven_Fold",
+    "Diagonal_Crown_Trim"
+  ],
+  "role": "pria",
+  "region": "maluku",
+  "style": "berang",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

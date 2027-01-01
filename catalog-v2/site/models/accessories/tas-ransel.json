@@ -1,0 +1,16 @@
+{
+  "id": "tas-ransel",
+  "category": "accessories",
+  "references": [
+    65
+  ],
+  "url": "models/accessories/tas-ransel.glb",
+  "parts": [
+    "Backpack",
+    "FrontPocket",
+    "Strap-1",
+    "Strap1"
+  ],
+  "socket": "body",
+  "physics": "bound to parent bones; accessories remain separate reusable geometry"
+}

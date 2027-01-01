@@ -1,0 +1,24 @@
+{
+  "id": "jawa-pria",
+  "category": "lower",
+  "references": [
+    62
+  ],
+  "url": "models/lower/jawa-pria.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "pria",
+  "region": "jawa",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

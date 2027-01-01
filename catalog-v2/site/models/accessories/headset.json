@@ -1,0 +1,15 @@
+{
+  "id": "headset",
+  "category": "accessories",
+  "references": [
+    74
+  ],
+  "url": "models/accessories/headset.glb",
+  "parts": [
+    "Headband",
+    "EarPad-1",
+    "EarPad1"
+  ],
+  "socket": "head",
+  "physics": "bound to parent bones; accessories remain separate reusable geometry"
+}

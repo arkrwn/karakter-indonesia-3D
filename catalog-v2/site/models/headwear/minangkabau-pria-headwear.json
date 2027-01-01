@@ -1,0 +1,18 @@
+{
+  "id": "minangkabau-pria-headwear",
+  "category": "headwear",
+  "references": [
+    58
+  ],
+  "url": "models/headwear/minangkabau-pria-headwear.glb",
+  "parts": [
+    "deta_Closed_360",
+    "Woven_Fold",
+    "Diagonal_Crown_Trim"
+  ],
+  "role": "pria",
+  "region": "minangkabau",
+  "style": "deta",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

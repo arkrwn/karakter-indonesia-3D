@@ -1,0 +1,31 @@
+{
+  "id": "14-kaos-santai",
+  "category": "outfits",
+  "references": [
+    14
+  ],
+  "url": "models/outfits/14-kaos-santai.glb",
+  "parts": [
+    "14-kaos-santai_Torso",
+    "14-kaos-santai_Shoulder.L",
+    "14-kaos-santai_Sleeve.L",
+    "14-kaos-santai_Cuff.L",
+    "14-kaos-santai_Shoulder.R",
+    "14-kaos-santai_Sleeve.R",
+    "14-kaos-santai_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh"
+  ],
+  "kind": "casual",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

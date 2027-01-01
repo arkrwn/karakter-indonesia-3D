@@ -1,0 +1,18 @@
+{
+  "id": "betawi-pria-headwear",
+  "category": "headwear",
+  "references": [
+    80
+  ],
+  "url": "models/headwear/betawi-pria-headwear.glb",
+  "parts": [
+    "peci-betawi_Cap_360",
+    "Cap_Top",
+    "Cap_Badge"
+  ],
+  "role": "pria",
+  "region": "betawi",
+  "style": "peci-betawi",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "aceh-wanita-belt",
+  "category": "belt",
+  "references": [
+    75
+  ],
+  "url": "models/belt/aceh-wanita-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "wanita",
+  "region": "aceh",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

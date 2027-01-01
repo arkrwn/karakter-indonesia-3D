@@ -1,0 +1,20 @@
+{
+  "id": "42-undercut",
+  "category": "hair",
+  "references": [
+    42
+  ],
+  "url": "models/hair/42-undercut.glb",
+  "parts": [
+    "Scalp",
+    "SculptedSweep_0",
+    "SculptedSweep_1",
+    "SculptedSweep_2",
+    "SculptedSweep_3",
+    "SculptedSweep_4",
+    "SculptedSweep_5",
+    "SculptedSweep_6"
+  ],
+  "secondary_chains": [],
+  "status": "V2 rig, runtime spring chains"
+}

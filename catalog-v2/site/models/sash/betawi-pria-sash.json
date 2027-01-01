@@ -1,0 +1,16 @@
+{
+  "id": "betawi-pria-sash",
+  "category": "sash",
+  "references": [
+    80
+  ],
+  "url": "models/sash/betawi-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "betawi",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

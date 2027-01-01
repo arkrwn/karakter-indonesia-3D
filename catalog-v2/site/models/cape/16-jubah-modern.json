@@ -1,0 +1,16 @@
+{
+  "id": "16-jubah-modern",
+  "category": "cape",
+  "references": [
+    16
+  ],
+  "url": "models/cape/16-jubah-modern.glb",
+  "parts": [
+    "Cape_Cloth"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [],
+  "kind": "cape",
+  "status": "independently selectable garment segment"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "betawi-pria",
+  "category": "upper",
+  "references": [
+    80
+  ],
+  "url": "models/upper/betawi-pria.glb",
+  "parts": [
+    "betawi-pria_Torso",
+    "betawi-pria_Shoulder.L",
+    "betawi-pria_Sleeve.L",
+    "betawi-pria_Cuff.L",
+    "betawi-pria_Shoulder.R",
+    "betawi-pria_Sleeve.R",
+    "betawi-pria_Cuff.R",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "betawi",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "forearm"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

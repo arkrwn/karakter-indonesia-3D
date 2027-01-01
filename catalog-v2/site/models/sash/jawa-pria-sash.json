@@ -1,0 +1,16 @@
+{
+  "id": "jawa-pria-sash",
+  "category": "sash",
+  "references": [
+    62
+  ],
+  "url": "models/sash/jawa-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "jawa",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

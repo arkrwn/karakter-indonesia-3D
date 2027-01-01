@@ -1,0 +1,24 @@
+{
+  "id": "bali-wanita",
+  "category": "lower",
+  "references": [
+    61
+  ],
+  "url": "models/lower/bali-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "wanita",
+  "region": "bali",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "17-jubah-pahlawan",
+  "category": "upper",
+  "references": [
+    17
+  ],
+  "url": "models/upper/17-jubah-pahlawan.glb",
+  "parts": [
+    "17-jubah-pahlawan_Torso",
+    "17-jubah-pahlawan_Shoulder.L",
+    "17-jubah-pahlawan_Sleeve.L",
+    "17-jubah-pahlawan_Cuff.L",
+    "17-jubah-pahlawan_Shoulder.R",
+    "17-jubah-pahlawan_Sleeve.R",
+    "17-jubah-pahlawan_Cuff.R",
+    "Chest_Plate",
+    "Chest_Trim",
+    "Chest_Crest",
+    "Hero_Waist_Belt",
+    "Layered_Pauldron",
+    "Pauldron_Trim",
+    "Bracer",
+    "Bracer_Trim",
+    "Layered_Pauldron.001",
+    "Pauldron_Trim.001",
+    "Bracer.001",
+    "Bracer_Trim.001",
+    "Chest_Emblem"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "forearm"
+  ],
+  "kind": "hero",
+  "status": "independently selectable garment segment"
+}

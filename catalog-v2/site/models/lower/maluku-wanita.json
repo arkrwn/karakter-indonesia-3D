@@ -1,0 +1,24 @@
+{
+  "id": "maluku-wanita",
+  "category": "lower",
+  "references": [
+    71
+  ],
+  "url": "models/lower/maluku-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "wanita",
+  "region": "maluku",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

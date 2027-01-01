@@ -1,0 +1,21 @@
+{
+  "id": "dayak-pria-bracelet",
+  "category": "bracelet",
+  "references": [
+    66
+  ],
+  "url": "models/bracelet/dayak-pria-bracelet.glb",
+  "parts": [
+    "Wrist_Cuff",
+    "Wrist_Cuff.001",
+    "Upper_Armlet",
+    "Wrist_Cuff.002",
+    "Wrist_Cuff.003",
+    "Upper_Armlet.001"
+  ],
+  "role": "pria",
+  "region": "dayak",
+  "style": "bracelet",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

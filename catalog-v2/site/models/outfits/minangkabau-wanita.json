@@ -1,0 +1,46 @@
+{
+  "id": "minangkabau-wanita",
+  "category": "outfits",
+  "references": [
+    59
+  ],
+  "url": "models/outfits/minangkabau-wanita.glb",
+  "parts": [
+    "minangkabau-wanita_Torso",
+    "minangkabau-wanita_Shoulder.L",
+    "minangkabau-wanita_Sleeve.L",
+    "minangkabau-wanita_Cuff.L",
+    "minangkabau-wanita_Shoulder.R",
+    "minangkabau-wanita_Sleeve.R",
+    "minangkabau-wanita_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap",
+    "Woven_Bodice_Edge",
+    "Woven_Bodice_Edge.001",
+    "Woven_Bodice_Edge.002",
+    "Woven_Bodice_Edge.003",
+    "Woven_Bodice_Edge.004",
+    "Shoulder_Embroidery",
+    "Shoulder_Embroidery.001",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "wanita",
+  "region": "minangkabau",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

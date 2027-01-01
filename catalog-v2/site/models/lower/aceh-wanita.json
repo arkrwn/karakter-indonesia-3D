@@ -1,0 +1,24 @@
+{
+  "id": "aceh-wanita",
+  "category": "lower",
+  "references": [
+    75
+  ],
+  "url": "models/lower/aceh-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "wanita",
+  "region": "aceh",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

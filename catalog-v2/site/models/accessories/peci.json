@@ -1,0 +1,13 @@
+{
+  "id": "peci",
+  "category": "accessories",
+  "references": [
+    74
+  ],
+  "url": "models/accessories/peci.glb",
+  "parts": [
+    "peci",
+    "CrownTop"
+  ],
+  "socket": "head"
+}

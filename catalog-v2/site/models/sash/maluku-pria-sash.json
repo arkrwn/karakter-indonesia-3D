@@ -1,0 +1,16 @@
+{
+  "id": "maluku-pria-sash",
+  "category": "sash",
+  "references": [
+    70
+  ],
+  "url": "models/sash/maluku-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "maluku",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

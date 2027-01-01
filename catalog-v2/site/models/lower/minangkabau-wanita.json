@@ -1,0 +1,24 @@
+{
+  "id": "minangkabau-wanita",
+  "category": "lower",
+  "references": [
+    59
+  ],
+  "url": "models/lower/minangkabau-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "wanita",
+  "region": "minangkabau",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

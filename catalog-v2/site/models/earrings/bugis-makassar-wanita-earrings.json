@@ -1,0 +1,23 @@
+{
+  "id": "bugis-makassar-wanita-earrings",
+  "category": "earrings",
+  "references": [
+    65
+  ],
+  "url": "models/earrings/bugis-makassar-wanita-earrings.glb",
+  "parts": [
+    "Ear_Ornament",
+    "Ear_Drop",
+    "Ear_Ornament.001",
+    "Ear_Drop.001",
+    "Ear_Ornament.002",
+    "Ear_Drop.002",
+    "Ear_Ornament.003",
+    "Ear_Drop.003"
+  ],
+  "role": "wanita",
+  "region": "bugis-makassar",
+  "style": "earrings",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

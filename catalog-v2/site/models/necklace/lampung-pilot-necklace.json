@@ -1,0 +1,40 @@
+{
+  "id": "lampung-pilot-necklace",
+  "category": "necklace",
+  "references": [
+    6,
+    56
+  ],
+  "url": "models/necklace/lampung-pilot-necklace.glb",
+  "region": "lampung",
+  "role": "pria",
+  "style": "pilot-verified",
+  "parts": [
+    "Necklace_Chain_0",
+    "Necklace_Bead",
+    "Necklace_Bead.001",
+    "Necklace_Bead.002",
+    "Necklace_Bead.003",
+    "Necklace_Bead.004",
+    "Necklace_Bead.005",
+    "Necklace_Bead.006",
+    "Necklace_Bead.007",
+    "Necklace_Bead.008",
+    "Crescent_Medallion_0",
+    "Crescent_Emblem_0",
+    "Necklace_Chain_1",
+    "Necklace_Bead.009",
+    "Necklace_Bead.010",
+    "Necklace_Bead.011",
+    "Necklace_Bead.012",
+    "Necklace_Bead.013",
+    "Necklace_Bead.014",
+    "Necklace_Bead.015",
+    "Necklace_Bead.016",
+    "Necklace_Bead.017",
+    "Crescent_Medallion_1",
+    "Crescent_Emblem_1"
+  ],
+  "coverage": [],
+  "status": "calibrated pilot pieces; original integrated test separately"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "43-comma",
+  "category": "hair",
+  "references": [
+    43
+  ],
+  "url": "models/hair/43-comma.glb",
+  "parts": [
+    "Scalp",
+    "SculptedSweep_0",
+    "SculptedSweep_1",
+    "SculptedSweep_2",
+    "SculptedSweep_3",
+    "SculptedSweep_4",
+    "SculptedSweep_5",
+    "SculptedSweep_6"
+  ],
+  "secondary_chains": [],
+  "status": "V2 rig, runtime spring chains"
+}

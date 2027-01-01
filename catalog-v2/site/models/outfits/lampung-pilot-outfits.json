@@ -1,0 +1,42 @@
+{
+  "id": "lampung-pilot-outfits",
+  "category": "outfits",
+  "references": [
+    6,
+    56
+  ],
+  "url": "models/outfits/lampung-pilot-outfits.glb",
+  "region": "lampung",
+  "role": "pria",
+  "style": "pilot-verified",
+  "parts": [
+    "Kurung_Torso",
+    "Collar_Gold",
+    "Kurung_Opening_Trim",
+    "Gold_Button",
+    "Gold_Button.001",
+    "Gold_Button.002",
+    "Gold_Button.003",
+    "Shoulder.L",
+    "Kurung_Sleeve.L",
+    "Cuff_gold.L",
+    "White_Trousers.L",
+    "Trouser_Gold_Hem.L",
+    "Shoulder.R",
+    "Kurung_Sleeve.R",
+    "Cuff_gold.R",
+    "White_Trousers.R",
+    "Trouser_Gold_Hem.R",
+    "Tapis_Wrap",
+    "Tapis_Front_Panel"
+  ],
+  "coverage": [
+    "torso",
+    "hips",
+    "thigh",
+    "shin",
+    "upperarm",
+    "forearm"
+  ],
+  "status": "calibrated pilot pieces; original integrated test separately"
+}

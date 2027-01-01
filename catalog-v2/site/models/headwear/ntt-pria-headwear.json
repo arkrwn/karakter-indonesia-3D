@@ -1,0 +1,18 @@
+{
+  "id": "ntt-pria-headwear",
+  "category": "headwear",
+  "references": [
+    72
+  ],
+  "url": "models/headwear/ntt-pria-headwear.glb",
+  "parts": [
+    "Woven_Hat_Crown",
+    "Broad_Woven_Brim",
+    "Decorative_Peak"
+  ],
+  "role": "pria",
+  "region": "ntt",
+  "style": "tiilangga",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

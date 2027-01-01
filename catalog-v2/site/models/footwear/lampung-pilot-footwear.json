@@ -1,0 +1,22 @@
+{
+  "id": "lampung-pilot-footwear",
+  "category": "footwear",
+  "references": [
+    6,
+    56
+  ],
+  "url": "models/footwear/lampung-pilot-footwear.glb",
+  "region": "lampung",
+  "role": "pria",
+  "style": "pilot-verified",
+  "parts": [
+    "Selop_Sole.L",
+    "Selop_Upper.L",
+    "Selop_Sole.R",
+    "Selop_Upper.R"
+  ],
+  "coverage": [
+    "foot"
+  ],
+  "status": "calibrated pilot pieces; original integrated test separately"
+}

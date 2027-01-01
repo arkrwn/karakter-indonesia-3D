@@ -1,0 +1,25 @@
+{
+  "id": "15-oversized-distro",
+  "category": "upper",
+  "references": [
+    15
+  ],
+  "url": "models/upper/15-oversized-distro.glb",
+  "parts": [
+    "15-oversized-distro_Torso",
+    "15-oversized-distro_Shoulder.L",
+    "15-oversized-distro_Sleeve.L",
+    "15-oversized-distro_Cuff.L",
+    "15-oversized-distro_Shoulder.R",
+    "15-oversized-distro_Sleeve.R",
+    "15-oversized-distro_Cuff.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm"
+  ],
+  "kind": "oversized",
+  "status": "independently selectable garment segment"
+}

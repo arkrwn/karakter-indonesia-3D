@@ -1,0 +1,24 @@
+{
+  "id": "lampung-wanita",
+  "category": "lower",
+  "references": [
+    57
+  ],
+  "url": "models/lower/lampung-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "wanita",
+  "region": "lampung",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

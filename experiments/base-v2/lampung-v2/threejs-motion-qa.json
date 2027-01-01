@@ -1,0 +1,17 @@
+{
+  "skinnedMeshes": 98,
+  "clips": [
+    {
+      "name": "Jump_Normal",
+      "duration": 1.5416666269302368,
+      "tracks": 63
+    },
+    {
+      "name": "Run_In_Place",
+      "duration": 1.0416666269302368,
+      "tracks": 63
+    }
+  ],
+  "views": 8,
+  "pass": true
+}

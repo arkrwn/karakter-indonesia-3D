@@ -1,0 +1,16 @@
+{
+  "id": "bugis-makassar-wanita-headwear",
+  "category": "headwear",
+  "references": [
+    65
+  ],
+  "url": "models/headwear/bugis-makassar-wanita-headwear.glb",
+  "parts": [
+    "saloko_Closed_360"
+  ],
+  "role": "wanita",
+  "region": "bugis-makassar",
+  "style": "saloko",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

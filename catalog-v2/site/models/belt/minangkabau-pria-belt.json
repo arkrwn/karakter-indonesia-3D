@@ -1,0 +1,18 @@
+{
+  "id": "minangkabau-pria-belt",
+  "category": "belt",
+  "references": [
+    58
+  ],
+  "url": "models/belt/minangkabau-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "minangkabau",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

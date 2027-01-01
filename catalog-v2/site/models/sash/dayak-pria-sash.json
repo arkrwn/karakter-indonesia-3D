@@ -1,0 +1,16 @@
+{
+  "id": "dayak-pria-sash",
+  "category": "sash",
+  "references": [
+    66
+  ],
+  "url": "models/sash/dayak-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "dayak",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "02-modern-formal",
+  "category": "upper",
+  "references": [
+    2
+  ],
+  "url": "models/upper/02-modern-formal.glb",
+  "parts": [
+    "02-modern-formal_Torso",
+    "02-modern-formal_Shoulder.L",
+    "02-modern-formal_Sleeve.L",
+    "02-modern-formal_Cuff.L",
+    "02-modern-formal_Shoulder.R",
+    "02-modern-formal_Sleeve.R",
+    "02-modern-formal_Cuff.R",
+    "Jacket_Lapel",
+    "Jacket_Lapel.001",
+    "Tie"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "forearm"
+  ],
+  "kind": "formal",
+  "status": "independently selectable garment segment"
+}

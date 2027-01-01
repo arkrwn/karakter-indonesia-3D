@@ -1,0 +1,35 @@
+{
+  "id": "16-jubah-modern",
+  "category": "outfits",
+  "references": [
+    16
+  ],
+  "url": "models/outfits/16-jubah-modern.glb",
+  "parts": [
+    "16-jubah-modern_Torso",
+    "16-jubah-modern_Shoulder.L",
+    "16-jubah-modern_Sleeve.L",
+    "16-jubah-modern_Cuff.L",
+    "16-jubah-modern_Shoulder.R",
+    "16-jubah-modern_Sleeve.R",
+    "16-jubah-modern_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Cape_Cloth",
+    "Chest_Emblem"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "forearm",
+    "shin"
+  ],
+  "kind": "cape",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

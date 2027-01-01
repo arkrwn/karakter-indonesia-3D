@@ -1,0 +1,47 @@
+{
+  "id": "17-jubah-pahlawan",
+  "category": "outfits",
+  "references": [
+    17
+  ],
+  "url": "models/outfits/17-jubah-pahlawan.glb",
+  "parts": [
+    "17-jubah-pahlawan_Torso",
+    "17-jubah-pahlawan_Shoulder.L",
+    "17-jubah-pahlawan_Sleeve.L",
+    "17-jubah-pahlawan_Cuff.L",
+    "17-jubah-pahlawan_Shoulder.R",
+    "17-jubah-pahlawan_Sleeve.R",
+    "17-jubah-pahlawan_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Chest_Plate",
+    "Chest_Trim",
+    "Chest_Crest",
+    "Hero_Waist_Belt",
+    "Layered_Pauldron",
+    "Pauldron_Trim",
+    "Bracer",
+    "Bracer_Trim",
+    "Layered_Pauldron.001",
+    "Pauldron_Trim.001",
+    "Bracer.001",
+    "Bracer_Trim.001",
+    "Cape_Cloth",
+    "Chest_Emblem"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "forearm",
+    "shin"
+  ],
+  "kind": "hero",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

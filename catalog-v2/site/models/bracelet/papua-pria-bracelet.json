@@ -1,0 +1,21 @@
+{
+  "id": "papua-pria-bracelet",
+  "category": "bracelet",
+  "references": [
+    68
+  ],
+  "url": "models/bracelet/papua-pria-bracelet.glb",
+  "parts": [
+    "Wrist_Cuff",
+    "Wrist_Cuff.001",
+    "Upper_Armlet",
+    "Wrist_Cuff.002",
+    "Wrist_Cuff.003",
+    "Upper_Armlet.001"
+  ],
+  "role": "pria",
+  "region": "papua",
+  "style": "bracelet",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

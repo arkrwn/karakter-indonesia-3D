@@ -1,0 +1,16 @@
+{
+  "id": "papua-pria-sash",
+  "category": "sash",
+  "references": [
+    68
+  ],
+  "url": "models/sash/papua-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "papua",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

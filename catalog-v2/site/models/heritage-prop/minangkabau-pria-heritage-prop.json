@@ -1,0 +1,17 @@
+{
+  "id": "minangkabau-pria-heritage-prop",
+  "category": "heritage-prop",
+  "references": [
+    58
+  ],
+  "url": "models/heritage-prop/minangkabau-pria-heritage-prop.glb",
+  "parts": [
+    "Ceremonial_Sheathed_Prop",
+    "Ceremonial_Ornament"
+  ],
+  "role": "pria",
+  "region": "minangkabau",
+  "style": "heritage-prop",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

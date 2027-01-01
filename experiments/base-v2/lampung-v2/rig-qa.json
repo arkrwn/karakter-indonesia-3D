@@ -1,0 +1,796 @@
+{
+  "crown_qa": {
+    "main_shell_nonmanifold_edges": 0,
+    "head_shell_overlap_pairs": 0
+  },
+  "mesh_count": 98,
+  "bone_count": 22,
+  "actions": [
+    "Run_In_Place",
+    "Jump_Normal"
+  ],
+  "weights": {
+    "Body_Dressed_V2": 4.470348358154297e-08,
+    "Brow_L": 0.0,
+    "Brow_R": 0.0,
+    "Eye_L": 0.0,
+    "Eye_R": 0.0,
+    "Mouth_Neutral": 0.0,
+    "Kurung_Torso": 3.725290298461914e-08,
+    "Collar_Gold": 2.9802322387695312e-08,
+    "Kurung_Opening_Trim": 3.166496753692627e-08,
+    "Gold_Button": 2.9802322387695312e-08,
+    "Gold_Button.001": 2.9802322387695312e-08,
+    "Gold_Button.002": 2.9802322387695312e-08,
+    "Gold_Button.003": 2.9802322387695312e-08,
+    "Shoulder.L": 4.190951585769653e-08,
+    "Kurung_Sleeve.L": 2.9802322387695312e-08,
+    "Cuff_gold.L": 2.9802322387695312e-08,
+    "Armlet.L": 2.9802322387695312e-08,
+    "White_Trousers.L": 3.91155481338501e-08,
+    "Trouser_Gold_Hem.L": 0.0,
+    "Selop_Sole.L": 0.0,
+    "Selop_Upper.L": 0.0,
+    "Shoulder.R": 4.470348358154297e-08,
+    "Kurung_Sleeve.R": 2.9802322387695312e-08,
+    "Cuff_gold.R": 2.9802322387695312e-08,
+    "Armlet.R": 2.9802322387695312e-08,
+    "White_Trousers.R": 3.91155481338501e-08,
+    "Trouser_Gold_Hem.R": 0.0,
+    "Selop_Sole.R": 0.0,
+    "Selop_Upper.R": 0.0,
+    "Tapis_Wrap": 2.9802322387695312e-08,
+    "Gold_Belt": 0.0,
+    "Belt_Emblem": 0.0,
+    "Tapis_Front_Panel": 2.9802322387695312e-08,
+    "Necklace_Chain_0": 2.9802322387695312e-08,
+    "Necklace_Bead": 0.0,
+    "Necklace_Bead.001": 0.0,
+    "Necklace_Bead.002": 0.0,
+    "Necklace_Bead.003": 0.0,
+    "Necklace_Bead.004": 0.0,
+    "Necklace_Bead.005": 0.0,
+    "Necklace_Bead.006": 0.0,
+    "Necklace_Bead.007": 0.0,
+    "Necklace_Bead.008": 0.0,
+    "Crescent_Medallion_0": 2.9802322387695312e-08,
+    "Crescent_Emblem_0": 2.9802322387695312e-08,
+    "Necklace_Chain_1": 2.9802322387695312e-08,
+    "Necklace_Bead.009": 0.0,
+    "Necklace_Bead.010": 0.0,
+    "Necklace_Bead.011": 0.0,
+    "Necklace_Bead.012": 0.0,
+    "Necklace_Bead.013": 0.0,
+    "Necklace_Bead.014": 0.0,
+    "Necklace_Bead.015": 0.0,
+    "Necklace_Bead.016": 0.0,
+    "Necklace_Bead.017": 0.0,
+    "Crescent_Medallion_1": 2.9802322387695312e-08,
+    "Crescent_Emblem_1": 2.9802322387695312e-08,
+    "Kopeah_Continuous_Closed_Shell": 0.0,
+    "Kopeah_Lower_Closed_Rim": 0.0,
+    "Kopeah_Upper_Band_Rim": 0.0,
+    "Kopeah_Peak_Closed_Rim": 0.0,
+    "Kopeah_Embossed_Bead": 0.0,
+    "Kopeah_Embossed_Bead.001": 0.0,
+    "Kopeah_Embossed_Bead.002": 0.0,
+    "Kopeah_Embossed_Bead.003": 0.0,
+    "Kopeah_Embossed_Bead.004": 0.0,
+    "Kopeah_Embossed_Bead.005": 0.0,
+    "Kopeah_Embossed_Bead.006": 0.0,
+    "Kopeah_Embossed_Bead.007": 0.0,
+    "Kopeah_Embossed_Bead.008": 0.0,
+    "Kopeah_Embossed_Bead.009": 0.0,
+    "Kopeah_Embossed_Bead.010": 0.0,
+    "Kopeah_Embossed_Bead.011": 0.0,
+    "Kopeah_Embossed_Bead.012": 0.0,
+    "Kopeah_Embossed_Bead.013": 0.0,
+    "Kopeah_Embossed_Bead.014": 0.0,
+    "Kopeah_Embossed_Bead.015": 0.0,
+    "Kopeah_Petal": 0.0,
+    "Kopeah_Petal.001": 0.0,
+    "Kopeah_Petal.002": 0.0,
+    "Kopeah_Petal.003": 0.0,
+    "Kopeah_Petal.004": 0.0,
+    "Kopeah_Petal.005": 0.0,
+    "Kopeah_Flower_Center": 0.0,
+    "Kopeah_Petal.006": 0.0,
+    "Kopeah_Petal.007": 0.0,
+    "Kopeah_Petal.008": 0.0,
+    "Kopeah_Petal.009": 0.0,
+    "Kopeah_Petal.010": 0.0,
+    "Kopeah_Petal.011": 0.0,
+    "Kopeah_Flower_Center.001": 0.0,
+    "Kopeah_Petal.012": 0.0,
+    "Kopeah_Petal.013": 0.0,
+    "Kopeah_Petal.014": 0.0,
+    "Kopeah_Petal.015": 0.0,
+    "Kopeah_Petal.016": 0.0,
+    "Kopeah_Petal.017": 0.0,
+    "Kopeah_Flower_Center.002": 0.0
+  },
+  "poses": [
+    {
+      "action": "Run_In_Place",
+      "frame": 1,
+      "min_z": -0.00322,
+      "max_z": 1.60228,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 2,
+      "min_z": -0.00478,
+      "max_z": 1.60468,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 3,
+      "min_z": -0.00321,
+      "max_z": 1.61103,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 4,
+      "min_z": -0.00437,
+      "max_z": 1.61978,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 5,
+      "min_z": -0.00105,
+      "max_z": 1.62853,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 6,
+      "min_z": 0.00535,
+      "max_z": 1.63487,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 7,
+      "min_z": 0.00558,
+      "max_z": 1.63728,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 8,
+      "min_z": 0.00629,
+      "max_z": 1.63487,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 9,
+      "min_z": -0.00104,
+      "max_z": 1.62853,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 10,
+      "min_z": -0.00498,
+      "max_z": 1.61978,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 11,
+      "min_z": -0.00319,
+      "max_z": 1.61103,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 12,
+      "min_z": -0.00535,
+      "max_z": 1.60468,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 13,
+      "min_z": -0.00322,
+      "max_z": 1.60228,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 14,
+      "min_z": -0.00605,
+      "max_z": 1.60468,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 15,
+      "min_z": -0.00321,
+      "max_z": 1.61103,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 16,
+      "min_z": -0.00445,
+      "max_z": 1.61978,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 17,
+      "min_z": -0.00105,
+      "max_z": 1.62853,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 18,
+      "min_z": 0.00553,
+      "max_z": 1.63487,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 19,
+      "min_z": 0.00558,
+      "max_z": 1.63728,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 20,
+      "min_z": 0.00611,
+      "max_z": 1.63487,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 21,
+      "min_z": -0.00104,
+      "max_z": 1.62853,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 22,
+      "min_z": -0.00448,
+      "max_z": 1.61978,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 23,
+      "min_z": -0.00319,
+      "max_z": 1.61103,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 24,
+      "min_z": -0.0077,
+      "max_z": 1.60468,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Run_In_Place",
+      "frame": 25,
+      "min_z": -0.00322,
+      "max_z": 1.60228,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 1,
+      "min_z": -0.00321,
+      "max_z": 1.68523,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 2,
+      "min_z": -0.00921,
+      "max_z": 1.66805,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 3,
+      "min_z": -0.00319,
+      "max_z": 1.63702,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 4,
+      "min_z": -0.00204,
+      "max_z": 1.61727,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 5,
+      "min_z": -0.00319,
+      "max_z": 1.61137,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 6,
+      "min_z": -0.00284,
+      "max_z": 1.61319,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 7,
+      "min_z": -0.00319,
+      "max_z": 1.62028,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 8,
+      "min_z": -0.0046,
+      "max_z": 1.63503,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 9,
+      "min_z": -0.00319,
+      "max_z": 1.65958,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 10,
+      "min_z": 0.01207,
+      "max_z": 1.69532,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 11,
+      "min_z": 0.05236,
+      "max_z": 1.7408,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 12,
+      "min_z": 0.10453,
+      "max_z": 1.79297,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 13,
+      "min_z": 0.15679,
+      "max_z": 1.84523,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 14,
+      "min_z": 0.20293,
+      "max_z": 1.89137,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 15,
+      "min_z": 0.24193,
+      "max_z": 1.93036,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 16,
+      "min_z": 0.27379,
+      "max_z": 1.96223,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 17,
+      "min_z": 0.29749,
+      "max_z": 1.98593,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 18,
+      "min_z": 0.31194,
+      "max_z": 2.00038,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 19,
+      "min_z": 0.31679,
+      "max_z": 2.00523,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 20,
+      "min_z": 0.31195,
+      "max_z": 2.00039,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 21,
+      "min_z": 0.29749,
+      "max_z": 1.98593,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 22,
+      "min_z": 0.27376,
+      "max_z": 1.9622,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 23,
+      "min_z": 0.24193,
+      "max_z": 1.93036,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 24,
+      "min_z": 0.20304,
+      "max_z": 1.89148,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 25,
+      "min_z": 0.15679,
+      "max_z": 1.84523,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 26,
+      "min_z": 0.10411,
+      "max_z": 1.79255,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 27,
+      "min_z": 0.05236,
+      "max_z": 1.7408,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 28,
+      "min_z": 0.01327,
+      "max_z": 1.69775,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 29,
+      "min_z": -0.00319,
+      "max_z": 1.66642,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 30,
+      "min_z": -0.00512,
+      "max_z": 1.64755,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 31,
+      "min_z": -0.00319,
+      "max_z": 1.6376,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 32,
+      "min_z": -0.00275,
+      "max_z": 1.63257,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 33,
+      "min_z": -0.00319,
+      "max_z": 1.63107,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 34,
+      "min_z": -0.00213,
+      "max_z": 1.63539,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 35,
+      "min_z": -0.00319,
+      "max_z": 1.64988,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 36,
+      "min_z": -0.00747,
+      "max_z": 1.67263,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    },
+    {
+      "action": "Jump_Normal",
+      "frame": 37,
+      "min_z": -0.00321,
+      "max_z": 1.68523,
+      "finite": true,
+      "skirt_trouser_triangle_overlap": {
+        "L": 0,
+        "R": 0
+      }
+    }
+  ]
+}

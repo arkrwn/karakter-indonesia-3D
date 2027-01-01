@@ -1,0 +1,22 @@
+{
+  "id": "14-kaos-santai",
+  "category": "lower",
+  "references": [
+    14
+  ],
+  "url": "models/lower/14-kaos-santai.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "hips",
+    "thigh"
+  ],
+  "kind": "casual",
+  "status": "independently selectable garment segment"
+}

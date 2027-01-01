@@ -1,0 +1,40 @@
+{
+  "status": "experimental raw visual hull; not rigged, exact face/concavity not recoverable from silhouette",
+  "vertices": 107886,
+  "triangles": 215768,
+  "scores": [
+    {
+      "view": "front",
+      "silhouette_iou": 0.9669158345221113
+    },
+    {
+      "view": "right-front",
+      "silhouette_iou": 0.8775362234098537
+    },
+    {
+      "view": "right",
+      "silhouette_iou": 0.9589865080565216
+    },
+    {
+      "view": "right-back",
+      "silhouette_iou": 0.9132628749465453
+    },
+    {
+      "view": "back",
+      "silhouette_iou": 0.9677846980172562
+    },
+    {
+      "view": "left-back",
+      "silhouette_iou": 0.9251821683554552
+    },
+    {
+      "view": "left",
+      "silhouette_iou": 0.9310509974897608
+    },
+    {
+      "view": "left-front",
+      "silhouette_iou": 0.8452592992657114
+    }
+  ],
+  "average_iou": 0.9232473255079019
+}

@@ -1,0 +1,23 @@
+{
+  "id": "16-jubah-modern",
+  "category": "lower",
+  "references": [
+    16
+  ],
+  "url": "models/lower/16-jubah-modern.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "cape",
+  "status": "independently selectable garment segment"
+}

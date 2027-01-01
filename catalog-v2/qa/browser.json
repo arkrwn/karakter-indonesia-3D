@@ -1,0 +1,5102 @@
+{
+  "initial": {
+    "model": true,
+    "regions": 9,
+    "modules": 331,
+    "clips": 11,
+    "last": {
+      "state": {
+        "role": "pria",
+        "region": "lampung-pilot",
+        "skin": 2,
+        "slots": {
+          "hair": "",
+          "outfits": "lampung-pilot-outfits",
+          "upper": "",
+          "lower": "",
+          "cape": "",
+          "headwear": "lampung-pilot-headwear",
+          "necklace": "lampung-pilot-necklace",
+          "belt": "lampung-pilot-belt",
+          "bracelet": "lampung-pilot-bracelet",
+          "sash": "",
+          "footwear": "lampung-pilot-footwear",
+          "earrings": "",
+          "heritage-prop": ""
+        },
+        "extras": [],
+        "expression": "neutral",
+        "viseme": "",
+        "motion": "Idle",
+        "hairColor": "#3b2419"
+      },
+      "meshes": 92,
+      "modules": 6,
+      "hidden": [
+        "foot",
+        "torso",
+        "hips",
+        "thigh",
+        "shin",
+        "upperarm",
+        "forearm"
+      ],
+      "clips": [
+        "Dance",
+        "Idle",
+        "Jump_Happy",
+        "Jump_Normal",
+        "Lie_Down",
+        "Run",
+        "Run_In_Place",
+        "Sit",
+        "Sneak",
+        "Walk",
+        "Wave_Right"
+      ],
+      "baseRegions": 9,
+      "faceMorphs": [
+        [
+          "brow_raise",
+          "brow_frown",
+          "brow_sad"
+        ],
+        [
+          "brow_raise",
+          "brow_frown",
+          "brow_sad"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "blink",
+          "squint",
+          "wide",
+          "angry",
+          "sad",
+          "cry",
+          "wink_L"
+        ],
+        [
+          "blink",
+          "squint",
+          "wide",
+          "angry",
+          "sad",
+          "cry"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "laugh",
+          "viseme_A",
+          "viseme_I",
+          "viseme_U",
+          "viseme_E",
+          "viseme_O",
+          "viseme_FV",
+          "viseme_LDT",
+          "viseme_SZCH"
+        ],
+        [
+          "smile",
+          "laugh",
+          "sad",
+          "flat",
+          "smirk",
+          "viseme_A",
+          "viseme_I",
+          "viseme_U",
+          "viseme_E",
+          "viseme_O",
+          "viseme_MBP",
+          "viseme_FV",
+          "viseme_LDT",
+          "viseme_SZCH"
+        ],
+        [
+          "laugh",
+          "viseme_I",
+          "viseme_E",
+          "viseme_FV",
+          "viseme_SZCH"
+        ]
+      ]
+    },
+    "drawCalls": 108,
+    "vertices": 140394
+  },
+  "presets": [
+    {
+      "region": "lampung",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "lampung",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "lampung-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "lampung-pria-headwear",
+            "necklace": "lampung-pria-necklace",
+            "belt": "lampung-pria-belt",
+            "bracelet": "lampung-pria-bracelet",
+            "sash": "lampung-pria-sash",
+            "footwear": "lampung-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "lampung-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 15,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 108,
+      "vertices": 140394
+    },
+    {
+      "region": "lampung",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "lampung",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "lampung-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "lampung-wanita-headwear",
+            "necklace": "lampung-wanita-necklace",
+            "belt": "lampung-wanita-belt",
+            "bracelet": "lampung-wanita-bracelet",
+            "sash": "lampung-wanita-sash",
+            "footwear": "lampung-wanita-footwear",
+            "earrings": "lampung-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 24,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 31,
+      "vertices": 73774
+    },
+    {
+      "region": "minangkabau",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "minangkabau",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "minangkabau-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "minangkabau-pria-headwear",
+            "necklace": "minangkabau-pria-necklace",
+            "belt": "minangkabau-pria-belt",
+            "bracelet": "minangkabau-pria-bracelet",
+            "sash": "minangkabau-pria-sash",
+            "footwear": "minangkabau-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "minangkabau-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 16,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 41,
+      "vertices": 138385
+    },
+    {
+      "region": "minangkabau",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "minangkabau",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "minangkabau-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "minangkabau-wanita-headwear",
+            "necklace": "minangkabau-wanita-necklace",
+            "belt": "minangkabau-wanita-belt",
+            "bracelet": "minangkabau-wanita-bracelet",
+            "sash": "minangkabau-wanita-sash",
+            "footwear": "minangkabau-wanita-footwear",
+            "earrings": "minangkabau-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 24,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 32,
+      "vertices": 67054
+    },
+    {
+      "region": "bali",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "bali",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "bali-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "bali-pria-headwear",
+            "necklace": "bali-pria-necklace",
+            "belt": "bali-pria-belt",
+            "bracelet": "bali-pria-bracelet",
+            "sash": "bali-pria-sash",
+            "footwear": "bali-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "bali-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 16,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 41,
+      "vertices": 361585
+    },
+    {
+      "region": "bali",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "bali",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "bali-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "bali-wanita-headwear",
+            "necklace": "bali-wanita-necklace",
+            "belt": "bali-wanita-belt",
+            "bracelet": "bali-wanita-bracelet",
+            "sash": "bali-wanita-sash",
+            "footwear": "bali-wanita-footwear",
+            "earrings": "bali-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 24,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 41,
+      "vertices": 361585
+    },
+    {
+      "region": "jawa",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "jawa",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "jawa-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "jawa-pria-headwear",
+            "necklace": "jawa-pria-necklace",
+            "belt": "jawa-pria-belt",
+            "bracelet": "jawa-pria-bracelet",
+            "sash": "jawa-pria-sash",
+            "footwear": "jawa-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "jawa-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 16,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 41,
+      "vertices": 361585
+    },
+    {
+      "region": "jawa",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "jawa",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "jawa-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "jawa-wanita-headwear",
+            "necklace": "jawa-wanita-necklace",
+            "belt": "jawa-wanita-belt",
+            "bracelet": "jawa-wanita-bracelet",
+            "sash": "jawa-wanita-sash",
+            "footwear": "jawa-wanita-footwear",
+            "earrings": "jawa-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 24,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 41,
+      "vertices": 361585
+    },
+    {
+      "region": "bugis-makassar",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "bugis-makassar",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "bugis-makassar-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "bugis-makassar-pria-headwear",
+            "necklace": "bugis-makassar-pria-necklace",
+            "belt": "bugis-makassar-pria-belt",
+            "bracelet": "bugis-makassar-pria-bracelet",
+            "sash": "bugis-makassar-pria-sash",
+            "footwear": "bugis-makassar-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "bugis-makassar-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 16,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 41,
+      "vertices": 361585
+    },
+    {
+      "region": "bugis-makassar",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "bugis-makassar",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "bugis-makassar-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "bugis-makassar-wanita-headwear",
+            "necklace": "bugis-makassar-wanita-necklace",
+            "belt": "bugis-makassar-wanita-belt",
+            "bracelet": "bugis-makassar-wanita-bracelet",
+            "sash": "bugis-makassar-wanita-sash",
+            "footwear": "bugis-makassar-wanita-footwear",
+            "earrings": "bugis-makassar-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 23,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 41,
+      "vertices": 361585
+    },
+    {
+      "region": "dayak",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "dayak",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "dayak-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "dayak-pria-headwear",
+            "necklace": "dayak-pria-necklace",
+            "belt": "dayak-pria-belt",
+            "bracelet": "dayak-pria-bracelet",
+            "sash": "dayak-pria-sash",
+            "footwear": "dayak-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "dayak-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 19,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 41,
+      "vertices": 361585
+    },
+    {
+      "region": "dayak",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "dayak",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "dayak-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "dayak-wanita-headwear",
+            "necklace": "dayak-wanita-necklace",
+            "belt": "dayak-wanita-belt",
+            "bracelet": "dayak-wanita-bracelet",
+            "sash": "dayak-wanita-sash",
+            "footwear": "dayak-wanita-footwear",
+            "earrings": "dayak-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 27,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 36,
+      "vertices": 84677
+    },
+    {
+      "region": "papua",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "papua",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "papua-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "papua-pria-headwear",
+            "necklace": "papua-pria-necklace",
+            "belt": "papua-pria-belt",
+            "bracelet": "papua-pria-bracelet",
+            "sash": "papua-pria-sash",
+            "footwear": "papua-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "papua-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 19,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 44,
+      "vertices": 105293
+    },
+    {
+      "region": "papua",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "papua",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "papua-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "papua-wanita-headwear",
+            "necklace": "papua-wanita-necklace",
+            "belt": "papua-wanita-belt",
+            "bracelet": "papua-wanita-bracelet",
+            "sash": "papua-wanita-sash",
+            "footwear": "papua-wanita-footwear",
+            "earrings": "papua-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 27,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 37,
+      "vertices": 95420
+    },
+    {
+      "region": "maluku",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "maluku",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "maluku-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "maluku-pria-headwear",
+            "necklace": "maluku-pria-necklace",
+            "belt": "maluku-pria-belt",
+            "bracelet": "maluku-pria-bracelet",
+            "sash": "maluku-pria-sash",
+            "footwear": "maluku-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "maluku-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 16,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 45,
+      "vertices": 116036
+    },
+    {
+      "region": "maluku",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "maluku",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "maluku-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "maluku-wanita-headwear",
+            "necklace": "maluku-wanita-necklace",
+            "belt": "maluku-wanita-belt",
+            "bracelet": "maluku-wanita-bracelet",
+            "sash": "maluku-wanita-sash",
+            "footwear": "maluku-wanita-footwear",
+            "earrings": "maluku-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 17,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 45,
+      "vertices": 116036
+    },
+    {
+      "region": "ntt",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "ntt",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "ntt-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "ntt-pria-headwear",
+            "necklace": "ntt-pria-necklace",
+            "belt": "ntt-pria-belt",
+            "bracelet": "ntt-pria-bracelet",
+            "sash": "ntt-pria-sash",
+            "footwear": "ntt-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "ntt-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 17,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 33,
+      "vertices": 112958
+    },
+    {
+      "region": "ntt",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "ntt",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "ntt-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "ntt-wanita-headwear",
+            "necklace": "ntt-wanita-necklace",
+            "belt": "ntt-wanita-belt",
+            "bracelet": "ntt-wanita-bracelet",
+            "sash": "ntt-wanita-sash",
+            "footwear": "ntt-wanita-footwear",
+            "earrings": "ntt-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 24,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 34,
+      "vertices": 72377
+    },
+    {
+      "region": "aceh",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "aceh",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "aceh-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "aceh-pria-headwear",
+            "necklace": "aceh-pria-necklace",
+            "belt": "aceh-pria-belt",
+            "bracelet": "aceh-pria-bracelet",
+            "sash": "aceh-pria-sash",
+            "footwear": "aceh-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "aceh-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 17,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 34,
+      "vertices": 72377
+    },
+    {
+      "region": "aceh",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "aceh",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "aceh-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "aceh-wanita-headwear",
+            "necklace": "aceh-wanita-necklace",
+            "belt": "aceh-wanita-belt",
+            "bracelet": "aceh-wanita-bracelet",
+            "sash": "aceh-wanita-sash",
+            "footwear": "aceh-wanita-footwear",
+            "earrings": "aceh-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 24,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 34,
+      "vertices": 72377
+    },
+    {
+      "region": "banjar",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "banjar",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "banjar-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "banjar-pria-headwear",
+            "necklace": "banjar-pria-necklace",
+            "belt": "banjar-pria-belt",
+            "bracelet": "banjar-pria-bracelet",
+            "sash": "banjar-pria-sash",
+            "footwear": "banjar-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "banjar-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 17,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 34,
+      "vertices": 72377
+    },
+    {
+      "region": "banjar",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "banjar",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "banjar-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "banjar-wanita-headwear",
+            "necklace": "banjar-wanita-necklace",
+            "belt": "banjar-wanita-belt",
+            "bracelet": "banjar-wanita-bracelet",
+            "sash": "banjar-wanita-sash",
+            "footwear": "banjar-wanita-footwear",
+            "earrings": "banjar-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 24,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 34,
+      "vertices": 72377
+    },
+    {
+      "region": "palembang",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "palembang",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "palembang-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "palembang-pria-headwear",
+            "necklace": "palembang-pria-necklace",
+            "belt": "palembang-pria-belt",
+            "bracelet": "palembang-pria-bracelet",
+            "sash": "palembang-pria-sash",
+            "footwear": "palembang-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "palembang-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 17,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 34,
+      "vertices": 72377
+    },
+    {
+      "region": "palembang",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "palembang",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "palembang-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "palembang-wanita-headwear",
+            "necklace": "palembang-wanita-necklace",
+            "belt": "palembang-wanita-belt",
+            "bracelet": "palembang-wanita-bracelet",
+            "sash": "palembang-wanita-sash",
+            "footwear": "palembang-wanita-footwear",
+            "earrings": "palembang-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 24,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 34,
+      "vertices": 85253
+    },
+    {
+      "region": "betawi",
+      "role": "pria",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "pria",
+          "region": "betawi",
+          "skin": 2,
+          "slots": {
+            "hair": "",
+            "outfits": "betawi-pria",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "betawi-pria-headwear",
+            "necklace": "betawi-pria-necklace",
+            "belt": "betawi-pria-belt",
+            "bracelet": "betawi-pria-bracelet",
+            "sash": "betawi-pria-sash",
+            "footwear": "betawi-pria-footwear",
+            "earrings": "",
+            "heritage-prop": "betawi-pria-heritage-prop"
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "Run_In_Place",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 15,
+        "modules": 8,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 34,
+      "vertices": 85253
+    },
+    {
+      "region": "betawi",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "betawi",
+          "skin": 2,
+          "slots": {
+            "hair": "56-sanggul-adat-low",
+            "outfits": "betawi-wanita",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "betawi-wanita-headwear",
+            "necklace": "betawi-wanita-necklace",
+            "belt": "betawi-wanita-belt",
+            "bracelet": "betawi-wanita-bracelet",
+            "sash": "betawi-wanita-sash",
+            "footwear": "betawi-wanita-footwear",
+            "earrings": "betawi-wanita-earrings",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 23,
+        "modules": 9,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 31,
+      "vertices": 67170
+    },
+    {
+      "region": "modern",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "modern",
+          "skin": 2,
+          "slots": {
+            "hair": "49-bob-berponi",
+            "outfits": "01-modern-casual",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "",
+            "necklace": "",
+            "belt": "",
+            "bracelet": "",
+            "sash": "",
+            "footwear": "20-modern-casual",
+            "earrings": "",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 30,
+        "modules": 3,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 39,
+      "vertices": 187146
+    },
+    {
+      "region": "formal",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "formal",
+          "skin": 2,
+          "slots": {
+            "hair": "49-bob-berponi",
+            "outfits": "02-modern-formal",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "",
+            "necklace": "",
+            "belt": "",
+            "bracelet": "",
+            "sash": "",
+            "footwear": "23-leather-boots",
+            "earrings": "",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 31,
+        "modules": 3,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 47,
+      "vertices": 70933
+    },
+    {
+      "region": "hero",
+      "role": "wanita",
+      "ok": true,
+      "model": true,
+      "regions": 9,
+      "modules": 331,
+      "clips": 11,
+      "last": {
+        "state": {
+          "role": "wanita",
+          "region": "hero",
+          "skin": 2,
+          "slots": {
+            "hair": "49-bob-berponi",
+            "outfits": "17-jubah-pahlawan",
+            "upper": "",
+            "lower": "",
+            "cape": "",
+            "headwear": "",
+            "necklace": "",
+            "belt": "",
+            "bracelet": "",
+            "sash": "",
+            "footwear": "23-leather-boots",
+            "earrings": "",
+            "heritage-prop": ""
+          },
+          "extras": [],
+          "expression": "neutral",
+          "viseme": "",
+          "motion": "",
+          "hairColor": "#3b2419"
+        },
+        "meshes": 33,
+        "modules": 3,
+        "hidden": [
+          "foot",
+          "torso",
+          "upperarm",
+          "hips",
+          "thigh",
+          "forearm",
+          "shin"
+        ],
+        "clips": [
+          "Dance",
+          "Idle",
+          "Jump_Happy",
+          "Jump_Normal",
+          "Lie_Down",
+          "Run",
+          "Run_In_Place",
+          "Sit",
+          "Sneak",
+          "Walk",
+          "Wave_Right"
+        ],
+        "baseRegions": 9,
+        "faceMorphs": [
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "brow_raise",
+            "brow_frown",
+            "brow_sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry",
+            "wink_L"
+          ],
+          [
+            "blink",
+            "squint",
+            "wide",
+            "angry",
+            "sad",
+            "cry"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "wide",
+            "angry",
+            "sad",
+            "squint"
+          ],
+          [
+            "laugh",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "smile",
+            "laugh",
+            "sad",
+            "flat",
+            "smirk",
+            "viseme_A",
+            "viseme_I",
+            "viseme_U",
+            "viseme_E",
+            "viseme_O",
+            "viseme_MBP",
+            "viseme_FV",
+            "viseme_LDT",
+            "viseme_SZCH"
+          ],
+          [
+            "laugh",
+            "viseme_I",
+            "viseme_E",
+            "viseme_FV",
+            "viseme_SZCH"
+          ]
+        ]
+      },
+      "drawCalls": 47,
+      "vertices": 64782
+    }
+  ],
+  "errors": [],
+  "mix": {
+    "model": true,
+    "regions": 9,
+    "modules": 331,
+    "clips": 11,
+    "last": {
+      "state": {
+        "role": "wanita",
+        "region": "lampung",
+        "skin": 2,
+        "slots": {
+          "hair": "56-sanggul-adat-low",
+          "outfits": "lampung-wanita",
+          "upper": "",
+          "lower": "",
+          "cape": "",
+          "headwear": "minangkabau-wanita-headwear",
+          "necklace": "bali-pria-necklace",
+          "belt": "lampung-wanita-belt",
+          "bracelet": "lampung-wanita-bracelet",
+          "sash": "lampung-wanita-sash",
+          "footwear": "24-high-top",
+          "earrings": "lampung-wanita-earrings",
+          "heritage-prop": ""
+        },
+        "extras": [],
+        "expression": "neutral",
+        "viseme": "",
+        "motion": "",
+        "hairColor": "#3b2419"
+      },
+      "meshes": 25,
+      "modules": 9,
+      "hidden": [
+        "foot",
+        "torso",
+        "upperarm",
+        "hips",
+        "thigh",
+        "shin"
+      ],
+      "clips": [
+        "Dance",
+        "Idle",
+        "Jump_Happy",
+        "Jump_Normal",
+        "Lie_Down",
+        "Run",
+        "Run_In_Place",
+        "Sit",
+        "Sneak",
+        "Walk",
+        "Wave_Right"
+      ],
+      "baseRegions": 9,
+      "faceMorphs": [
+        [
+          "brow_raise",
+          "brow_frown",
+          "brow_sad"
+        ],
+        [
+          "brow_raise",
+          "brow_frown",
+          "brow_sad"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "blink",
+          "squint",
+          "wide",
+          "angry",
+          "sad",
+          "cry",
+          "wink_L"
+        ],
+        [
+          "blink",
+          "squint",
+          "wide",
+          "angry",
+          "sad",
+          "cry"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "laugh",
+          "viseme_A",
+          "viseme_I",
+          "viseme_U",
+          "viseme_E",
+          "viseme_O",
+          "viseme_FV",
+          "viseme_LDT",
+          "viseme_SZCH"
+        ],
+        [
+          "smile",
+          "laugh",
+          "sad",
+          "flat",
+          "smirk",
+          "viseme_A",
+          "viseme_I",
+          "viseme_U",
+          "viseme_E",
+          "viseme_O",
+          "viseme_MBP",
+          "viseme_FV",
+          "viseme_LDT",
+          "viseme_SZCH"
+        ],
+        [
+          "laugh",
+          "viseme_I",
+          "viseme_E",
+          "viseme_FV",
+          "viseme_SZCH"
+        ]
+      ]
+    },
+    "drawCalls": 41,
+    "vertices": 354053
+  },
+  "clothingMix": {
+    "model": true,
+    "regions": 9,
+    "modules": 331,
+    "clips": 11,
+    "last": {
+      "state": {
+        "role": "wanita",
+        "region": "lampung",
+        "skin": 4,
+        "slots": {
+          "hair": "56-sanggul-adat-low",
+          "outfits": "lampung-wanita",
+          "upper": "02-modern-formal",
+          "lower": "jawa-wanita",
+          "cape": "17-jubah-pahlawan",
+          "headwear": "minangkabau-wanita-headwear",
+          "necklace": "bali-pria-necklace",
+          "belt": "lampung-wanita-belt",
+          "bracelet": "lampung-wanita-bracelet",
+          "sash": "lampung-wanita-sash",
+          "footwear": "24-high-top",
+          "earrings": "lampung-wanita-earrings",
+          "heritage-prop": ""
+        },
+        "extras": [],
+        "expression": "happy",
+        "viseme": "O",
+        "motion": "Jump_Normal",
+        "hairColor": "#3b2419"
+      },
+      "meshes": 37,
+      "modules": 11,
+      "hidden": [
+        "foot",
+        "torso",
+        "upperarm",
+        "forearm",
+        "hips",
+        "thigh",
+        "shin"
+      ],
+      "clips": [
+        "Dance",
+        "Idle",
+        "Jump_Happy",
+        "Jump_Normal",
+        "Lie_Down",
+        "Run",
+        "Run_In_Place",
+        "Sit",
+        "Sneak",
+        "Walk",
+        "Wave_Right"
+      ],
+      "baseRegions": 9,
+      "faceMorphs": [
+        [
+          "brow_raise",
+          "brow_frown",
+          "brow_sad"
+        ],
+        [
+          "brow_raise",
+          "brow_frown",
+          "brow_sad"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "blink",
+          "squint",
+          "wide",
+          "angry",
+          "sad",
+          "cry",
+          "wink_L"
+        ],
+        [
+          "blink",
+          "squint",
+          "wide",
+          "angry",
+          "sad",
+          "cry"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "wide",
+          "angry",
+          "sad",
+          "squint"
+        ],
+        [
+          "laugh",
+          "viseme_A",
+          "viseme_I",
+          "viseme_U",
+          "viseme_E",
+          "viseme_O",
+          "viseme_FV",
+          "viseme_LDT",
+          "viseme_SZCH"
+        ],
+        [
+          "smile",
+          "laugh",
+          "sad",
+          "flat",
+          "smirk",
+          "viseme_A",
+          "viseme_I",
+          "viseme_U",
+          "viseme_E",
+          "viseme_O",
+          "viseme_MBP",
+          "viseme_FV",
+          "viseme_LDT",
+          "viseme_SZCH"
+        ],
+        [
+          "laugh",
+          "viseme_I",
+          "viseme_E",
+          "viseme_FV",
+          "viseme_SZCH"
+        ]
+      ]
+    },
+    "drawCalls": 52,
+    "vertices": 345058
+  },
+  "mobile": {
+    "width": 390,
+    "scroll": 390,
+    "stage": 368
+  },
+  "pass": true
+}

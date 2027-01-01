@@ -1,0 +1,31 @@
+{
+  "id": "19-tato-full-print",
+  "category": "outfits",
+  "references": [
+    19
+  ],
+  "url": "models/outfits/19-tato-full-print.glb",
+  "parts": [
+    "19-tato-full-print_Torso",
+    "19-tato-full-print_Shoulder.L",
+    "19-tato-full-print_Sleeve.L",
+    "19-tato-full-print_Cuff.L",
+    "19-tato-full-print_Shoulder.R",
+    "19-tato-full-print_Sleeve.R",
+    "19-tato-full-print_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh"
+  ],
+  "kind": "tattoo",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

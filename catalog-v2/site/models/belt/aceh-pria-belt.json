@@ -1,0 +1,18 @@
+{
+  "id": "aceh-pria-belt",
+  "category": "belt",
+  "references": [
+    74
+  ],
+  "url": "models/belt/aceh-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "aceh",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

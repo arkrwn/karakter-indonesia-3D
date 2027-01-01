@@ -1,0 +1,17 @@
+{
+  "id": "jawa-pria-heritage-prop",
+  "category": "heritage-prop",
+  "references": [
+    62
+  ],
+  "url": "models/heritage-prop/jawa-pria-heritage-prop.glb",
+  "parts": [
+    "Ceremonial_Sheathed_Prop",
+    "Ceremonial_Ornament"
+  ],
+  "role": "pria",
+  "region": "jawa",
+  "style": "heritage-prop",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

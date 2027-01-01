@@ -1,0 +1,25 @@
+{
+  "id": "banjar-pria-headwear",
+  "category": "headwear",
+  "references": [
+    76
+  ],
+  "url": "models/headwear/banjar-pria-headwear.glb",
+  "parts": [
+    "laung_Closed_360",
+    "Woven_Fold",
+    "Diagonal_Crown_Trim",
+    "Flower_Petal",
+    "Flower_Petal.001",
+    "Flower_Petal.002",
+    "Flower_Petal.003",
+    "Flower_Petal.004",
+    "Flower_Petal.005",
+    "Flower_Center"
+  ],
+  "role": "pria",
+  "region": "banjar",
+  "style": "laung",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

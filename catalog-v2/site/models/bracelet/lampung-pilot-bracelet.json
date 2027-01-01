@@ -1,0 +1,18 @@
+{
+  "id": "lampung-pilot-bracelet",
+  "category": "bracelet",
+  "references": [
+    6,
+    56
+  ],
+  "url": "models/bracelet/lampung-pilot-bracelet.glb",
+  "region": "lampung",
+  "role": "pria",
+  "style": "pilot-verified",
+  "parts": [
+    "Armlet.L",
+    "Armlet.R"
+  ],
+  "coverage": [],
+  "status": "calibrated pilot pieces; original integrated test separately"
+}

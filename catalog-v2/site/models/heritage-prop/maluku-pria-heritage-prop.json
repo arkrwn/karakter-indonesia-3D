@@ -1,0 +1,17 @@
+{
+  "id": "maluku-pria-heritage-prop",
+  "category": "heritage-prop",
+  "references": [
+    70
+  ],
+  "url": "models/heritage-prop/maluku-pria-heritage-prop.glb",
+  "parts": [
+    "Ceremonial_Sheathed_Prop",
+    "Ceremonial_Ornament"
+  ],
+  "role": "pria",
+  "region": "maluku",
+  "style": "heritage-prop",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

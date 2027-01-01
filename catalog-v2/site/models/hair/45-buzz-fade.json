@@ -1,0 +1,13 @@
+{
+  "id": "45-buzz-fade",
+  "category": "hair",
+  "references": [
+    45
+  ],
+  "url": "models/hair/45-buzz-fade.glb",
+  "parts": [
+    "Scalp"
+  ],
+  "secondary_chains": [],
+  "status": "V2 rig, runtime spring chains"
+}

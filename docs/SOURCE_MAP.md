@@ -84,3 +84,34 @@ Number is contact sheet index, not original sheet number. Specifications guide m
 | 78 | Sheet 34 — cloth collisions | [RUIDe848700e6dd943e6b3c4175eecc25a8a.jpg](../source/sheets/RUIDe848700e6dd943e6b3c4175eecc25a8a.jpg) |
 | 79 | Sheet 39 — pose tests | [RUIDe895ddd7fb1249aa8242aa406fce13e8.jpg](../source/sheets/RUIDe895ddd7fb1249aa8242aa406fce13e8.jpg) |
 | 80 | Sheet 41 — comprehensive rig export | [RUIDecafa89d4645440394417033c342c0e1.jpg](../source/sheets/RUIDecafa89d4645440394417033c342c0e1.jpg) |
+
+## Regional accessory sheets added 2 January 2027
+
+| Sheet | Region | Presentation | Source |
+|---|---|---|---|
+| 56 | lampung | pria | [RUID0853ea6768ab492cac078d260d0b04cb.jpg](../source/sheets/RUID0853ea6768ab492cac078d260d0b04cb.jpg) |
+| 57 | lampung | wanita | [RUIDc6e0ea47cbc0485d94da38f967189ec9.jpg](../source/sheets/RUIDc6e0ea47cbc0485d94da38f967189ec9.jpg) |
+| 58 | minangkabau | pria | [RUIDd5dd6db549b64faa931f02c2f8935745.jpg](../source/sheets/RUIDd5dd6db549b64faa931f02c2f8935745.jpg) |
+| 59 | minangkabau | wanita | [RUIDcf4b850ef0de43b486387bf661dc669d.jpg](../source/sheets/RUIDcf4b850ef0de43b486387bf661dc669d.jpg) |
+| 60 | bali | pria | [RUID11a728a83ee14505bd9a3ff604fb9ee7.jpg](../source/sheets/RUID11a728a83ee14505bd9a3ff604fb9ee7.jpg) |
+| 61 | bali | wanita | [RUIDf87093385e1e48c3b99aecebe29f6e3e.jpg](../source/sheets/RUIDf87093385e1e48c3b99aecebe29f6e3e.jpg) |
+| 62 | jawa | pria | [RUIDc1dcf0ba1b364e56a5484061ca41826b.jpg](../source/sheets/RUIDc1dcf0ba1b364e56a5484061ca41826b.jpg) |
+| 63 | jawa | wanita | [RUIDfe1b7b26c03d4576ae693b937419a482.jpg](../source/sheets/RUIDfe1b7b26c03d4576ae693b937419a482.jpg) |
+| 64 | bugis-makassar | pria | [RUIDe7896b9d177645cea69a9179eaaec5a1.jpg](../source/sheets/RUIDe7896b9d177645cea69a9179eaaec5a1.jpg) |
+| 65 | bugis-makassar | wanita | [RUID5de6b3fccc0f43ffa05fa32100e51aeb.jpg](../source/sheets/RUID5de6b3fccc0f43ffa05fa32100e51aeb.jpg) |
+| 66 | dayak | pria | [RUID8f3f384c63834da6882f8171c0489c3c.jpg](../source/sheets/RUID8f3f384c63834da6882f8171c0489c3c.jpg) |
+| 67 | dayak | wanita | [RUIDeec7c03e07b14ca39fac2568e4bb6cb4.jpg](../source/sheets/RUIDeec7c03e07b14ca39fac2568e4bb6cb4.jpg) |
+| 68 | papua | pria | [RUIDe3c4c48c07eb4e9289678c5208d8ef63.jpg](../source/sheets/RUIDe3c4c48c07eb4e9289678c5208d8ef63.jpg) |
+| 69 | papua | wanita | [RUIDad48094be309414d8732c089195e63f8.jpg](../source/sheets/RUIDad48094be309414d8732c089195e63f8.jpg) |
+| 70 | maluku | pria | [RUIDf86597086aaa4c16804e22c5dc9ee59c.jpg](../source/sheets/RUIDf86597086aaa4c16804e22c5dc9ee59c.jpg) |
+| 71 | maluku | wanita | [RUID8df59742f95f40c28f52b3e957c24256.jpg](../source/sheets/RUID8df59742f95f40c28f52b3e957c24256.jpg) |
+| 72 | ntt | pria | [RUIDe1b393073b8f46eab25a71d3ceb559f8.jpg](../source/sheets/RUIDe1b393073b8f46eab25a71d3ceb559f8.jpg) |
+| 73 | ntt | wanita | [RUIDa0026f71664d4931818b1cee8fd21f31.jpg](../source/sheets/RUIDa0026f71664d4931818b1cee8fd21f31.jpg) |
+| 74 | aceh | pria | [RUID9e480fcabbaa4ca6b5ae31cb775c5603.jpg](../source/sheets/RUID9e480fcabbaa4ca6b5ae31cb775c5603.jpg) |
+| 75 | aceh | wanita | [RUID28525675493945a79a99d391965ee88b.jpg](../source/sheets/RUID28525675493945a79a99d391965ee88b.jpg) |
+| 76 | banjar | pria | [RUIDf50dc860357442caaf50a8a086f48327.jpg](../source/sheets/RUIDf50dc860357442caaf50a8a086f48327.jpg) |
+| 77 | banjar | wanita | [RUIDceeee9111f90450db8282d9df76af474.jpg](../source/sheets/RUIDceeee9111f90450db8282d9df76af474.jpg) |
+| 78 | palembang | pria | [RUIDa63aec63dce247e79eb00b80bda71503.jpg](../source/sheets/RUIDa63aec63dce247e79eb00b80bda71503.jpg) |
+| 79 | palembang | wanita | [RUIDaace28dadad6460aa225381122d234bf.jpg](../source/sheets/RUIDaace28dadad6460aa225381122d234bf.jpg) |
+| 80 | betawi | pria | [RUID952cea1ac84b4b1e9da2167c8c6ab640.jpg](../source/sheets/RUID952cea1ac84b4b1e9da2167c8c6ab640.jpg) |
+| 81 | betawi | wanita | [RUID05153544ae53489abe4bbf230e679cfc.jpg](../source/sheets/RUID05153544ae53489abe4bbf230e679cfc.jpg) |

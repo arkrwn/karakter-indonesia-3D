@@ -1,0 +1,18 @@
+{
+  "id": "lampung-wanita-belt",
+  "category": "belt",
+  "references": [
+    57
+  ],
+  "url": "models/belt/lampung-wanita-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "wanita",
+  "region": "lampung",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

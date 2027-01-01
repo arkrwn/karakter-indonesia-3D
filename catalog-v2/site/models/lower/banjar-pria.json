@@ -1,0 +1,24 @@
+{
+  "id": "banjar-pria",
+  "category": "lower",
+  "references": [
+    76
+  ],
+  "url": "models/lower/banjar-pria.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "pria",
+  "region": "banjar",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

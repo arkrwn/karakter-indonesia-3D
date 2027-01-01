@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=720,height=720"><title>Lampung V2 rig test</title>
+<style>html,body{margin:0;width:720px;height:720px;overflow:hidden;background:#e4e0db}#root{width:720px;height:720px;position:relative}canvas{display:block}</style>
+<script src="vendor/gsap.min.js"></script><script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script></head>
+<body><div id="root" data-composition-id="indochar-v2" data-start="0" data-duration="4.5" data-width="720" data-height="720"><canvas id="viewport" class="clip" data-start="0" data-duration="4.5" data-track-index="0"></canvas></div>
+<script type="module">
+import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+window.__timelines=window.__timelines||{};const g=await new GLTFLoader().loadAsync('./character.glb'),scene=new THREE.Scene();scene.background=new THREE.Color('#e4e0db');scene.add(g.scene,new THREE.HemisphereLight(0xffffff,0x897261,2.4));const light=new THREE.DirectionalLight(0xfff1d9,3);light.position.set(-3,5,5);scene.add(light);
+const cam=new THREE.OrthographicCamera(-1.12,1.12,1.12,-1.12,.01,20),r=new THREE.WebGLRenderer({canvas:document.getElementById('viewport'),antialias:true,preserveDrawingBuffer:true});r.setSize(720,720,false);r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.15;const mixer=new THREE.AnimationMixer(g.scene);let name=null;const state={time:0};
+function render(){const n=state.time<2?'Run_In_Place':'Jump_Normal',t=state.time<2?state.time%1:Math.min(state.time-2,1.5);if(n!==name){mixer.stopAllAction();name=n;mixer.clipAction(g.animations.find(a=>a.name===name)).setLoop(THREE.LoopOnce,1).play();}mixer.setTime(t);let a=(state.time<2?-58:-25)*Math.PI/180;cam.position.set(Math.sin(a)*4,1.02,Math.cos(a)*4);cam.lookAt(0,1.02,0);r.render(scene,cam);}
+const tl=gsap.timeline({paused:true});tl.to(state,{time:4.5,duration:4.5,ease:'none',onUpdate:render});window.__timelines['indochar-v2']=tl;render();
+</script></body></html>

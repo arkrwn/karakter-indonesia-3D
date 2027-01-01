@@ -1,0 +1,35 @@
+{
+  "id": "55-kepang-samping",
+  "category": "hair",
+  "references": [
+    55
+  ],
+  "url": "models/hair/55-kepang-samping.glb",
+  "parts": [
+    "Scalp",
+    "Braid_Strand_1_0",
+    "Braid_Strand_1_1",
+    "Braid_Strand_1_2",
+    "Braid_Tip"
+  ],
+  "secondary_chains": [
+    {
+      "bones": [
+        "hair.braid.L.01",
+        "hair.braid.L.02",
+        "hair.braid.L.03",
+        "hair.braid.L.04",
+        "hair.braid.L.05"
+      ],
+      "stiffness": 0.4,
+      "damping": 0.35,
+      "limit_degrees": 30,
+      "colliders": [
+        "head",
+        "neck",
+        "shoulder"
+      ]
+    }
+  ],
+  "status": "V2 rig, runtime spring chains"
+}

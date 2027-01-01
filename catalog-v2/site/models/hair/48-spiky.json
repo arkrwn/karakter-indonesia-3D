@@ -1,0 +1,24 @@
+{
+  "id": "48-spiky",
+  "category": "hair",
+  "references": [
+    48
+  ],
+  "url": "models/hair/48-spiky.glb",
+  "parts": [
+    "Scalp",
+    "SculptedSpike_0",
+    "SculptedSpike_1",
+    "SculptedSpike_2",
+    "SculptedSpike_3",
+    "SculptedSpike_4",
+    "SculptedSpike_5",
+    "SculptedSpike_6",
+    "SculptedSpike_7",
+    "SculptedSpike_8",
+    "SculptedSpike_9",
+    "SculptedSpike_10"
+  ],
+  "secondary_chains": [],
+  "status": "V2 rig, runtime spring chains"
+}

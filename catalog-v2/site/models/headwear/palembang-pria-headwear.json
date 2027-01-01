@@ -1,0 +1,25 @@
+{
+  "id": "palembang-pria-headwear",
+  "category": "headwear",
+  "references": [
+    78
+  ],
+  "url": "models/headwear/palembang-pria-headwear.glb",
+  "parts": [
+    "pak-sangko-pria_Closed_360",
+    "Woven_Fold",
+    "Diagonal_Crown_Trim",
+    "Flower_Petal",
+    "Flower_Petal.001",
+    "Flower_Petal.002",
+    "Flower_Petal.003",
+    "Flower_Petal.004",
+    "Flower_Petal.005",
+    "Flower_Center"
+  ],
+  "role": "pria",
+  "region": "palembang",
+  "style": "pak-sangko-pria",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

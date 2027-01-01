@@ -1,0 +1,24 @@
+{
+  "id": "ntt-pria",
+  "category": "lower",
+  "references": [
+    72
+  ],
+  "url": "models/lower/ntt-pria.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "pria",
+  "region": "ntt",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

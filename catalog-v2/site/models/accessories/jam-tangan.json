@@ -1,0 +1,14 @@
+{
+  "id": "jam-tangan",
+  "category": "accessories",
+  "references": [
+    65
+  ],
+  "url": "models/accessories/jam-tangan.glb",
+  "parts": [
+    "WatchBand",
+    "WatchFace"
+  ],
+  "socket": "body",
+  "physics": "bound to parent bones; accessories remain separate reusable geometry"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "minangkabau-pria",
+  "category": "outfits",
+  "references": [
+    58
+  ],
+  "url": "models/outfits/minangkabau-pria.glb",
+  "parts": [
+    "minangkabau-pria_Torso",
+    "minangkabau-pria_Shoulder.L",
+    "minangkabau-pria_Sleeve.L",
+    "minangkabau-pria_Cuff.L",
+    "minangkabau-pria_Shoulder.R",
+    "minangkabau-pria_Sleeve.R",
+    "minangkabau-pria_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "minangkabau",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "forearm",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

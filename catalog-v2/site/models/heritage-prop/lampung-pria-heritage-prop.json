@@ -1,0 +1,17 @@
+{
+  "id": "lampung-pria-heritage-prop",
+  "category": "heritage-prop",
+  "references": [
+    56
+  ],
+  "url": "models/heritage-prop/lampung-pria-heritage-prop.glb",
+  "parts": [
+    "Ceremonial_Sheathed_Prop",
+    "Ceremonial_Ornament"
+  ],
+  "role": "pria",
+  "region": "lampung",
+  "style": "heritage-prop",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

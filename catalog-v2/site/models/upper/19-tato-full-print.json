@@ -1,0 +1,25 @@
+{
+  "id": "19-tato-full-print",
+  "category": "upper",
+  "references": [
+    19
+  ],
+  "url": "models/upper/19-tato-full-print.glb",
+  "parts": [
+    "19-tato-full-print_Torso",
+    "19-tato-full-print_Shoulder.L",
+    "19-tato-full-print_Sleeve.L",
+    "19-tato-full-print_Cuff.L",
+    "19-tato-full-print_Shoulder.R",
+    "19-tato-full-print_Sleeve.R",
+    "19-tato-full-print_Cuff.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm"
+  ],
+  "kind": "tattoo",
+  "status": "independently selectable garment segment"
+}

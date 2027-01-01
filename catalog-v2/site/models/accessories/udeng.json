@@ -1,0 +1,14 @@
+{
+  "id": "udeng",
+  "category": "accessories",
+  "references": [
+    74
+  ],
+  "url": "models/accessories/udeng.glb",
+  "parts": [
+    "udeng_Band",
+    "udeng_Wrap",
+    "udeng_Fold"
+  ],
+  "socket": "head"
+}

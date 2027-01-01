@@ -1,0 +1,31 @@
+{
+  "id": "dayak-pria",
+  "category": "upper",
+  "references": [
+    66
+  ],
+  "url": "models/upper/dayak-pria.glb",
+  "parts": [
+    "dayak-pria_Torso",
+    "dayak-pria_Shoulder.L",
+    "dayak-pria_Sleeve.L",
+    "dayak-pria_Cuff.L",
+    "dayak-pria_Shoulder.R",
+    "dayak-pria_Sleeve.R",
+    "dayak-pria_Cuff.R",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "dayak",
+  "coverage": [
+    "torso",
+    "upperarm"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

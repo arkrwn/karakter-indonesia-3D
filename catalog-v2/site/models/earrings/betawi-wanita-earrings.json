@@ -1,0 +1,23 @@
+{
+  "id": "betawi-wanita-earrings",
+  "category": "earrings",
+  "references": [
+    81
+  ],
+  "url": "models/earrings/betawi-wanita-earrings.glb",
+  "parts": [
+    "Ear_Ornament",
+    "Ear_Drop",
+    "Ear_Ornament.001",
+    "Ear_Drop.001",
+    "Ear_Ornament.002",
+    "Ear_Drop.002",
+    "Ear_Ornament.003",
+    "Ear_Drop.003"
+  ],
+  "role": "wanita",
+  "region": "betawi",
+  "style": "earrings",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

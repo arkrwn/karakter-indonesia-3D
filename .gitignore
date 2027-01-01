@@ -12,3 +12,10 @@ examples/hyperframes/vendor/
 .cache/
 node_modules
 examples/hyperframes/.hyperframes/
+
+# V2 local render/authoring caches and copied integration inputs
+catalog-v2/qa/*.log
+catalog-v2/examples/remotion/public/
+catalog-v2/examples/hyperframes/vendor/
+catalog-v2/examples/hyperframes/character.glb
+catalog-v2/examples/hyperframes/.hyperframes/

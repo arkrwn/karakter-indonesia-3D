@@ -1,0 +1,26 @@
+{
+  "id": "lampung-pilot-outfits",
+  "category": "lower",
+  "references": [
+    6,
+    56
+  ],
+  "url": "models/lower/lampung-pilot-outfits.glb",
+  "region": "lampung",
+  "role": "pria",
+  "style": "pilot-verified",
+  "parts": [
+    "White_Trousers.L",
+    "Trouser_Gold_Hem.L",
+    "White_Trousers.R",
+    "Trouser_Gold_Hem.R",
+    "Tapis_Wrap",
+    "Tapis_Front_Panel"
+  ],
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "status": "independently selectable garment segment"
+}

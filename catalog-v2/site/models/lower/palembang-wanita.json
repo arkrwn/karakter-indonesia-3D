@@ -1,0 +1,24 @@
+{
+  "id": "palembang-wanita",
+  "category": "lower",
+  "references": [
+    79
+  ],
+  "url": "models/lower/palembang-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "wanita",
+  "region": "palembang",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

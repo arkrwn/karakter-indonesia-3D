@@ -1,0 +1,24 @@
+{
+  "id": "bali-pria",
+  "category": "lower",
+  "references": [
+    60
+  ],
+  "url": "models/lower/bali-pria.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "pria",
+  "region": "bali",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

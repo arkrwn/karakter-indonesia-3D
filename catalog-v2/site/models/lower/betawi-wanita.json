@@ -1,0 +1,23 @@
+{
+  "id": "betawi-wanita",
+  "category": "lower",
+  "references": [
+    81
+  ],
+  "url": "models/lower/betawi-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "wanita",
+  "region": "betawi",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

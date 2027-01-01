@@ -1,0 +1,16 @@
+{
+  "id": "bugis-makassar-pria-sash",
+  "category": "sash",
+  "references": [
+    64
+  ],
+  "url": "models/sash/bugis-makassar-pria-sash.glb",
+  "parts": [
+    "Selendang"
+  ],
+  "role": "pria",
+  "region": "bugis-makassar",
+  "style": "sash",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

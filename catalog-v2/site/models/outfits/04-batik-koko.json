@@ -1,0 +1,33 @@
+{
+  "id": "04-batik-koko",
+  "category": "outfits",
+  "references": [
+    4
+  ],
+  "url": "models/outfits/04-batik-koko.glb",
+  "parts": [
+    "04-batik-koko_Torso",
+    "04-batik-koko_Shoulder.L",
+    "04-batik-koko_Sleeve.L",
+    "04-batik-koko_Cuff.L",
+    "04-batik-koko_Shoulder.R",
+    "04-batik-koko_Sleeve.R",
+    "04-batik-koko_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "forearm",
+    "shin"
+  ],
+  "kind": "batik",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

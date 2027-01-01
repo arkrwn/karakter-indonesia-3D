@@ -1,0 +1,38 @@
+{
+  "id": "banjar-wanita",
+  "category": "upper",
+  "references": [
+    77
+  ],
+  "url": "models/upper/banjar-wanita.glb",
+  "parts": [
+    "banjar-wanita_Torso",
+    "banjar-wanita_Shoulder.L",
+    "banjar-wanita_Sleeve.L",
+    "banjar-wanita_Cuff.L",
+    "banjar-wanita_Shoulder.R",
+    "banjar-wanita_Sleeve.R",
+    "banjar-wanita_Cuff.R",
+    "Woven_Bodice_Edge",
+    "Woven_Bodice_Edge.001",
+    "Woven_Bodice_Edge.002",
+    "Woven_Bodice_Edge.003",
+    "Woven_Bodice_Edge.004",
+    "Shoulder_Embroidery",
+    "Shoulder_Embroidery.001",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "wanita",
+  "region": "banjar",
+  "coverage": [
+    "torso",
+    "upperarm"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

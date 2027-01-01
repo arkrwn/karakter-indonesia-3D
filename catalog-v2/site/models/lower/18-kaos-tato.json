@@ -1,0 +1,22 @@
+{
+  "id": "18-kaos-tato",
+  "category": "lower",
+  "references": [
+    18
+  ],
+  "url": "models/lower/18-kaos-tato.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "hips",
+    "thigh"
+  ],
+  "kind": "tattoo",
+  "status": "independently selectable garment segment"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "17-jubah-pahlawan",
+  "category": "lower",
+  "references": [
+    17
+  ],
+  "url": "models/lower/17-jubah-pahlawan.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "hero",
+  "status": "independently selectable garment segment"
+}

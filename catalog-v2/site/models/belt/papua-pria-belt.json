@@ -1,0 +1,18 @@
+{
+  "id": "papua-pria-belt",
+  "category": "belt",
+  "references": [
+    68
+  ],
+  "url": "models/belt/papua-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "papua",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

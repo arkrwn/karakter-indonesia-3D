@@ -1,0 +1,34 @@
+{
+  "id": "05-nusantara",
+  "category": "outfits",
+  "references": [
+    5
+  ],
+  "url": "models/outfits/05-nusantara.glb",
+  "parts": [
+    "05-nusantara_Torso",
+    "05-nusantara_Shoulder.L",
+    "05-nusantara_Sleeve.L",
+    "05-nusantara_Cuff.L",
+    "05-nusantara_Shoulder.R",
+    "05-nusantara_Sleeve.R",
+    "05-nusantara_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "unisex",
+  "region": null,
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "forearm",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

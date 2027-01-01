@@ -1,0 +1,18 @@
+{
+  "id": "bugis-makassar-pria-headwear",
+  "category": "headwear",
+  "references": [
+    64
+  ],
+  "url": "models/headwear/bugis-makassar-pria-headwear.glb",
+  "parts": [
+    "songkok_Cap_360",
+    "Cap_Top",
+    "Cap_Badge"
+  ],
+  "role": "pria",
+  "region": "bugis-makassar",
+  "style": "songkok",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

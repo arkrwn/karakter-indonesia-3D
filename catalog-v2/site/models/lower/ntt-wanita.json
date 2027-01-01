@@ -1,0 +1,24 @@
+{
+  "id": "ntt-wanita",
+  "category": "lower",
+  "references": [
+    73
+  ],
+  "url": "models/lower/ntt-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "wanita",
+  "region": "ntt",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

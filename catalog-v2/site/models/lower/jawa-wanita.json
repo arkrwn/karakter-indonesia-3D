@@ -1,0 +1,24 @@
+{
+  "id": "jawa-wanita",
+  "category": "lower",
+  "references": [
+    63
+  ],
+  "url": "models/lower/jawa-wanita.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "wanita",
+  "region": "jawa",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

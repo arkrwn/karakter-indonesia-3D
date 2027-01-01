@@ -1,0 +1,17 @@
+{
+  "id": "kacamata",
+  "category": "accessories",
+  "references": [
+    74
+  ],
+  "url": "models/accessories/kacamata.glb",
+  "parts": [
+    "Frame-1",
+    "Temple-1",
+    "Frame1",
+    "Temple1",
+    "Bridge"
+  ],
+  "socket": "head",
+  "physics": "bound to parent bones; accessories remain separate reusable geometry"
+}

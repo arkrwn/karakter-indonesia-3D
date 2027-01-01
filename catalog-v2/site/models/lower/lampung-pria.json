@@ -1,0 +1,24 @@
+{
+  "id": "lampung-pria",
+  "category": "lower",
+  "references": [
+    56
+  ],
+  "url": "models/lower/lampung-pria.glb",
+  "parts": [
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap"
+  ],
+  "role": "pria",
+  "region": "lampung",
+  "coverage": [
+    "hips",
+    "thigh",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

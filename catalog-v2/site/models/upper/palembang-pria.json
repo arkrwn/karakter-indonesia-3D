@@ -1,0 +1,31 @@
+{
+  "id": "palembang-pria",
+  "category": "upper",
+  "references": [
+    78
+  ],
+  "url": "models/upper/palembang-pria.glb",
+  "parts": [
+    "palembang-pria_Torso",
+    "palembang-pria_Shoulder.L",
+    "palembang-pria_Sleeve.L",
+    "palembang-pria_Cuff.L",
+    "palembang-pria_Shoulder.R",
+    "palembang-pria_Sleeve.R",
+    "palembang-pria_Cuff.R",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "palembang",
+  "coverage": [
+    "torso",
+    "upperarm"
+  ],
+  "kind": "traditional",
+  "status": "independently selectable garment segment"
+}

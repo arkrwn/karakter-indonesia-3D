@@ -1,0 +1,47 @@
+{
+  "id": "maluku-wanita",
+  "category": "outfits",
+  "references": [
+    71
+  ],
+  "url": "models/outfits/maluku-wanita.glb",
+  "parts": [
+    "maluku-wanita_Torso",
+    "maluku-wanita_Shoulder.L",
+    "maluku-wanita_Sleeve.L",
+    "maluku-wanita_Cuff.L",
+    "maluku-wanita_Shoulder.R",
+    "maluku-wanita_Sleeve.R",
+    "maluku-wanita_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Kain_Wrap",
+    "Woven_Bodice_Edge",
+    "Woven_Bodice_Edge.001",
+    "Woven_Bodice_Edge.002",
+    "Woven_Bodice_Edge.003",
+    "Woven_Bodice_Edge.004",
+    "Shoulder_Embroidery",
+    "Shoulder_Embroidery.001",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "wanita",
+  "region": "maluku",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "forearm",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

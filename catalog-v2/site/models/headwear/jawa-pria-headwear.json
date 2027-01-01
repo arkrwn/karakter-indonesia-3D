@@ -1,0 +1,18 @@
+{
+  "id": "jawa-pria-headwear",
+  "category": "headwear",
+  "references": [
+    62
+  ],
+  "url": "models/headwear/jawa-pria-headwear.glb",
+  "parts": [
+    "blangkon_Closed_360",
+    "Woven_Fold",
+    "Diagonal_Crown_Trim"
+  ],
+  "role": "pria",
+  "region": "jawa",
+  "style": "blangkon",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "betawi-pria",
+  "category": "outfits",
+  "references": [
+    80
+  ],
+  "url": "models/outfits/betawi-pria.glb",
+  "parts": [
+    "betawi-pria_Torso",
+    "betawi-pria_Shoulder.L",
+    "betawi-pria_Sleeve.L",
+    "betawi-pria_Cuff.L",
+    "betawi-pria_Shoulder.R",
+    "betawi-pria_Sleeve.R",
+    "betawi-pria_Cuff.R",
+    "Trouser_Pelvis",
+    "Trouser_Waist",
+    "Trouser.L",
+    "Trouser.R",
+    "Gold_Neck_Binding",
+    "Embroidered_Clasp",
+    "Embroidered_Clasp.001",
+    "Embroidered_Clasp.002",
+    "Sleeve_Gold_Piping",
+    "Sleeve_Gold_Piping.001"
+  ],
+  "role": "pria",
+  "region": "betawi",
+  "coverage": [
+    "torso",
+    "upperarm",
+    "hips",
+    "thigh",
+    "forearm",
+    "shin"
+  ],
+  "kind": "traditional",
+  "status": "V2 procedural interpretation; visual/fit QA required"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ntt-wanita-bracelet",
+  "category": "bracelet",
+  "references": [
+    73
+  ],
+  "url": "models/bracelet/ntt-wanita-bracelet.glb",
+  "parts": [
+    "Wrist_Cuff",
+    "Wrist_Cuff.001",
+    "Upper_Armlet",
+    "Wrist_Cuff.002",
+    "Wrist_Cuff.003",
+    "Upper_Armlet.001"
+  ],
+  "role": "wanita",
+  "region": "ntt",
+  "style": "bracelet",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

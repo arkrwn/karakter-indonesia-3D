@@ -1,0 +1,18 @@
+{
+  "id": "bali-pria-belt",
+  "category": "belt",
+  "references": [
+    60
+  ],
+  "url": "models/belt/bali-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "bali",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

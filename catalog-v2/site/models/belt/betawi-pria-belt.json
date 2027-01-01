@@ -1,0 +1,18 @@
+{
+  "id": "betawi-pria-belt",
+  "category": "belt",
+  "references": [
+    80
+  ],
+  "url": "models/belt/betawi-pria-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "pria",
+  "region": "betawi",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}

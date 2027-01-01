@@ -1,0 +1,18 @@
+{
+  "id": "maluku-wanita-belt",
+  "category": "belt",
+  "references": [
+    71
+  ],
+  "url": "models/belt/maluku-wanita-belt.glb",
+  "parts": [
+    "Waist_Trim",
+    "Pending_Emblem",
+    "Pending_Center"
+  ],
+  "role": "wanita",
+  "region": "maluku",
+  "style": "belt",
+  "coverage": [],
+  "status": "V2 interpreted accessory geometry"
+}
