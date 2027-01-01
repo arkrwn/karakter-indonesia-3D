@@ -1,0 +1,12 @@
+{
+  "arm_faces_wrong_region": 0,
+  "previous_arm_faces_wrong_region": 472,
+  "skin_vertices": 39964,
+  "skin_faces": 75564,
+  "nonmanifold_edges": 0,
+  "maximum_initial_weight_error": 1.1920928955078125e-07,
+  "short_cuff_plane": 0.14,
+  "long_cuff_plane": 0.315,
+  "short_leg_boundary": 0.33,
+  "long_leg_boundary": 0.12
+}

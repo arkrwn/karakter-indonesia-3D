@@ -104,12 +104,12 @@
     },
     {
       "path": "models/base.glb",
-      "vertices": 40049,
-      "triangles": 74386,
+      "vertices": 45259,
+      "triangles": 83108,
       "joints": 21,
       "bind_error": 0.0,
       "max_weight_error": 1.7881393432617188e-07,
-      "size": 3253644,
+      "size": 3597736,
       "errors": []
     },
     {
@@ -3341,6 +3341,6 @@
     "hair": 15
   },
   "total_assets": 332,
-  "total_bytes": 115903444,
+  "total_bytes": 116247536,
   "pass": true
 }
