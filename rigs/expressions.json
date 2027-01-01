@@ -1,0 +1,159 @@
+{
+  "neutral": {},
+  "smile": {
+    "Mouth": {
+      "smile": 1
+    }
+  },
+  "laugh": {
+    "Mouth": {
+      "laugh": 1
+    },
+    "Eye": {
+      "squint": 1
+    }
+  },
+  "happy": {
+    "Mouth": {
+      "smile": 1
+    },
+    "Brow": {
+      "brow_raise": 0.65
+    },
+    "Cheek": {
+      "blush": 0.5
+    }
+  },
+  "angry": {
+    "Mouth": {
+      "flat": 1
+    },
+    "Eye": {
+      "angry": 1
+    },
+    "Brow": {
+      "brow_frown": 1
+    }
+  },
+  "sad": {
+    "Mouth": {
+      "sad": 1
+    },
+    "Eye": {
+      "sad": 1
+    },
+    "Brow": {
+      "brow_sad": 1
+    }
+  },
+  "cry": {
+    "Mouth": {
+      "sad": 0.6,
+      "viseme_A": 0.4
+    },
+    "Eye": {
+      "blink": 1,
+      "cry": 1
+    },
+    "Brow": {
+      "brow_sad": 1
+    }
+  },
+  "fear": {
+    "Mouth": {
+      "viseme_A": 1
+    },
+    "Eye": {
+      "wide": 1
+    },
+    "Brow": {
+      "brow_raise": 0.8
+    }
+  },
+  "surprise": {
+    "Mouth": {
+      "viseme_O": 1
+    },
+    "Eye": {
+      "wide": 1
+    },
+    "Brow": {
+      "brow_raise": 1
+    }
+  },
+  "confused": {
+    "Mouth": {
+      "smirk": 0.6
+    },
+    "Eye": {
+      "squint": 0.6
+    },
+    "Brow": {
+      "brow_sad": 0.5
+    }
+  },
+  "thinking": {
+    "Mouth": {
+      "viseme_MBP": 1
+    },
+    "Eye": {
+      "squint": 0.65
+    },
+    "Brow": {
+      "brow_raise": 0.2
+    }
+  },
+  "sleepy": {
+    "Mouth": {
+      "viseme_O": 0.35,
+      "flat": 0.65
+    },
+    "Eye": {
+      "blink": 1
+    }
+  },
+  "suspicious": {
+    "Mouth": {
+      "smirk": 1
+    },
+    "Eye": {
+      "squint": 1
+    },
+    "Brow": {
+      "brow_frown": 0.5
+    }
+  },
+  "proud": {
+    "Mouth": {
+      "smirk": 0.8
+    },
+    "Eye": {
+      "squint": 0.5
+    },
+    "Brow": {
+      "brow_raise": 0.4
+    }
+  },
+  "shy": {
+    "Mouth": {
+      "smile": 0.5
+    },
+    "Eye": {
+      "sad": 0.6
+    },
+    "Brow": {
+      "brow_sad": 0.4
+    },
+    "Cheek": {
+      "blush": 1
+    }
+  },
+  "wink": {
+    "Mouth": {
+      "smile": 1
+    },
+    "Eye": {
+      "wink_L": 1
+    }
+  }
+}

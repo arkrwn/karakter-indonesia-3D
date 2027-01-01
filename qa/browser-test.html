@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><title>3D Indo Char renderer QA</title>
+<style>body{margin:0;background:#d8d7d5}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/vendor/build/three.module.js","three/addons/":"/vendor/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {loadGLB,attachModule,setExpression,setViseme,SpringChains} from '/runtime/threejs/character.mjs';
+window.qa=(async()=>{
+ const manifest=await fetch('/qa/glb-validation.json').then(x=>x.json());const out=[];
+ for(const a of manifest){try{
+  const g=await loadGLB('/'+a.path);let skin=0,morph=0;g.scene.traverse(o=>{if(o.isSkinnedMesh)skin++;if(o.morphTargetDictionary)morph+=Object.keys(o.morphTargetDictionary).length});
+  if(!skin)throw Error('No skinned mesh');out.push({path:a.path,skins:skin,morphs:morph,animations:g.animations.length,pass:true});
+  g.scene.traverse(o=>{if(o.isMesh){o.geometry.dispose();[].concat(o.material).forEach(m=>m.dispose());}});
+ }catch(e){out.push({path:a.path,pass:false,error:String(e)})}}
+ const base=await loadGLB('/characters/base/03-sawo-matang.glb'),hair=await loadGLB('/assets/hair/53-kepang-dua.glb'),outfit=await loadGLB('/assets/outfits/01-modern-casual.glb');
+ const baseRoot=base.scene;attachModule(baseRoot,hair.scene);attachModule(baseRoot,outfit.scene,{hideBaseShorts:true});
+ const scene=new THREE.Scene();scene.background=new THREE.Color(0xd9d7d4);scene.add(baseRoot);
+ const camera=new THREE.PerspectiveCamera(32,1,.05,50);camera.position.set(2,1.45,4);camera.lookAt(0,.80,0);
+ scene.add(new THREE.HemisphereLight(0xffffff,0x8a786a,2.0));const l=new THREE.DirectionalLight(0xfff4df,3);l.position.set(-3,5,4);scene.add(l);
+ const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(720,720);r.setPixelRatio(1);r.outputColorSpace=THREE.SRGBColorSpace;r.toneMapping=THREE.ACESFilmicToneMapping;document.body.appendChild(r.domElement);
+ setExpression(baseRoot,'laugh');const mixer=new THREE.AnimationMixer(baseRoot);const clip=base.animations.find(a=>a.name==='Wave_Right');if(!clip)throw Error('No wave clip');
+ const action=mixer.clipAction(clip);action.play();mixer.setTime(.45);
+ const meta=await fetch('/assets/hair/53-kepang-dua.json').then(x=>x.json());const spring=new SpringChains(baseRoot,meta);for(let i=0;i<30;i++)spring.step();
+ r.render(scene,camera);const gl=r.getContext();const info={renderer:gl.getParameter(gl.RENDERER),drawCalls:r.info.render.calls,triangles:r.info.render.triangles,springChains:spring.chains.length,springBones:spring.chains.reduce((a,b)=>a+b.items.length,0),expression:'laugh',animation:'Wave_Right'};
+ return {files:out.length,passed:out.filter(x=>x.pass).length,results:out,assembly:info};
+})().catch(e=>({error:String(e),stack:e.stack}));
+</script>

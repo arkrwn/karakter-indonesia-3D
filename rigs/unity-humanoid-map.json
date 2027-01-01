@@ -1,0 +1,6 @@
+{
+ "status":"mapping proposal; FBX export and Blender reimport tested separately; Unity Editor humanoid avatar validation pending",
+ "Hips":"hips","Spine":"spine_01","Chest":"spine_02","Neck":"neck","Head":"head",
+ "LeftShoulder":"clavicle.L","RightShoulder":"clavicle.R","LeftUpperArm":"upper_arm.L","RightUpperArm":"upper_arm.R","LeftLowerArm":"forearm.L","RightLowerArm":"forearm.R","LeftHand":"hand.L","RightHand":"hand.R",
+ "LeftUpperLeg":"thigh.L","RightUpperLeg":"thigh.R","LeftLowerLeg":"shin.L","RightLowerLeg":"shin.R","LeftFoot":"foot.L","RightFoot":"foot.R","LeftToes":"toe.L","RightToes":"toe.R"
+}

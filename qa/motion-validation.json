@@ -1,0 +1,117 @@
+[
+  {
+    "file": "characters/base/01-pale.blend",
+    "actions": [
+      "Walk",
+      "Run",
+      "Run_In_Place",
+      "Sneak",
+      "Jump_Normal",
+      "Jump_Happy",
+      "Sit",
+      "Lie_Down",
+      "Wave_Right",
+      "Dance",
+      "Idle"
+    ],
+    "analytic_ik_endpoint_max_error_m": {
+      "Walk": 3.950494280106709e-06,
+      "Run": 4.230868790936641e-06,
+      "Run_In_Place": 4.230868790936641e-06,
+      "Sneak": 3.5011154438092456e-06
+    },
+    "note": "In-place authored motion; world locomotion must supply root travel matching stance velocity. Cloth/collision and expressive polish require shot QA."
+  },
+  {
+    "file": "characters/base/02-kuning-langsat.blend",
+    "actions": [
+      "Walk",
+      "Run",
+      "Run_In_Place",
+      "Sneak",
+      "Jump_Normal",
+      "Jump_Happy",
+      "Sit",
+      "Lie_Down",
+      "Wave_Right",
+      "Dance",
+      "Idle"
+    ],
+    "analytic_ik_endpoint_max_error_m": {
+      "Walk": 3.950494280106709e-06,
+      "Run": 4.230868790936641e-06,
+      "Run_In_Place": 4.230868790936641e-06,
+      "Sneak": 3.5011154438092456e-06
+    },
+    "note": "In-place authored motion; world locomotion must supply root travel matching stance velocity. Cloth/collision and expressive polish require shot QA."
+  },
+  {
+    "file": "characters/base/03-sawo-matang.blend",
+    "actions": [
+      "Walk",
+      "Run",
+      "Run_In_Place",
+      "Sneak",
+      "Jump_Normal",
+      "Jump_Happy",
+      "Sit",
+      "Lie_Down",
+      "Wave_Right",
+      "Dance",
+      "Idle"
+    ],
+    "analytic_ik_endpoint_max_error_m": {
+      "Walk": 3.950494280106709e-06,
+      "Run": 4.230868790936641e-06,
+      "Run_In_Place": 4.230868790936641e-06,
+      "Sneak": 3.5011154438092456e-06
+    },
+    "note": "In-place authored motion; world locomotion must supply root travel matching stance velocity. Cloth/collision and expressive polish require shot QA."
+  },
+  {
+    "file": "characters/base/04-cokelat-gelap.blend",
+    "actions": [
+      "Walk",
+      "Run",
+      "Run_In_Place",
+      "Sneak",
+      "Jump_Normal",
+      "Jump_Happy",
+      "Sit",
+      "Lie_Down",
+      "Wave_Right",
+      "Dance",
+      "Idle"
+    ],
+    "analytic_ik_endpoint_max_error_m": {
+      "Walk": 3.950494280106709e-06,
+      "Run": 4.230868790936641e-06,
+      "Run_In_Place": 4.230868790936641e-06,
+      "Sneak": 3.5011154438092456e-06
+    },
+    "note": "In-place authored motion; world locomotion must supply root travel matching stance velocity. Cloth/collision and expressive polish require shot QA."
+  },
+  {
+    "file": "characters/base/05-sangat-gelap.blend",
+    "actions": [
+      "Walk",
+      "Run",
+      "Run_In_Place",
+      "Sneak",
+      "Jump_Normal",
+      "Jump_Happy",
+      "Sit",
+      "Lie_Down",
+      "Wave_Right",
+      "Dance",
+      "Idle"
+    ],
+    "analytic_ik_endpoint_max_error_m": {
+      "Walk": 3.950494280106709e-06,
+      "Run": 4.230868790936641e-06,
+      "Run_In_Place": 4.230868790936641e-06,
+      "Sneak": 3.5011154438092456e-06
+    },
+    "note": "In-place authored motion; world locomotion must supply root travel matching stance velocity. Cloth/collision and expressive polish require shot QA."
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "3d-indo-char-examples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:remotion": "node examples/remotion/prepare.mjs",
+    "test:remotion": "npm run prepare:remotion && node examples/remotion/render.mjs",
+    "test:threejs": "node tools/test_browser.mjs"
+  },
+  "dependencies": {
+    "three": "0.185.0",
+    "remotion": "4.0.552",
+    "@remotion/bundler": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

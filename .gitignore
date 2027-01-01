@@ -3,3 +3,12 @@
 __pycache__/
 *.pyc
 .DS_Store
+qa/chrome-profile-*/
+qa/*.log
+node_modules/
+examples/remotion/public/
+examples/hyperframes/vendor/
+
+.cache/
+node_modules
+examples/hyperframes/.hyperframes/

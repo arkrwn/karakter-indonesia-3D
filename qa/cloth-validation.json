@@ -1,0 +1,62 @@
+[
+  {
+    "outfit": "17-jubah-pahlawan",
+    "frames": 12,
+    "checks": [
+      {
+        "mesh": "Selendang",
+        "vertices": 64,
+        "finite": true,
+        "max_motion_m": 0.339788787494637,
+        "numerical_smoke_pass": true
+      },
+      {
+        "mesh": "Cape_Cloth",
+        "vertices": 575,
+        "finite": true,
+        "max_motion_m": 0.13862205807671524,
+        "numerical_smoke_pass": true
+      }
+    ]
+  },
+  {
+    "outfit": "06-lampung",
+    "frames": 12,
+    "checks": [
+      {
+        "mesh": "Kain_Wrap",
+        "vertices": 256,
+        "finite": true,
+        "max_motion_m": 0.07562781498083362,
+        "numerical_smoke_pass": true
+      },
+      {
+        "mesh": "Selendang",
+        "vertices": 64,
+        "finite": true,
+        "max_motion_m": 0.339788787494637,
+        "numerical_smoke_pass": true
+      }
+    ]
+  },
+  {
+    "outfit": "03-jawa",
+    "frames": 12,
+    "checks": [
+      {
+        "mesh": "Kain_Wrap",
+        "vertices": 256,
+        "finite": true,
+        "max_motion_m": 0.07562781498083362,
+        "numerical_smoke_pass": true
+      },
+      {
+        "mesh": "Selendang",
+        "vertices": 64,
+        "finite": true,
+        "max_motion_m": 0.339788787494637,
+        "numerical_smoke_pass": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "id": "55-kepang-samping",
+  "category": "hair",
+  "source_contact_indices": [
+    61
+  ],
+  "status": "prototype_requires_fit_motion_and_visual_review",
+  "glb": "assets/hair/55-kepang-samping.glb",
+  "blend": "assets/hair/55-kepang-samping.blend",
+  "parts": [
+    "Scalp",
+    "Braid_Strand_1_0",
+    "Braid_Strand_1_1",
+    "Braid_Strand_1_2",
+    "Braid_Tip"
+  ],
+  "secondary_chains": [
+    {
+      "bones": [
+        "hair.braid.L.01",
+        "hair.braid.L.02",
+        "hair.braid.L.03",
+        "hair.braid.L.04",
+        "hair.braid.L.05"
+      ],
+      "stiffness": 0.4,
+      "damping": 0.35,
+      "limit_degrees": 30,
+      "colliders": [
+        "head",
+        "neck",
+        "shoulder"
+      ]
+    }
+  ],
+  "physics_status": "bone_chains_and_parameters_only; runtime simulation not baked"
+}

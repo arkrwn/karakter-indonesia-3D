@@ -1,0 +1,1 @@
+{"name":"indocharmotion-hyperframes-example","private":true,"type":"module","scripts":{"prepare-assets":"node prepare.mjs","lint":"hyperframes lint","check":"hyperframes check"},"dependencies":{"hyperframes":"0.10.85","three":"^0.185.0","gsap":"3.15.1"}}

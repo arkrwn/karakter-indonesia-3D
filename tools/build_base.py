@@ -143,7 +143,7 @@ def reset():
 def key(frame,rot={},root=(0,0,0)):
  reset()
  for n,val in rot.items():rig.pose.bones[n].rotation_euler=tuple(math.radians(x) for x in val)
- rig.pose.bones['root'].location=root
+ rig.pose.bones['root'].location=rig.data.bones['root'].matrix_local.to_3x3().inverted() @ Vector(root)
  for pb in rig.pose.bones:
   pb.keyframe_insert('rotation_euler',frame=frame,group=pb.name);pb.keyframe_insert('location',frame=frame,group=pb.name)
 def action(name,frames):

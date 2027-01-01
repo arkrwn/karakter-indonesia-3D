@@ -1,0 +1,26 @@
+{
+  "id": "48-spiky",
+  "category": "hair",
+  "source_contact_indices": [
+    72
+  ],
+  "status": "prototype_requires_fit_motion_and_visual_review",
+  "glb": "assets/hair/48-spiky.glb",
+  "blend": "assets/hair/48-spiky.blend",
+  "parts": [
+    "Scalp",
+    "SculptedSpike_0",
+    "SculptedSpike_1",
+    "SculptedSpike_2",
+    "SculptedSpike_3",
+    "SculptedSpike_4",
+    "SculptedSpike_5",
+    "SculptedSpike_6",
+    "SculptedSpike_7",
+    "SculptedSpike_8",
+    "SculptedSpike_9",
+    "SculptedSpike_10"
+  ],
+  "secondary_chains": [],
+  "physics_status": "bone_chains_and_parameters_only; runtime simulation not baked"
+}
