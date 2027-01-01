@@ -6,7 +6,7 @@
 [![Release](https://img.shields.io/github/v/release/arkrwn/karakter-indonesia-3D?include_prereleases&label=Release)](https://github.com/arkrwn/karakter-indonesia-3D/releases)
 [![License](https://img.shields.io/badge/License-Custom%20Asset%20License-informational)](LICENSE)
 
-**[Buka Studio interaktif](https://3dstudio.projects.rie.my.id)** · **[Panduan dalam Studio](https://3dstudio.projects.rie.my.id/guide.html)** · **[Unduh release](https://github.com/arkrwn/karakter-indonesia-3D/releases)** · **[Pemetaan referensi](docs/SOURCE_MAP.md)** · **[English below](#english)**
+**[Buka Studio interaktif](https://3dstudio.projects.rie.my.id)** · **[Panduan dalam Studio](https://3dstudio.projects.rie.my.id/guide.html)** · **[Unduh release](https://github.com/arkrwn/karakter-indonesia-3D/releases)** · **[Pemetaan referensi](docs/SOURCE_MAP.md)** · **[Support](#support)** · **[English](README-EN.md)**
 
 > Status: development preview. Seluruh model berbagi rig deform yang telah divalidasi secara teknis. Bentuk, motif, fitting, simulasi kain, dan ketepatan budaya masih dalam pengembangan. Lisensi asset gratis untuk penggunaan yang dijelaskan di [LICENSE](LICENSE); ini adalah proyek **source-available**, bukan lisensi open-source yang disetujui OSI.
 
@@ -24,6 +24,8 @@
 - [Integrasi Blender, Three.js, Remotion, HyperFrames, Unity, Unreal](#integrasi)
 - [Validasi, batasan, dan rencana pengembangan](#validasi-batasan-dan-rencana-pengembangan)
 - [Kontribusi, versioning dan lisensi](#kontribusi-versioning-dan-lisensi)
+- [Support](#support)
+- [English version](README-EN.md)
 
 ### Fitur dan inventaris
 
@@ -147,7 +149,8 @@ karakter-indonesia-3D/
 │   └── images/            # screenshot terbaru untuk dokumentasi
 ├── manifest.json
 ├── LICENSE
-└── README.md
+├── README.md
+└── README-EN.md
 ```
 
 Tidak ada folder versi lama atau eksperimen pada branch aktif. Snapshot sebelumnya tetap bisa ditemukan melalui Git history/release. Paket release dibangun dari struktur aktif, bukan folder `v1/`, `v2/`, dan seterusnya.
@@ -273,73 +276,9 @@ Versioning menggunakan tag dan [GitHub Releases](https://github.com/arkrwn/karak
 **Atribusi:** Karakter Indonesia 3D (by arkrwn) — https://github.com/arkrwn/karakter-indonesia-3D  
 **Izin & kontak:** hubungi.aja@gmail.com
 
----
-
-
-## English
-
-**Karakter Indonesia 3D** is a modular, source-available Indonesian stylized character asset library. Create a chibi character, choose traditional or contemporary clothing, combine regional accessories and independent clothing layers, select expressions, and animate using a common rig.
-
-- [Live Studio](https://3dstudio.projects.rie.my.id)
-- [Download releases](https://github.com/arkrwn/karakter-indonesia-3D/releases)
-- [Reference sheet map](docs/SOURCE_MAP.md)
-- [Asset license](LICENSE)
-
-### Features
-
-The library currently has 106 design sheets, 13 regional traditions with male/female presentations, 37 full outfits, 37 tops and bottoms, two cape designs, 15 hairstyles, five skin tones, 33 footwear choices, and individual headwear, necklaces, belts, armlets, sashes, earrings, decorative cultural props and contemporary accessories. There are 331 selectable GLB modules plus the base, 250 FBX exports, 16 expression presets, nine visemes and 11 animation clips. The same approved stylized chibi base is used for both presentations. The source skeleton has 22 bones, of which 21 are deform joints in the GLB.
-
-### Use the live or local Studio
-
-Choose **Preset lengkap** to select a full regional/modern outfit; click **Pakai preset** only when you intend to replace the whole selection. Choose **Mix & match** to browse and swap individual garments, hair, footwear and accessories. Searching for another region filters choices without changing the character. In the Performance panel, choose an expression, then optionally a viseme; a new expression clears any previous mouth override. Play the clip, seek to an animation frame, inspect the back/sides, save a PNG or copy the configuration JSON.
-
-To use the static Studio locally:
-
-```bash
-git clone https://github.com/arkrwn/karakter-indonesia-3D.git
-cd karakter-indonesia-3D
-python3 -m http.server 8787 --directory studio
-```
-
-Open `http://localhost:8787`. No Node dependency is needed for this static browser experience. An HTTP origin is necessary for ES module and GLB loading. Release packages contain a portable Studio archive and native asset package; extract them and open the HTML by serving the directory locally.
-
-### Repository and asset formats
-
-- `studio/models/`: authoritative runtime GLB catalog. `studio/models/base.glb` is the animated base; categories contain interchangeable skinned assets. Use `studio/catalog.json` to resolve identifiers and masks.
-- `assets/blender/`: editable Blender source base and modules; `assets/fbx/`: engine-exchange skeleton and modules; `assets/authoring/`: accepted reference-fit source and calibrated pilot inputs.
-- `references/`: original design sheets and metadata; `tools/`: reproducible build/refine/export/assembly; `tests/`: import and browser checks; `examples/`: reproducible timeline examples; `docs/`: inventory and actual screenshots.
-- Version history lives in Git commits and release tags instead of duplicate version folders.
-
-### Blender and game engine usage
-
-Open `assets/blender/base.blend` and select `IndoChar_Rig`. Use the Action Editor to pick one of the named clips. Assemble a preset or use an exported Studio configuration:
-
-```bash
-blender -b --python tools/assemble_blender.py -- \
-  --config config.json --output /tmp/character.blend \
-  --glb /tmp/character.glb --fbx /tmp/character.fbx
-```
-
-The assembler retains the canonical skeleton and smoothly fits the intact skin underneath covered clothing on the assembled copy, without deleting body faces. For Three.js, import the base and selected modules with GLTFLoader and use `runtime/threejs/character.mjs` for shared-skeleton attachment, named expression/viseme weights and the optional secondary motion solver. See the JavaScript example above and the active Studio application for swapping modules at rest while preserving animation time.
-
-For Remotion and HyperFrames, run `node examples/prepare.mjs examples/sample/lampung-wanita.glb` after installing the root and HyperFrames dependencies. Remotion samples the animation at deterministic frame time; HyperFrames has a GSAP timeline sample. Replace the sample GLB with your assembled character.
-
-Unity users can import an assembled FBX with a Generic rig, or use a compatible glTF importer. Unreal users can import an assembled FBX as a Skeletal Mesh with appropriate animation/morph options. For separate modules, map bones to the same skeleton and check bind pose, materials, scale and engine-specific settings. Actual engine editor interoperability is not yet tested; only Blender FBX roundtrip and web runtimes have been verified.
-
-### Quality, release and contribution
-
-The current preview has verified all 332 GLBs for finite geometry, compatible bind matrices and normalized weights. Browser regression tests cover 29 preset combinations, all 33 footwear choices, all 16 expressions, nine visemes and rapid independently changed selections. Real Blender, Remotion and HyperFrames samples are included. This is a stylized procedural interpretation of reference art, not a culturally exhaustive reconstruction. The cloud browser also mounted all 331 modules and rendered 37 outfits in rest, run and jump views. Rest-pose BVH analysis checked 47,286 compatible slot pairs; intersections may be intentional but should be inspected. The body is kept connected using continuous under-clothing fitting. Some combinations can still clip, and full cross-engine physics simulation is not guaranteed.
-
-Report an issue with the affected module IDs, motion/expression, viewport angle and a screenshot. Use a feature branch, retain canonical rig naming, document reference sheets, add a regression test and submit an actual render preview. Use release tags and attached downloadable packages, not duplicated version directories.
-
-### License and attribution
-
-See [Karakter Indonesia 3D Asset License v1.0](LICENSE). Personal use and finished commercial works using original assets in the ordinary permitted way are free with attribution. Commercial modifications, paid courses, or paid resale/bundling of reusable assets require prior written permission. This is a custom source-available asset license, not an OSI-approved open-source license. Third-party code has its own license.
-
-**Credit:** Karakter Indonesia 3D (by arkrwn) — https://github.com/arkrwn/karakter-indonesia-3D  
-**Contact and permissions:** hubungi.aja@gmail.com
-
 ## Support
+
+Jika Anda merasa terbantu dan atau ingin mendukung proyek ini, Anda bisa mendukung melalui:
 
 <a href="https://trakteer.id/arkrwn/tip"><img src=".github/assets/trakteer-support.png" alt="Support on Trakteer" width="148" height="40"></a>
 <a href="https://sociabuzz.com/arkrwn/give"><img src=".github/assets/sociabuzz-support.png" alt="Support on SociaBuzz" width="148" height="40"></a>
