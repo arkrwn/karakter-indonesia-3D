@@ -1,0 +1,2 @@
+# Validation
+Status: development. Each asset must pass geometry integrity, armature and normalized weights, zeroed rest morph targets, no clipping in neutral pose, pose deformation and ground contact, multi-view renders, GLB structural checks and importer playback. Platform compatibility is only confirmed after an actual importer test. Source JPGs have been decoded and hashed; duplicate source image is retained for completeness. No generative video or image model is used in the base reconstruction.
