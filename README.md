@@ -275,9 +275,6 @@ Versioning menggunakan tag dan [GitHub Releases](https://github.com/arkrwn/karak
 
 ---
 
-### Dukungan opsional
-
-Proyek ini dapat didukung secara sukarela melalui [SociaBuzz](https://sociabuzz.com/arkrwn/give).
 
 ## English
 
@@ -342,6 +339,7 @@ See [Karakter Indonesia 3D Asset License v1.0](LICENSE). Personal use and finish
 **Credit:** Karakter Indonesia 3D (by arkrwn) — https://github.com/arkrwn/karakter-indonesia-3D  
 **Contact and permissions:** hubungi.aja@gmail.com
 
-### Optional support
+## Support
 
-If you'd like to support the project, [SociaBuzz](https://sociabuzz.com/arkrwn/give) is available.
+<a href="https://trakteer.id/arkrwn/tip"><img src=".github/assets/trakteer-support.png" alt="Support on Trakteer" width="148" height="40"></a>
+<a href="https://sociabuzz.com/arkrwn/give"><img src=".github/assets/sociabuzz-support.png" alt="Support on SociaBuzz" width="148" height="40"></a>
