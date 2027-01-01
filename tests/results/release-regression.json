@@ -1,0 +1,370 @@
+{
+  "tests": [
+    {
+      "what": "browse region does not switch entire character",
+      "ok": true
+    },
+    {
+      "what": "Lampung + NTT actual installed",
+      "ok": true
+    },
+    {
+      "what": "footwear 20-modern-casual",
+      "ok": true
+    },
+    {
+      "what": "footwear 21-chunky-streetwear",
+      "ok": true
+    },
+    {
+      "what": "footwear 22-outdoor-boots",
+      "ok": true
+    },
+    {
+      "what": "footwear 23-leather-boots",
+      "ok": true
+    },
+    {
+      "what": "footwear 24-high-top",
+      "ok": true
+    },
+    {
+      "what": "footwear aceh-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear aceh-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear bali-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear bali-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear banjar-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear banjar-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear betawi-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear betawi-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear bugis-makassar-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear bugis-makassar-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear dayak-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear dayak-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear jawa-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear jawa-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear lampung-pilot-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear lampung-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear lampung-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear maluku-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear maluku-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear minangkabau-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear minangkabau-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear ntt-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear ntt-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear palembang-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear palembang-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear papua-pria-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear papua-wanita-footwear",
+      "ok": true
+    },
+    {
+      "what": "footwear sandal-selop",
+      "ok": true
+    },
+    {
+      "what": "expression neutral",
+      "ok": true
+    },
+    {
+      "what": "expression smile",
+      "ok": true
+    },
+    {
+      "what": "expression laugh",
+      "ok": true
+    },
+    {
+      "what": "expression happy",
+      "ok": true
+    },
+    {
+      "what": "expression angry",
+      "ok": true
+    },
+    {
+      "what": "expression sad",
+      "ok": true
+    },
+    {
+      "what": "expression cry",
+      "ok": true
+    },
+    {
+      "what": "expression fear",
+      "ok": true
+    },
+    {
+      "what": "expression surprise",
+      "ok": true
+    },
+    {
+      "what": "expression confused",
+      "ok": true
+    },
+    {
+      "what": "expression thinking",
+      "ok": true
+    },
+    {
+      "what": "expression sleepy",
+      "ok": true
+    },
+    {
+      "what": "expression suspicious",
+      "ok": true
+    },
+    {
+      "what": "expression proud",
+      "ok": true
+    },
+    {
+      "what": "expression shy",
+      "ok": true
+    },
+    {
+      "what": "expression wink",
+      "ok": true
+    },
+    {
+      "what": "all 16 distinct morph signatures",
+      "ok": true
+    },
+    {
+      "what": "viseme A",
+      "ok": true
+    },
+    {
+      "what": "viseme I",
+      "ok": true
+    },
+    {
+      "what": "viseme U",
+      "ok": true
+    },
+    {
+      "what": "viseme E",
+      "ok": true
+    },
+    {
+      "what": "viseme O",
+      "ok": true
+    },
+    {
+      "what": "viseme MBP",
+      "ok": true
+    },
+    {
+      "what": "viseme FV",
+      "ok": true
+    },
+    {
+      "what": "viseme LDT",
+      "ok": true
+    },
+    {
+      "what": "viseme SZCH",
+      "ok": true
+    },
+    {
+      "what": "rapid independently changed selection",
+      "ok": true
+    },
+    {
+      "what": "no runtime exception",
+      "ok": true
+    }
+  ],
+  "face": [
+    {
+      "name": "neutral",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_L\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "smile",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_L\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":1,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "laugh",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":1},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":1},\"Eye_L\":{\"blink\":0,\"squint\":1,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":1,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":1},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":1},\"Mouth_Interior_V2\":{\"laugh\":1,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":1,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":1,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "happy",
+      "signature": "{\"Brow_L\":{\"brow_raise\":1,\"brow_frown\":0,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":1,\"brow_frown\":0,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_L\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":1,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "angry",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":1,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":1,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":1,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":1,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":1,\"sad\":0,\"squint\":0},\"Eye_Iris_R\":{\"wide\":0,\"angry\":1,\"sad\":0,\"squint\":0},\"Eye_L\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":1,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":1,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":1,\"sad\":0,\"squint\":0},\"Eye_White_R\":{\"wide\":0,\"angry\":1,\"sad\":0,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":0,\"flat\":1,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "sad",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":1},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":1},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":1},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":1},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":1,\"squint\":0},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":1,\"squint\":0},\"Eye_L\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":1,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":1,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":1,\"squint\":0},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":1,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":1,\"flat\":0,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "cry",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":1},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":1},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_L\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":1,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":1},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":1,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":1,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "fear",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0.8,\"brow_frown\":0,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":0.8,\"brow_frown\":0,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":1,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":1,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":1,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_Iris_R\":{\"wide\":1,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_L\":{\"blink\":0,\"squint\":0,\"wide\":1,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0,\"wide\":1,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":1,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_White_R\":{\"wide\":1,\"angry\":0,\"sad\":0,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":1,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":1,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "surprise",
+      "signature": "{\"Brow_L\":{\"brow_raise\":1,\"brow_frown\":0,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":1,\"brow_frown\":0,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":1,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":1,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":1,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_Iris_R\":{\"wide\":1,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_L\":{\"blink\":0,\"squint\":0,\"wide\":1,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0,\"wide\":1,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":1,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_White_R\":{\"wide\":1,\"angry\":0,\"sad\":0,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":1,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":1,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "confused",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0.5},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0.5},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.6},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.6},\"Eye_L\":{\"blink\":0,\"squint\":0.6,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0.6,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.6},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.6},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0.6,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "thinking",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0.2,\"brow_frown\":0,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":0.2,\"brow_frown\":0,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.65},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.65},\"Eye_L\":{\"blink\":0,\"squint\":0.65,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0.65,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.65},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.65},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":1,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "sleepy",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_L\":{\"blink\":1,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":1,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":1,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":1,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "suspicious",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":0.5,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":0.5,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":1},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":1},\"Eye_L\":{\"blink\":0,\"squint\":1,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":1,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":1},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":1},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":1,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "proud",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0.4,\"brow_frown\":0,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":0.4,\"brow_frown\":0,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.5},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.5},\"Eye_L\":{\"blink\":0,\"squint\":0.5,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0.5,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.5},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0.5},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0.8,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "shy",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0.4},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0.4},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":1},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":1},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":1,\"squint\":0},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":1,\"squint\":0},\"Eye_L\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":1,\"cry\":0,\"wink_L\":0},\"Eye_R\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":1,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":1,\"squint\":0},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":1,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":0.5,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    },
+    {
+      "name": "wink",
+      "signature": "{\"Brow_L\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0},\"Brow_R\":{\"brow_raise\":0,\"brow_frown\":0,\"brow_sad\":0},\"Eye_Highlight_L\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Highlight_R\":{\"wide\":0,\"angry\":0,\"sad\":0},\"Eye_Iris_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_Iris_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_L\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0,\"wink_L\":1},\"Eye_R\":{\"blink\":0,\"squint\":0,\"wide\":0,\"angry\":0,\"sad\":0,\"cry\":0},\"Eye_White_L\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Eye_White_R\":{\"wide\":0,\"angry\":0,\"sad\":0,\"squint\":0},\"Mouth_Interior_V2\":{\"laugh\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Neutral\":{\"smile\":1,\"laugh\":0,\"sad\":0,\"flat\":0,\"smirk\":0,\"viseme_A\":0,\"viseme_I\":0,\"viseme_U\":0,\"viseme_E\":0,\"viseme_O\":0,\"viseme_MBP\":0,\"viseme_FV\":0,\"viseme_LDT\":0,\"viseme_SZCH\":0},\"Mouth_Teeth_V2\":{\"laugh\":0,\"viseme_I\":0,\"viseme_E\":0,\"viseme_FV\":0,\"viseme_SZCH\":0}}"
+    }
+  ],
+  "visemes": [
+    "A",
+    "I",
+    "U",
+    "E",
+    "O",
+    "MBP",
+    "FV",
+    "LDT",
+    "SZCH"
+  ],
+  "footwear": [
+    "20-modern-casual",
+    "21-chunky-streetwear",
+    "22-outdoor-boots",
+    "23-leather-boots",
+    "24-high-top",
+    "aceh-pria-footwear",
+    "aceh-wanita-footwear",
+    "bali-pria-footwear",
+    "bali-wanita-footwear",
+    "banjar-pria-footwear",
+    "banjar-wanita-footwear",
+    "betawi-pria-footwear",
+    "betawi-wanita-footwear",
+    "bugis-makassar-pria-footwear",
+    "bugis-makassar-wanita-footwear",
+    "dayak-pria-footwear",
+    "dayak-wanita-footwear",
+    "jawa-pria-footwear",
+    "jawa-wanita-footwear",
+    "lampung-pilot-footwear",
+    "lampung-pria-footwear",
+    "lampung-wanita-footwear",
+    "maluku-pria-footwear",
+    "maluku-wanita-footwear",
+    "minangkabau-pria-footwear",
+    "minangkabau-wanita-footwear",
+    "ntt-pria-footwear",
+    "ntt-wanita-footwear",
+    "palembang-pria-footwear",
+    "palembang-wanita-footwear",
+    "papua-pria-footwear",
+    "papua-wanita-footwear",
+    "sandal-selop"
+  ],
+  "errors": [],
+  "pass": true
+}

@@ -1,0 +1,61 @@
+{
+  "project": "Karakter Indonesia 3D",
+  "release": "0.2.1-preview",
+  "public_demo": "https://indochar-studio.vastbeaver32.chatgpt.site",
+  "models": 332,
+  "modules": 331,
+  "all_glb_geometry_pass": true,
+  "browser_29_presets_pass": true,
+  "regression_checks": 63,
+  "regression_pass": true,
+  "footwear": 33,
+  "expressions": 16,
+  "visemes": 9,
+  "remotion_rendered_frames": [
+    0,
+    9,
+    54,
+    66,
+    85
+  ],
+  "hyperframes_snapshots": 5,
+  "fbx_native_roundtrip": [
+    {
+      "file": "assets/fbx/base.fbx",
+      "meshes": 14,
+      "rigs": 1,
+      "bones": 22,
+      "actions": 154
+    },
+    {
+      "file": "assets/fbx/outfits/lampung-wanita.fbx",
+      "meshes": 25,
+      "rigs": 1,
+      "bones": 22,
+      "actions": 0
+    },
+    {
+      "file": "assets/fbx/headwear/lampung-wanita-headwear.fbx",
+      "meshes": 73,
+      "rigs": 1,
+      "bones": 22,
+      "actions": 0
+    },
+    {
+      "file": "assets/fbx/hair/56-sanggul-adat-low.fbx",
+      "meshes": 9,
+      "rigs": 1,
+      "bones": 22,
+      "actions": 0
+    }
+  ],
+  "blender_assembly": {
+    "preset": "Lampung wanita + NTT footwear",
+    "modules": 9,
+    "bones": 22,
+    "actions": 11
+  },
+  "outfit_collision_all_combinations": "not certified",
+  "unity_unreal_editor": "not executed",
+  "live_base_sha256": "8674cd6243ee68bc450ea4376eae79f2fc10ccea48570b89788de6e2ecb0cf46"
+}

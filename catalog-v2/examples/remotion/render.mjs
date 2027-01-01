@@ -1,4 +1,0 @@
-import {bundle} from '@remotion/bundler';import {selectComposition,renderStill} from '@remotion/renderer';import path from 'node:path';import {fileURLToPath} from 'node:url';
-const dir=path.dirname(fileURLToPath(import.meta.url));const url=await bundle({entryPoint:path.join(dir,'index.jsx'),publicDir:path.join(dir,'public')});
-const options={serveUrl:url,id:'IndoCharV2',browserExecutable:process.env.CHROME_BIN,chromiumOptions:{gl:'swangle',flags:{'enable-unsafe-swiftshader':true}}};const composition=await selectComposition(options);
-for(const frame of [0,9,54,66,85])await renderStill({composition,serveUrl:url,frame,output:path.join(dir,'..','..','qa','remotion-frame-'+frame+'.png'),browserExecutable:options.browserExecutable,chromiumOptions:options.chromiumOptions,overwrite:true});console.log('REMOTION Lampung V2 PASS: frames 0,9,54,66,85');

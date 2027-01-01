@@ -1,0 +1,30 @@
+[
+  {
+    "file": "assets/fbx/base.fbx",
+    "meshes": 14,
+    "rigs": 1,
+    "bones": 22,
+    "actions": 154
+  },
+  {
+    "file": "assets/fbx/outfits/lampung-wanita.fbx",
+    "meshes": 25,
+    "rigs": 1,
+    "bones": 22,
+    "actions": 0
+  },
+  {
+    "file": "assets/fbx/headwear/lampung-wanita-headwear.fbx",
+    "meshes": 73,
+    "rigs": 1,
+    "bones": 22,
+    "actions": 0
+  },
+  {
+    "file": "assets/fbx/hair/56-sanggul-adat-low.fbx",
+    "meshes": 9,
+    "rigs": 1,
+    "bones": 22,
+    "actions": 0
+  }
+]

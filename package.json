@@ -1,11 +1,13 @@
 {
-  "name": "3d-indo-char-examples",
+  "name": "karakter-indonesia-3d",
   "private": true,
   "type": "module",
   "scripts": {
-    "prepare:remotion": "node examples/remotion/prepare.mjs",
-    "test:remotion": "npm run prepare:remotion && node examples/remotion/render.mjs",
-    "test:threejs": "node tools/test_browser.mjs"
+    "studio": "python3 -m http.server 8787 --directory studio",
+    "test:studio": "node tests/test_studio.mjs",
+    "test:regression": "node tests/test_release.mjs",
+    "prepare:examples": "node examples/prepare.mjs",
+    "test:remotion": "node examples/remotion/render.mjs"
   },
   "dependencies": {
     "three": "0.185.0",
@@ -14,5 +16,6 @@
     "@remotion/renderer": "4.0.552",
     "react": "19.3.1",
     "react-dom": "19.3.1"
-  }
+  },
+  "version": "0.2.1"
 }

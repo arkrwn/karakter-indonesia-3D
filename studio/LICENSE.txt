@@ -1,0 +1,24 @@
+Karakter Indonesia 3D Asset License v1.0
+Copyright (c) 2027 arkrwn (Karakter Indonesia 3D)
+
+This is a custom free-to-use, source-available asset license. It is not an OSI-approved open-source software license or a Creative Commons license.
+
+1. Scope. "Assets" means the original character sheets, models, meshes, textures, rigs, expression sets, motion files, materials, clothing, accessories and accompanying asset metadata expressly released under this License. "Modified Assets" are adaptations of those Assets, including authored changes to their base geometry, identity, materials, rigging or asset components. Ordinary use means posing, animation, expression selection, swapping included clothes/accessories, scene lighting, rendering, and necessary format conversion that does not otherwise alter the Asset's design. "Finished Works" means expressive works such as films, videos, games, illustrations and advertisements that incorporate Assets as part of a distinct work, not stand-alone assets or a reusable asset distribution.
+
+2. Grant. Subject to these terms, the copyright holder grants any recipient a worldwide, nonexclusive, royalty-free permission to download, copy, use, display, perform, render, and adapt Assets for personal and noncommercial projects. Commercial use of unchanged Assets through ordinary use in Finished Works is also permitted without prior permission, including monetized videos, films, games and advertisements. A Finished Work may be distributed commercially with the Assets incorporated as needed to function; this does not authorize selling or distributing the Assets as independently reusable files or asset packs. Ordinary use and a necessary technical conversion do not alone constitute a modification requiring permission.
+
+3. Attribution. Credit must accompany all uses and redistribution where reasonably practicable, in an accessible credits screen, description, documentation, or accompanying file:
+Karakter Indonesia 3D (by arkrwn) — https://github.com/arkrwn/karakter-indonesia-3D
+Retain the original notices. For Modified Assets, identify material changes and clearly distinguish them from original releases. Do not claim authorship of the original Assets or imply endorsement.
+
+4. Free redistribution and adaptations. You may redistribute original Assets and noncommercial Modified Assets without payment, including as free downloads, provided the same License, attribution, copyright notices and modification notices accompany them. You may not impose additional terms on these Assets that remove the rights granted to downstream recipients. This same-license condition applies to the Assets and Modified Assets, not to independently authored components of Finished Works.
+
+5. Reserved commercial activities. Prior explicit written permission from the copyright holder is required for (a) commercial use of Modified Assets, including in Finished Works, other than ordinary use described above; (b) using the Assets in paid classes, courses, workshops or training; and (c) selling, charging for access to, licensing for a fee, or bundling the original or Modified Assets as assets, templates, marketplace products, paid course materials, bonuses or other paid reusable distributions. These activities are not authorized merely by attribution, a purchase of another product, or a request for permission. Special written permissions may specify their own scope and do not extend beyond that scope. There is no mandatory permission fee or royalty under this License. Request permission at hubungi.aja@gmail.com; silence is not consent.
+
+6. Third-party rights. This License grants only rights that the copyright holder is entitled to grant. Any separately identified third-party components remain governed by their own licenses and notices. No trademark, likeness, privacy, patent or other third-party rights are granted by implication. Do not misrepresent the provenance of Assets.
+
+7. Termination. Permissions under this License terminate for a recipient who materially breaches its conditions; upon correction, reinstatement may be granted in writing by the copyright holder. Rights of compliant downstream recipients are not terminated solely because another party breaches the License. Statutory rights and exceptions remain unaffected.
+
+8. Disclaimer. To the extent permitted by applicable law, Assets are supplied “AS IS”, without warranties of any kind, including fitness for a particular purpose, accuracy, noninfringement, or compatibility. To the extent permitted by law, the copyright holder is not liable for losses arising from use or inability to use the Assets.
+
+Questions and written permission requests: hubungi.aja@gmail.com

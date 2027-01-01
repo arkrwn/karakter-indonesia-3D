@@ -1,0 +1,25 @@
+{
+  "id": "betawi-pria-footwear",
+  "category": "footwear",
+  "references": [
+    80
+  ],
+  "url": "models/footwear/betawi-pria-footwear.glb",
+  "parts": [
+    "Sole_L",
+    "Selop_Upper_L",
+    "Woven_Embroidery_L",
+    "Woven_Embroidery_L.001",
+    "Sole_R",
+    "Selop_Upper_R",
+    "Woven_Embroidery_R",
+    "Woven_Embroidery_R.001"
+  ],
+  "role": "pria",
+  "region": "betawi",
+  "style": "selop betawi",
+  "coverage": [
+    "foot"
+  ],
+  "status": "Region-specific footwear interpretation; independent interchangeable slot"
+}

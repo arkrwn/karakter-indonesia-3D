@@ -1,0 +1,25 @@
+{
+  "id": "lampung-pria-footwear",
+  "category": "footwear",
+  "references": [
+    56
+  ],
+  "url": "models/footwear/lampung-pria-footwear.glb",
+  "parts": [
+    "Sole_L",
+    "Selop_Upper_L",
+    "Woven_Embroidery_L",
+    "Woven_Embroidery_L.001",
+    "Sole_R",
+    "Selop_Upper_R",
+    "Woven_Embroidery_R",
+    "Woven_Embroidery_R.001"
+  ],
+  "role": "pria",
+  "region": "lampung",
+  "style": "selop tapis",
+  "coverage": [
+    "foot"
+  ],
+  "status": "Region-specific footwear interpretation; independent interchangeable slot"
+}

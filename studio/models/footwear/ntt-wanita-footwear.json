@@ -1,0 +1,25 @@
+{
+  "id": "ntt-wanita-footwear",
+  "category": "footwear",
+  "references": [
+    73
+  ],
+  "url": "models/footwear/ntt-wanita-footwear.glb",
+  "parts": [
+    "Sole_L",
+    "Ikat_Cross_Strap_L",
+    "Ikat_Trim_L",
+    "Ikat_Cross_Strap_L.001",
+    "Ikat_Trim_L.001",
+    "Sole_R",
+    "Ikat_Cross_Strap_R",
+    "Ikat_Trim_R",
+    "Ikat_Cross_Strap_R.001",
+    "Ikat_Trim_R.001"
+  ],
+  "role": "wanita",
+  "region": "ntt",
+  "style": "sandal tenun ikat",
+  "coverage": [],
+  "status": "Region-specific footwear interpretation; independent interchangeable slot"
+}

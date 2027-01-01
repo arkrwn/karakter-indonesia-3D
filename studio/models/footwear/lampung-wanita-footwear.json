@@ -1,0 +1,29 @@
+{
+  "id": "lampung-wanita-footwear",
+  "category": "footwear",
+  "references": [
+    57
+  ],
+  "url": "models/footwear/lampung-wanita-footwear.glb",
+  "parts": [
+    "Sole_L",
+    "Selop_Upper_L",
+    "Woven_Embroidery_L",
+    "Woven_Embroidery_L.001",
+    "Woven_Embroidery_L.002",
+    "Selop_Floral_L",
+    "Sole_R",
+    "Selop_Upper_R",
+    "Woven_Embroidery_R",
+    "Woven_Embroidery_R.001",
+    "Woven_Embroidery_R.002",
+    "Selop_Floral_R"
+  ],
+  "role": "wanita",
+  "region": "lampung",
+  "style": "selop tapis",
+  "coverage": [
+    "foot"
+  ],
+  "status": "Region-specific footwear interpretation; independent interchangeable slot"
+}

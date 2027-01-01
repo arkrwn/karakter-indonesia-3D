@@ -1,21 +1,15 @@
-*.blend1
-*.blend2
+# Local installations, generated previews, caches and temporary files
+node_modules
+**/node_modules/
 __pycache__/
 *.pyc
+*.blend1
+*.blend2
 .DS_Store
-qa/chrome-profile-*/
-qa/*.log
-node_modules/
+.cache/
 examples/remotion/public/
 examples/hyperframes/vendor/
-
-.cache/
-node_modules
+examples/hyperframes/character.glb
 examples/hyperframes/.hyperframes/
-
-# V2 local render/authoring caches and copied integration inputs
-catalog-v2/qa/*.log
-catalog-v2/examples/remotion/public/
-catalog-v2/examples/hyperframes/vendor/
-catalog-v2/examples/hyperframes/character.glb
-catalog-v2/examples/hyperframes/.hyperframes/
+tests/results/*.png
+tests/results/*.log

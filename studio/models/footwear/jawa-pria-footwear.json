@@ -1,0 +1,25 @@
+{
+  "id": "jawa-pria-footwear",
+  "category": "footwear",
+  "references": [
+    62
+  ],
+  "url": "models/footwear/jawa-pria-footwear.glb",
+  "parts": [
+    "Sole_L",
+    "Selop_Upper_L",
+    "Woven_Embroidery_L",
+    "Woven_Embroidery_L.001",
+    "Sole_R",
+    "Selop_Upper_R",
+    "Woven_Embroidery_R",
+    "Woven_Embroidery_R.001"
+  ],
+  "role": "pria",
+  "region": "jawa",
+  "style": "selop batik",
+  "coverage": [
+    "foot"
+  ],
+  "status": "Region-specific footwear interpretation; independent interchangeable slot"
+}

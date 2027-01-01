@@ -1,0 +1,25 @@
+{
+  "id": "palembang-pria-footwear",
+  "category": "footwear",
+  "references": [
+    78
+  ],
+  "url": "models/footwear/palembang-pria-footwear.glb",
+  "parts": [
+    "Sole_L",
+    "Selop_Upper_L",
+    "Woven_Embroidery_L",
+    "Woven_Embroidery_L.001",
+    "Sole_R",
+    "Selop_Upper_R",
+    "Woven_Embroidery_R",
+    "Woven_Embroidery_R.001"
+  ],
+  "role": "pria",
+  "region": "palembang",
+  "style": "selop songket palembang",
+  "coverage": [
+    "foot"
+  ],
+  "status": "Region-specific footwear interpretation; independent interchangeable slot"
+}

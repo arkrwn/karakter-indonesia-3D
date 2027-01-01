@@ -1,0 +1,41 @@
+{
+  "id": "dayak-pria-footwear",
+  "category": "footwear",
+  "references": [
+    66
+  ],
+  "url": "models/footwear/dayak-pria-footwear.glb",
+  "parts": [
+    "Sole_L",
+    "Woven_Strand_L",
+    "Woven_Bead_L",
+    "Woven_Bead_L.001",
+    "Woven_Bead_L.002",
+    "Woven_Strand_L.001",
+    "Woven_Bead_L.003",
+    "Woven_Bead_L.004",
+    "Woven_Bead_L.005",
+    "Woven_Strand_L.002",
+    "Woven_Bead_L.006",
+    "Woven_Bead_L.007",
+    "Woven_Bead_L.008",
+    "Sole_R",
+    "Woven_Strand_R",
+    "Woven_Bead_R",
+    "Woven_Bead_R.001",
+    "Woven_Bead_R.002",
+    "Woven_Strand_R.001",
+    "Woven_Bead_R.003",
+    "Woven_Bead_R.004",
+    "Woven_Bead_R.005",
+    "Woven_Strand_R.002",
+    "Woven_Bead_R.006",
+    "Woven_Bead_R.007",
+    "Woven_Bead_R.008"
+  ],
+  "role": "pria",
+  "region": "dayak",
+  "style": "sandal anyam manik",
+  "coverage": [],
+  "status": "Region-specific footwear interpretation; independent interchangeable slot"
+}
